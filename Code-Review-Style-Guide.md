@@ -1,5 +1,5 @@
-- 'nit: ' at the start of the comment means it is a non-blocking comment. Sometimes, it is a preference or other kind of suggestion. Other times, it may be a call for future action, so you should make a new issue to follow up on that in the future. Feel free to respond with reasoning and/or action taken and resolve the comment as needed.
-- PR originator should merge the pull request or enable auto-merge.
-
-Discuss preferences:
-- Comment originator should resolve comments unless it is a non-blocking comment. If you make a code change and will commit in a bit, feel free to resolve. If you just discuss or answer a question or something without any code changes (unless it is a non-blocking comment), do not resolve.
+- PR author should merge the pull request once approved or enable auto-merge.
+- If the PR is very large, or you believe there will be multiple reviewers, do not enable auto-merge. Otherwise, auto-merge is fine.
+- The code reviewer should resolve their own comments in all cases. If the PR author makes a change, they can respond "Done" or add an explanation of their changes to signal that they have made the change.
+- For discussions that don't need to hold up a pull request, the reviewer can communicate through Discord.
+- Some review comments may be tangentially related to your code. In cases where changes seem helpful but are not relevant to your pull request, you can make a new issue and respond to the comment explaining that you have created a new issue for future work.
