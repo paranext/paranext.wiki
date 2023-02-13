@@ -8,6 +8,7 @@
   - Functions/Methods: use verbs at the start like `getClientId` or `checkStatus`
   - Booleans: use status words like `didFinish`, `isInitialized`, or `hasPolicy`
 - **Use comments to help others to read the code**: Do not state exactly what every line does with comments where it is obvious, but include the overall purpose and meaning of code with comments, especially where it does not seem to be readily apparent. We want people to be able to read our code later without too much trouble.
+- **Prefix boolean variable names** with `is` or `has`, e.g. `isConnected`, which makes them easier to spot and read nicer especially in conditionals.
 
 ## Class Declaration Order
 
