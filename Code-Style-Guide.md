@@ -9,9 +9,9 @@
 
 When creating or adding to a class, please conform to the following ordering:
 
-1. Interface variables
-2. Public variables
-3. Private variables
+1. Interface properties
+2. Public properties
+3. Private properties
 4. Interface methods
 5. Public methods
 6. Private methods
