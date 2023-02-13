@@ -1,4 +1,4 @@
-- 'nit: ' at the start of the comment means it is a non-blocking comment. Feel free to respond with reasoning and resolve the comment as needed.
+- 'nit: ' at the start of the comment means it is a non-blocking comment. Sometimes, it is a preference or other kind of suggestion. Other times, it may be a call for future action, so you should make a new issue to follow up on that in the future. Feel free to respond with reasoning and/or action taken and resolve the comment as needed.
 - PR originator should merge the pull request or enable auto-merge.
 
 Discuss preferences:
