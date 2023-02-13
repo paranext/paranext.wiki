@@ -1,0 +1,1 @@
+- Prefer truthy/falsy checks over coerced `null` checks - Prefer `!variable` over `variable == null` unless we specifically need to check `variable === undefined || variable === null` (such as if 0 or a string is an option). We generally will not need this specificity since we are using TypeScript to help with types at compile time.
