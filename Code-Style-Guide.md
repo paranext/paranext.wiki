@@ -1,4 +1,4 @@
-## JavaScript-specific guidelines
+## TypeScript-specific guidelines
 
 - **Prefer truthy/falsy checks over coerced `null` checks**: Prefer `!variable` over `variable == null` unless we specifically need to check `variable === undefined || variable === null` (such as if 0 or a string is an option). We generally will not need this specificity since we are using TypeScript to help with types at compile time.
 - **Explain rule exceptions**: If you disable a rule for a line or a file, explain in a comment above the rule why you decided to make the exception. That way, code reviewers and future developers can see why you disabled the rule and aren't left wondering if they should re-enable the rule and refactor your code.
@@ -8,6 +8,16 @@
   - Functions/Methods: use verbs at the start like `getClientId` or `checkStatus`
   - Booleans: use status words like `didFinish`, `isInitialized`, or `hasPolicy`
 - **Use comments to help others to read the code**: Do not state exactly what every line does with comments where it is obvious, but include the overall purpose and meaning of code with comments, especially where it does not seem to be readily apparent. We want people to be able to read our code later without too much trouble.
+
+## TypeScript Module Declaration Order
+
+When creating a module (TypeScript file with exports), generally put local (not exported) members at the top and exported members afterward. However, it is acceptable to put members in functionality order. Put types, interfaces, and fields at the top before functions and classes. Note that there are cases where exported members must come before local members because of [execution order](https://typescript-eslint.io/rules/no-use-before-define/), which is acceptable.
+
+General layout of a module:
+
+1. Types/interfaces/fields
+2. Functions
+3. Classes
 
 ## Class Declaration Order
 
