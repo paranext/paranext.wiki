@@ -31,3 +31,7 @@ When creating or adding to a class, please conform to the following ordering:
 6. Private methods
 
 *Note: you can deviate from this order for very small accessors and other code that is very closely related to other code that is in a specific section.
+
+## C#-specific guidelines
+
+Unless otherwise mentioned, please follow the [Official Microsoft C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions).
