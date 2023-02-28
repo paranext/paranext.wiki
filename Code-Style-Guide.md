@@ -35,4 +35,4 @@ When creating or adding to a class, please conform to the following ordering:
 
 ## C#-specific guidelines
 
-Unless otherwise mentioned, please follow the [Official Microsoft C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions).
+Unless otherwise mentioned, please follow the Official Microsoft [Design Guidelines](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/) and [C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions).
