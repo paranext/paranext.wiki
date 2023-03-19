@@ -1,4 +1,4 @@
-## TypeScript-specific guidelines
+## TypeScript-specific Guidelines
 
 - **Prefer truthy/falsy checks over coerced `null` checks**: Prefer `!variable` over `variable == null` unless we specifically need to check `variable === undefined || variable === null` (such as if 0 or a string is an option). We generally will not need this specificity since we are using TypeScript to help with types at compile time.
 - **Explain rule exceptions**: If you disable a rule for a line or a file, explain in a comment above the rule why you decided to make the exception. That way, code reviewers and future developers can see why you disabled the rule and aren't left wondering if they should re-enable the rule and refactor your code.
@@ -33,7 +33,7 @@ When creating or adding to a class, please conform to the following ordering:
 
 *Note: you can deviate from this order for very small accessors and other code that is very closely related to other code that is in a specific section.
 
-## C#-specific guidelines
+## C#-specific Guidelines
 
 Unless otherwise mentioned, please follow the Official Microsoft [C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) and the more comprehensive [Design Guidelines](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/).
 
