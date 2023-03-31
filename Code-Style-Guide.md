@@ -9,7 +9,7 @@
   - Types are closed and can’t be added to after declaration. This can often be a desired restriction.
   - Interfaces have better error messages than types.
   - There are some things that only types can do such as primitives, unions, and tuples.
-  - More detail is in this [post](https://stackoverflow.com/questions/37233735/interfaces-vs-types-in-typescript/52682220#52682220) linked in the official [TS one](https://www.typescriptlang.org/play#example/types-vs-interfaces).
+  - More detail is in this [post](https://stackoverflow.com/questions/37233735/interfaces-vs-types-in-typescript/52682220#52682220) linked in the official [TypeScript one](https://www.typescriptlang.org/play#example/types-vs-interfaces).
 - **Clear variable names**: Use descriptive names for variables to help people to read the code better. Follow normal naming conventions such as the following:
   - Functions/Methods: use verbs at the start like `getClientId` or `checkStatus`
   - Booleans: use status words like `didFinish`, `isInitialized`, or `hasPolicy`
