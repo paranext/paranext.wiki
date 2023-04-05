@@ -44,6 +44,8 @@ When creating or adding to a class, please conform to the following ordering:
 
 Unless otherwise mentioned, please follow the Official Microsoft [C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) and the more comprehensive [Design Guidelines](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/).
 
+Follow the [Unit testing best practices with .NET Core and .NET Standard](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
+
 ## Editor Guidelines
 
 - The text editor we primarily use for developing Paranext is [Visual Studio Code](https://code.visualstudio.com/). Though you do not have to use this editor, it may be the easiest and best-supported editor to use when developing Paranext.
