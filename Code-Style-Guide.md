@@ -19,6 +19,7 @@
 - **Use comments to help others to read the code**: Do not state exactly what every line does with comments where it is obvious, but include the overall purpose and meaning of code with comments, especially where it does not seem to be readily apparent. We want people to be able to read our code later without too much trouble.
 - **Prefer path aliases for imports**: Prefer `import ... from '<path_alias>/...'` over `import ... from '../../<path_stuff>/...'`. We have special webpack magic that does things with these aliases, so it is likely best to use the aliases in all situations.
 - **async/await**: Use async/await by default as it's far easier to read and less error prone. If you need to use **promise/then** add a comment to document your reasoning.
+- **Throwing Errors**: Although `throw Error();` works, it is not technically correct. Always use `throw new Error();`.
 
 ## TypeScript Module Declaration Order
 
