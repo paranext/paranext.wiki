@@ -1,0 +1,8 @@
+How to test can be found in each README:
+* [Core Testing](https://github.com/paranext/paranext-core#testing).
+
+# General Style Guidelines
+
+* DO make it obvious what the SUT (Software Under Test) is.
+  * If the test is not too complicated, the 3 sections of setup, SUT, and checks can be separated by new lines.
+  * Another option is to comment above the line where the SUT is called with `// SUT`.
