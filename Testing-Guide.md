@@ -8,7 +8,7 @@ How to test can be found in each README:
   * Another option is to comment above the line where the SUT is called with `// SUT`.
 * DO follow [Unit testing best practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
   * Although the above is written for C#, the principles can be applied to any language.
-* DO use the [naming conventions](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices#naming-your-tests) in the link above for C# unit tests.
+* DO use the [naming conventions](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices#naming-your-tests) in the best practices link above for C# unit tests.
   * For TS tests, use plain Jest naming conventions for simple tests and Jasmine naming comventions for tests that need more organizational structure.
 * DO make sure tests fail as well as pass.
   * One option to verify is to change code in the implementation to make sure the test can actually fail. A test that always passes is useless.
