@@ -8,4 +8,4 @@ How to test can be found in each README:
   * Another option is to comment above the line where the SUT is called with `// SUT`.
 
 * DO follow [Unit testing best practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
-  * Althought the above is written for C#, the principles can be applied to any language.
+  * Although the above is written for C#, the principles can be applied to any language.
