@@ -9,7 +9,7 @@ How to test can be found in each README:
 * DO follow [Unit testing best practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
   * Although the above is written for C#, the principles can be applied to any language.
 * DO use the [naming conventions](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices#naming-your-tests) in the best practices link above for C# unit tests.
-  * For TS tests, use Jest `test` blocks for simple tests and `describe` and `it/test` blocks for tests that need more organizational structure. [See here](https://webtips.dev/webtips/jest/describe-vs-test-vs-it).
+  * For TS tests, use Jest `test` blocks for simple tests and `describe` and `it/test` blocks for tests that need more organizational structure. See [here for when to use each](https://webtips.dev/webtips/jest/describe-vs-test-vs-it) and [here for naming conventions](https://prowe214.medium.com/unit-tests-more-readable-describe-it-statements-in-protractor-jasmine-3810b07a6ac5).
 * DO make sure tests fail as well as pass.
   * One option to verify is to change code in the implementation to make sure the test can actually fail. A test that always passes is useless.
   * Using [TDD (Test Driven Development)](https://www.browserstack.com/guide/what-is-test-driven-development) when possible will help with this.
