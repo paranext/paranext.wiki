@@ -11,4 +11,4 @@ How to test can be found in each README:
 * DO make sure tests fail as well as pass.
   * One option to verify is to change code in the implementation to make sure the test can actually fail. A test that always passes is useless.
   * Using [TDD (Test Driven Development)](https://www.browserstack.com/guide/what-is-test-driven-development) when possible will help with this.
-
+* DO add unit tests, in this early stage of developemnt, if it speeds up your development or makes a critical part of the code more robust.
