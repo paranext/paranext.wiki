@@ -6,10 +6,9 @@ How to test can be found in each README:
 * DO make it obvious what the SUT (Software Under Test) is.
   * If the test is not too complicated, the 3 sections of setup (arrange), SUT (act), and checks (assert) can be separated by new lines.
   * Another option is to comment above the line where the SUT is called with `// SUT`.
-
 * DO follow [Unit testing best practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
   * Although the above is written for C#, the principles can be applied to any language.
-
 * DO make sure tests fail as well as pass.
-  * One option toverify is to change code in the implementation to make sure the test can actually fail. A test that always passes is useless.
+  * One option to verify is to change code in the implementation to make sure the test can actually fail. A test that always passes is useless.
   * Using [TDD (Test Driven Development)](https://www.browserstack.com/guide/what-is-test-driven-development) when possible will help with this.
+
