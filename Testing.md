@@ -1,0 +1,1 @@
+How to test can be found in the README. E.g. for Core [see here](https://github.com/paranext/paranext-core#testing).
