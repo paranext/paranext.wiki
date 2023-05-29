@@ -9,3 +9,7 @@ How to test can be found in each README:
 
 * DO follow [Unit testing best practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
   * Although the above is written for C#, the principles can be applied to any language.
+
+* DO make sure tests fail as well as pass.
+  * One option toverify is to change code in the implementation to make sure the test can actually fail. A test that always passes is useless.
+  * Using [TDD]() as much as possible will ensure this.
