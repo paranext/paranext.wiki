@@ -1,0 +1,78 @@
+# Troubleshooting Guide
+If you're having problems, this is a good first place to look! If this guide doesn't help with solving your problems or you don't see your issue here, please reach out in Platform.Bible's Discord Server (maybe in the [dev-standalone-ext](https://discord.com/channels/1064938364597436416/1108113398291497031) channel?). Feel free to suggest additions or edits to this guide when you find new troubleshooting info!
+
+## Renderer/DevTools
+Issues found in the renderer or in DevTools
+
+### `Cannot GET /index.html`
+
+![image](https://github.com/paranext/paranext/assets/104016682/8375c29b-b847-4583-82b1-6212d10d5a67)
+
+If you see `Cannot GET /index.html` in the renderer when you start, that usually means you tried to import something from a file that isn't available in a certain process. For example, you cannot use a file from `@renderer` in the extension host or in a shared file.
+
+![image](https://github.com/paranext/paranext/assets/104016682/0152c417-2d87-451f-bd95-ae910c64c176)
+
+### Various layout issues
+
+![image](https://github.com/paranext/paranext/assets/104016682/97362779-9fa0-4efb-9885-0a6cec7e4d86)
+
+
+If your dock layout doesn't seem to be working properly, it can be due to a number of different problems. One possible solution is to [clear localstorage](#clear-localstorage). Before clearing `localstorage`, though, you may want to save the value of the `dock-saved-layout` key before clearing for investigating the cause and reproducing the issue.
+
+## Console Output while running the application
+Issues found in the console output from `npm start` or running in VSCode
+
+### `Error on papi.fetch! TypeError: fetchOriginal is not a function`
+
+If you see this error, you may not be on a new enough version of Node.js. Please make sure you are at 18.0.0 or higher. We are still looking for why else this happens and what to do to fix it - https://github.com/paranext/paranext-core/issues/229
+
+## Console output during builds
+
+### `[ImportManager] Cannot read properties of undefined (reading 'at')`
+
+This is likely a problem with how your extension web-view bundle is interacting with [`ImportManager`](https://github.com/UmamiAppearance/ImportManager). Make sure your WebViews are bundling as one file per WebView (should be the case if you forked from the extension template).
+
+You may want to breakpoint at the line that is throwing in `VSCode`, record the value of the `code` variable, record `JSON.stringify(node, null, 2)`, and post about it in the Discord server.
+
+## Common Procedures
+Following are some common procedures to take when troubleshooting as referenced in problems listed above.
+
+### Clear `localstorage`
+
+1. Open devtools (F12)
+2. Go to the Applications tab (it may be hidden. You might have to click the >> on the tabs area)
+3. Click the dropdown on "Local Storage" in the Storage section
+4. Click the url that came out of the dropdown
+5. Click the clear button
+6. Go to the Console tab
+7. [Restart Paranext](#restart-the-application-quick)
+
+### Restart the Application (Quick)
+
+A quick way to restart the application without having to restart the watchers is to do the following:
+
+1. Open `main.ts` (or any other file used by the main process)
+2. At the end of any line, add a space then delete the space (or do any other meaningless "change")
+3. Save the file to trigger a restart
+
+If this doesn't fix your issue, you may want to consider [a full restart](#restart-the-application-full).
+
+### Restart the Application (Full)
+
+To perform a full restart, stop running and start running the application with your preferred method of starting.
+
+### Restart the Extension Host
+
+1. Open `extension-host.ts` (or any other file used only by the extension host)
+2. At the end of any line, add a space then delete the space (or do any other meaningless "change")
+3. Save the file to trigger a restart
+
+### Reload the renderer
+
+In debug mode, press Ctrl+R.
+
+### Restart the renderer
+
+1. Open `web-view.component.tsx` (or any other file used only by the renderer like another component)
+2. At the end of any line, add a space then delete the space (or do any other meaningless "change")
+3. Save the file to trigger a restart
