@@ -56,6 +56,10 @@ Following are some common procedures to take when troubleshooting as referenced 
 
 ### Clear `localstorage`
 
+#### Clear `localstorage` in the renderer
+
+If you can access your renderer, perform the following steps:
+
 1. Open devtools (F12)
 2. Go to the Applications tab (it may be hidden. You might have to click the >> on the tabs area)
 3. Click the dropdown on "Local Storage" in the Storage section
@@ -63,6 +67,14 @@ Following are some common procedures to take when troubleshooting as referenced 
 5. Click the clear button
 6. Go to the Console tab
 7. [Quick restart the application](#restart-the-application-quick)
+
+#### Clear `localstorage` outside the renderer
+
+If you cannot access the renderer, perform the following steps:
+
+1. Go to Electron's user storage folder (On Windows, `%appdata%/Electron`)
+  - Note: to clear `localstorage` in the packaged application, navigate to the `Paranext` folder instead of the `Electron` folder (On Windows, `%appdata%/Paranext`
+2. Delete the `Local Storage` folder
 
 ### Restart the Application (Quick)
 
