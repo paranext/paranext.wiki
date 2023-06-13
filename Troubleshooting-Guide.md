@@ -30,7 +30,7 @@ If you see this error, you may not be on a new enough version of Node.js. Please
 
 ### `Uncaught Error Error: EPERM: operation not permitted` on extension file
 
-This is likely a problem with getting the builds stood up. You can just [full restart the application](#restart-the-application-full)
+This is likely a problem with getting the builds stood up. You can just [full restart the application](#restart-the-application-full). Read more about this issue at https://github.com/paranext/paranext-core/issues/186
 
 ### `[ImportManager] Cannot read properties of undefined (reading 'at')`
 
