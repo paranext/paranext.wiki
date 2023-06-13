@@ -28,6 +28,10 @@ If you see this error, you may not be on a new enough version of Node.js. Please
 
 ## Console output during builds
 
+### `Uncaught Error Error: EPERM: operation not permitted` on extension file
+
+This is likely a problem with getting the builds stood up. You can just [full restart the application](#restart-the-application-full)
+
 ### `[ImportManager] Cannot read properties of undefined (reading 'at')`
 
 This is likely a problem with how your extension web-view bundle is interacting with [`ImportManager`](https://github.com/UmamiAppearance/ImportManager). Make sure your WebViews are bundling as one file per WebView (should be the case if you forked from the extension template).
@@ -45,7 +49,7 @@ Following are some common procedures to take when troubleshooting as referenced 
 4. Click the url that came out of the dropdown
 5. Click the clear button
 6. Go to the Console tab
-7. [Restart Paranext](#restart-the-application-quick)
+7. [Quick restart the application](#restart-the-application-quick)
 
 ### Restart the Application (Quick)
 
