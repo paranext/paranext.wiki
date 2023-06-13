@@ -14,8 +14,13 @@ If you see `Cannot GET /index.html` in the renderer when you start, that usually
 
 ### Various layout issues
 
+Layout issues can look like a number of different problems:
+
+#### Unknown tabs
 ![image](https://github.com/paranext/paranext/assets/104016682/97362779-9fa0-4efb-9885-0a6cec7e4d86)
 
+#### No tab loader for tabType 'error'
+![image](https://github.com/paranext/paranext/assets/104016682/05c872c0-7653-4329-9798-7e747006dee7)
 
 If your dock layout doesn't seem to be working properly, it can be due to a number of different problems. One possible solution is to [clear localstorage](#clear-localstorage). Before clearing `localstorage`, though, you may want to save the value of the `dock-saved-layout` key before clearing for investigating the cause and reproducing the issue.
 
@@ -25,6 +30,14 @@ Issues found in the console output from `npm start` or running in VSCode
 ### `Error on papi.fetch! TypeError: fetchOriginal is not a function`
 
 If you see this error, you may not be on a new enough version of Node.js. Please make sure you are at 18.0.0 or higher. We are still looking for why else this happens and what to do to fix it - https://github.com/paranext/paranext-core/issues/229
+
+## Electron Errors
+Errors that pop up in a dialog that say "Electron Encountered an Error". For example, the following image shows an electron error:
+![image](https://github.com/paranext/paranext/assets/104016682/fe6252f8-43c9-4587-b0c7-605ff3306f88)
+
+### Trying to get client socket `n` but it does not exist
+
+This error can be caused by many things. If it occurs right on startup, it may be that a process crashed. You should check the terminal output to see if a process crashed. This may be caused by getting the builds stood up, or it may be another issue. It would be best to post about this issue in the Discord server if this error occurred not on startup or if it continues happening consistently at startup.
 
 ## Console output during builds
 
