@@ -20,7 +20,7 @@ Layout issues can look like a number of different problems:
 ![image](https://github.com/paranext/paranext/assets/104016682/97362779-9fa0-4efb-9885-0a6cec7e4d86)
 
 #### No tab loader for tabType 'error'
-![image](https://github.com/paranext/paranext/assets/104016682/05c872c0-7653-4329-9798-7e747006dee7)
+![image](https://github.com/paranext/paranext/assets/104016682/6f73fce9-fbe8-4e2f-96d7-953e0c03117e)
 
 If your dock layout doesn't seem to be working properly, it can be due to a number of different problems. One possible solution is to [clear localstorage](#clear-localstorage). Before clearing `localstorage`, though, you may want to save the value of the `dock-saved-layout` key before clearing for investigating the cause and reproducing the issue.
 
