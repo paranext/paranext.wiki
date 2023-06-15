@@ -33,6 +33,7 @@ If you see this error, you may not be on a new enough version of Node.js. Please
 
 ## Electron Errors
 Errors that pop up in a dialog that say "Electron Encountered an Error". For example, the following image shows an electron error:
+
 ![image](https://github.com/paranext/paranext/assets/104016682/fe6252f8-43c9-4587-b0c7-605ff3306f88)
 
 ### Trying to get client socket `n` but it does not exist
