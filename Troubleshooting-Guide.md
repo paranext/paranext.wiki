@@ -52,6 +52,10 @@ This is likely a problem with how your extension web-view bundle is interacting 
 
 You may want to breakpoint at the line that is throwing in `VSCode`, record the value of the `code` variable, record `JSON.stringify(node, null, 2)`, and post about it in the Discord server.
 
+### `UnhandledPromiseRejectionWarning: Error: Emitter is disposed at PapiEventEmitter.assertNotDisposed`
+
+If you see this error one time on starting the program or restarting the extension host but don't see any problems in the program, it is likely caused by some code testing network objects between main and extension host and is not a real issue. If you see this in other contexts or you see problems occurring as a result, please post about it in the Discord server.
+
 ## Common Procedures
 Following are some common procedures to take when troubleshooting as referenced in problems listed above.
 
