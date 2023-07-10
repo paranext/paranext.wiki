@@ -69,6 +69,7 @@ If you can access your renderer, perform the following steps:
 2. Go to the Applications tab (it may be hidden. You might have to click the >> on the tabs area)
 3. Click the dropdown on "Local Storage" in the Storage section
 4. Click the url that came out of the dropdown
+    - Note: If you don't see anything in the Local Storage table, you need to go back to the Console tab, [quick restart the application](#restart-the-application-quick), and start these steps over again. This is some bug in Electron or some dependency at our current version.
 5. Click the clear button
 6. Go to the Console tab
 7. [Quick restart the application](#restart-the-application-quick)
