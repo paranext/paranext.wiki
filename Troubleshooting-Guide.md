@@ -56,7 +56,7 @@ You may want to breakpoint at the line that is throwing in `VSCode`, record the 
 
 If you see this error one time on starting the program or restarting the extension host but don't see any problems in the program, it is likely caused by some code testing network objects between main and extension host and is not a real issue. If you see this in other contexts or you see problems occurring as a result, please post about it in the Discord server.
 
-### Strange errors about packages not having certain exports like `papi-components` not exporting `Table`
+### Errors about packages not having certain exports like `papi-components` not exporting `Table`
 
 You may be encountering an issue with certain `npm` versions. If you have `npm` version 9.1.3 or similar, you may want to try [upgrading your Node.js install to LTS](https://nodejs.org/). Node.js version 18.13.0 (`npm` version 8.19.3) is also known to work.
 
