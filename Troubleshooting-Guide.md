@@ -98,7 +98,7 @@ If this doesn't fix your issue, you may want to consider [a full restart](#resta
 
 ### Restart the Application (Full)
 
-To perform a full restart, stop running and start running the application with your preferred method of starting.
+To perform a full restart, stop running the application and then run `npm stop`. After `npm stop` completes, and start running the application with your preferred method of starting.
 
 ### Restart the Extension Host
 
