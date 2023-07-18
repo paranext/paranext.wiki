@@ -33,6 +33,7 @@ If you have having problems getting dev tools to work in the renderer:
   <script src="http://localhost:8097"></script>
 ```
 4. Start the application. It should automatically connect to the tools started in step 2.  You should see the tree of React components in the `Components` tab.
+
 ![ReactDevTools](https://github.com/paranext/paranext/assets/128563279/bc29efbe-e5d3-4fd4-be36-9da029a766e3)
 
 ## Console Output while running the application
