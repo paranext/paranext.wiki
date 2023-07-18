@@ -24,8 +24,20 @@ Layout issues can look like a number of different problems:
 
 If your dock layout doesn't seem to be working properly, it can be due to a number of different problems. One possible solution is to [clear localstorage](#clear-localstorage). Before clearing `localstorage`, though, you may want to save the value of the `dock-saved-layout` key before clearing for investigating the cause and reproducing the issue.
 
+### React dev tools don't work in the renderer
+If you have having problems getting dev tools to work in the renderer:
+1. Follow the directions on https://github.com/facebook/react/tree/main/packages/react-devtools to install the tools globally.
+2. Start the dev tools. They will wait for our application to connect.
+3. Modify `src/renderer/index.ejs` to add the following line after the `<html>` tag:
+```
+  <script src="http://localhost:8097"></script>
+```
+4. Start the application. It should automatically connect to the tools started in step 2.  You should see the tree of React components in the `Components` tab.
+
+
 ## Console Output while running the application
 Issues found in the console output from `npm start` or running in VSCode
+
 
 ### `Error on papi.fetch! TypeError: fetchOriginal is not a function`
 
