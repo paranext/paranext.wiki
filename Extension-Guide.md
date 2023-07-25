@@ -1,0 +1,1 @@
+All extension documentation can be found in the [paranext-extension-template wiki](https://github.com/paranext/paranext-extension-template/wiki).
