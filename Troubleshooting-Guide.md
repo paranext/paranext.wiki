@@ -71,7 +71,11 @@ If you see this error one time on starting the program or restarting the extensi
 
 ### Errors about packages not having certain exports like `papi-components` not exporting `Table`
 
-You may be encountering an issue with certain `npm` versions. If you have `npm` version 9.1.3 or similar, you may want to try [upgrading your Node.js install to LTS](https://nodejs.org/). Node.js version 18.13.0 (`npm` version 8.19.3) is also known to work.
+You may be encountering an issue with certain `npm` versions. If you have `npm` version 9.1.3 or similar, you may want to try [upgrading your Node.js install to LTS](https://nodejs.org/) (as of writing, `18.17.0`). Node.js version 18.13.0 (`npm` version 8.19.3) is also known to work.
+
+### Error committing or running `npm run build:types`: `TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts" for /Users/<user>/dev/paranext-core/lib/papi-dts/edit-papi-d-ts.ts`
+
+You may be encountering an issue with certain `node` versions. This issue seems to be some incompatibility between `node` and `ts-node` at time of writing. If you have `node` version 20.3.0 or similar, you may want to try [downgrading your Node.js install to LTS](https://nodejs.org/) (as of writing, `18.17.0`).
 
 ## Common Procedures
 Following are some common procedures to take when troubleshooting as referenced in problems listed above.
