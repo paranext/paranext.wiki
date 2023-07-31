@@ -137,19 +137,32 @@ Debug mode allows you to use Chrome DevTools to inspect the DOM and code as well
 
 To run the packaged production version in debug mode, you must perform the following steps:
 
-1. Package the software in debug mode: in `paranext-core`, run `npm run package:debug`.
-2. Open a terminal to the directory with the application executable in it (in Windows, `paranext-core/release/build/win-unpacked` - note `ParanextCore.exe` in this folder).
-3. Set the environment variable `ELECTRON_IS_DEV` to `1` (in Windows PowerShell, run `$env:ELECTRON_IS_DEV = 1`).
-4. Run Paranext (in Windows, `./ParanextCore.exe`) with whatever command-line arguments you want.
+1. Package the software in debug mode. In the root folder of the **paranext-core** repo, run `npm run package:debug`.
+2. Open a terminal to the directory with the application executable in it:
+   * on Windows  `cd .\release\build\win-unpacked`.
+   * on Linux  `cd ./release/build/linux-unpacked`.
+   * on macOS  `cd ./release/build/osx-unpacked`.
+3. Set the debugging environment variable. Run:
+   * on Windows PowerShell `$env:ELECTRON_IS_DEV=1`.
+   * on Linux and macOS `export ELECTRON_IS_DEV=1`.
+4. Run **Platform.Bible** with whatever command-line arguments you want:
+   * on Windows `.\ParanextCore.exe`.
+   * on Linux and macOS `./paranext`.
 
-#### Open DevTools
+#### Open Chrome Developer Tools
 
-In debug mode, press Ctrl+Shift+I or F12 to open DevTools. In DevTools, you can inspect the DOM, inspect the code, run various commands, look at local storage, and much more.
+In Developer Tools, you can inspect the DOM, inspect the code, run various commands, look at local storage, and much more. In debug mode, to open the Developer Tools:
+  * on Windows and Linux press _Ctrl+Shift+I_ or _F12_.
+  * on macOS press _Cmd+Alt+I_ or _F12_.
 
 #### Inspect the DOM
 
-In debug mode, press Ctrl+Shift+I or F12 and click an element to inspect it in DevTools.
+In Developer Tools, click an element to inspect it. To focus the Element Inspector tool:
+  * on Windows and Linux press _Ctrl+Shift+C_.
+  * on macOS press _Cmd+Shift+C_.
 
 #### Reload the renderer
 
-In debug mode, press Ctrl+R.
+To force reload the window:
+  * on Windows and Linux press _Ctrl+R_ or _F5_.
+  * on macOS press _Cmd+R_ or _F5_.
