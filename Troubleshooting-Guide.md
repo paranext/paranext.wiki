@@ -137,10 +137,10 @@ Debug mode allows you to use Chrome DevTools to inspect the DOM and code as well
 
 To run the packaged production version in debug mode, you must perform the following steps:
 
-1. Package the software in debug mode: in `paranext-core`, run `npm run package:debug`
-2. Open a terminal to the directory with the application executable (in Windows, `paranext-core/release/build/win-unpacked` - note `ParanextCore.exe` in this folder) in it
-3. Set the environment variable `ELECTRON_IS_DEV` to `1` (in Windows PowerShell, run `$env:ELECTRON_IS_DEV = 1`)
-4. Run Paranext (in Windows, `./ParanextCore.exe`) with whatever command-line arguments you want
+1. Package the software in debug mode: in `paranext-core`, run `npm run package:debug`.
+2. Open a terminal to the directory with the application executable in it (in Windows, `paranext-core/release/build/win-unpacked` - note `ParanextCore.exe` in this folder).
+3. Set the environment variable `ELECTRON_IS_DEV` to `1` (in Windows PowerShell, run `$env:ELECTRON_IS_DEV = 1`).
+4. Run Paranext (in Windows, `./ParanextCore.exe`) with whatever command-line arguments you want.
 
 #### Open DevTools
 
