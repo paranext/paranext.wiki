@@ -8,7 +8,10 @@ Issues found in the renderer or in DevTools
 
 ![image](https://github.com/paranext/paranext/assets/104016682/8375c29b-b847-4583-82b1-6212d10d5a67)
 
-If you see `Cannot GET /index.html` in the renderer when you start, that usually means you tried to import something from a file that isn't available in a certain process. For example, you cannot use a file from `@renderer` in the extension host or in a shared file.
+If you see `Cannot GET /index.html` in the renderer when you start, that could mean a couple of things:
+
+1. You may have deleted some files that are still being imported somewhere in the application. Check your versioning system to check for removed files.
+2. You may have tried to import something from a file that isn't available in a certain process. For example, you cannot use a file from `@renderer` in the extension host or in a shared file.
 
 ![image](https://github.com/paranext/paranext/assets/104016682/0152c417-2d87-451f-bd95-ae910c64c176)
 
