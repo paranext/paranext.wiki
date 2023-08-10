@@ -45,7 +45,7 @@ Issues found in the console output from `npm start` or running in VSCode
 
 ### `Error on papi.fetch! TypeError: fetchOriginal is not a function`
 
-If you see this error, you may not be on a new enough version of Node.js. Please make sure you are at 18.0.0 or higher. We are still looking for why else this happens and what to do to fix it - https://github.com/paranext/paranext-core/issues/229
+If you see this error, you may not be on a new enough version of Node.js. Please make sure you are at 18.0.0 or higher. You can check your version by running the command `node --version`. We are still looking for why else this happens and what to do to fix it - https://github.com/paranext/paranext-core/issues/229
 
 ## Electron Errors
 Errors that pop up in a dialog that say "Electron Encountered an Error". For example, the following image shows an electron error:
