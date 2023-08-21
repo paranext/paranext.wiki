@@ -80,6 +80,38 @@ You may be encountering an issue with certain `npm` versions. If you have `npm` 
 
 You may be encountering an issue with certain `node` versions. This issue seems to be some incompatibility between `node` and `ts-node` at time of writing. If you have `node` version 20.3.0 or similar, you may want to try [downgrading your Node.js install to LTS](https://nodejs.org/) (as of writing, `18.17.0`).
 
+### Error building extension: `Unable to resolve path to module '<some_module_in_core>'  import/no-unresolved`
+
+You may be trying to import a module that you cannot import from `papi.d.ts`. `papi.d.ts` exposes a number of `paranext-core` modules that contain types for you to use in extensions, but these modules cannot actually be imported in extension files. If you are just getting types from one of these core modules (say `'extension-host/extension-types/extension-activation-context.model'` for example), you can add `type` to your import statement to indicate that your import is only for TypeScript to see type imports but should be removed for transpiling the code.
+
+For example, the following import statement will encounter this error:
+
+```typescript
+import { ExecutionActivationContext } from 'extension-host/extension-types/extension-activation-context.model';
+```
+
+You can add `type` to solve the problem as in the following import statement:
+
+```typescript
+import type { ExecutionActivationContext } from 'extension-host/extension-types/extension-activation-context.model';
+```
+
+However, importing a function, class, const, or other similar actual JavaScript code from such core modules will not work. You will need to find the equivalent code exposed on the `papi` or use some other method to getting the functionality you are trying to achieve.
+
+For example, an import statement attempting to import functionality from a core module could look like the following:
+
+```typescript
+import { getWebView } from 'shared/services/web-view.service';
+```
+
+`getWebView` is not available to extensions from this module. You can access this function on the `papi`:
+
+```typescript
+import papi from 'papi-backend';
+
+papi.webViews.getWebView(...);
+```
+
 ## Common Procedures
 Following are some common procedures to take when troubleshooting as referenced in problems listed above.
 
