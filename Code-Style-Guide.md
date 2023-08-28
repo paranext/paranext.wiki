@@ -21,6 +21,7 @@
 - **Prefer path aliases for imports**: Prefer `import ... from '<path_alias>/...'` over `import ... from '../../<path_stuff>/...'`. We have special webpack magic that does things with these aliases, so it is likely best to use the aliases in all situations.
 - **async/await**: Use async/await by default as it's far easier to read and less error prone. If you need to use **promise/then** add a comment to document your reasoning.
 - **Throwing Errors**: Although `throw Error();` works, it is not technically correct. Always use `throw new Error();`.
+- **Specify bundled dependencies in `devDependencies`**: Because webpack bundles non-[`external`](https://webpack.js.org/configuration/externals/) imported code from a package into the final bundle, that package is no longer needed alongside the final bundled code. As such, all webpack-bundled package dependencies should be installed in `npm` as `devDependencies` with `npm install -D <package_name>`. See [this discussion](https://reviewable.io/reviews/paranext/paranext-core/380#-NcPBady7ifJq0YLZtwN) for more information.
 
 ## TypeScript Module Declaration Order
 
