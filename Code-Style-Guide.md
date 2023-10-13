@@ -18,6 +18,8 @@
     - Booleans inside of an `options` parameter for a function do not have to conform strictly to status wording. Make them as descriptive as possible to support api users well.
     - Avoid abbreviations or contractions as part of identifier names. Don't use any acronyms that are not widely accepted, and even if they are, only when necessary.
 - **Use comments to help others to read the code**: Do not state exactly what every line does with comments where it is obvious, but include the overall purpose and meaning of code with comments, especially where it does not seem to be readily apparent. We want people to be able to read our code later without too much trouble.
+- **Use `undefined` instead of `null`**: since `typeof null` is '_object_', and `undefined` is somewhat built into JS in that optional arguments default to `undefined`.
+- **Use empty array instead of `undefined`**: since empty arrays mean something. It's nice to be able to just use it.
 - **Prefer path aliases for imports**: Prefer `import ... from '<path_alias>/...'` over `import ... from '../../<path_stuff>/...'`. We have special webpack magic that does things with these aliases, so it is likely best to use the aliases in all situations.
 - **async/await**: Use async/await by default as it's far easier to read and less error prone. If you need to use **promise/then** add a comment to document your reasoning.
 - **Throwing Errors**: Although `throw Error();` works, it is not technically correct. Always use `throw new Error();`.
