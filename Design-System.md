@@ -1,1 +1,1 @@
-The draft design system for Platform.Bible can be found [here](https://paratext.notion.site/Platform-Bible-Design-System-draft-a0a41861eb654973aa1af9567f3c227c?pvs=4)
+The **draft** design system for Platform.Bible can be found [here](https://paratext.notion.site/Platform-Bible-Design-System-draft-a0a41861eb654973aa1af9567f3c227c?pvs=4)
