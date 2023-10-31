@@ -183,6 +183,7 @@ To run the packaged production version in debug mode, you must perform the follo
 4. Run **Platform.Bible** with whatever command-line arguments you want:
    * on Windows `.\Platform.Bible.exe`.
    * on Linux and macOS `./paranext`.
+   * Note: you can provide `--logLevel info` to match the log level in development or `--logLevel verbose` to receive even more logs.
 
 #### Open Chrome Developer Tools
 
