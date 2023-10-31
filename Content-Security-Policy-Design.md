@@ -3,5 +3,5 @@ Our CSP and iframe sandbox attributes are aimed toward certain goals:
 2. Code not specifically defined by the extension: only allowed to run in a different origin to the parent. Extensions may share functionality with this code via message passing and other secure connections like web assembly function sharing that do not grant more permissions than the extension code is granted and do not execute arbitrary code (e.g., downloaded code) in the same origin as the parent.
 3. With granting access to extensions to run code comes inherent security risk. We aim to create reasonable defaults that generally empower extension developers without significantly compromising security, but we also provide granular configuration to enable wider functionality that comes with more security risks. We include warnings about the consequences of these configurations where applicable.
 
-Platform.Bible Content Security Policy Design Visualization
+[Platform.Bible Content Security Policy Design Visualization](https://docs.google.com/drawings/d/1l2nNzmjmkehfwlkQ3afcNfTbTtbfen6REbSI___Ge68/edit)
 ![Platform.Bible Content Security Policy Design Visualization](https://docs.google.com/drawings/d/e/2PACX-1vTic0dc83SRlkJq33u-VAsg5Wq-UYMae3DBxHzyU-ltj00u0-mhriJ8A9D1I2fp79Cyqv5k7PIqQRtU/pub?w=960&h=720)
