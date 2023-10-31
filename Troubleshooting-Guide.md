@@ -181,7 +181,7 @@ To run the packaged production version in debug mode, you must perform the follo
    * on Windows PowerShell `$env:ELECTRON_IS_DEV=1`.
    * on Linux and macOS `export ELECTRON_IS_DEV=1`.
 4. Run **Platform.Bible** with whatever command-line arguments you want:
-   * on Windows `.\ParanextCore.exe`.
+   * on Windows `.\Platform.Bible.exe`.
    * on Linux and macOS `./paranext`.
 
 #### Open Chrome Developer Tools
