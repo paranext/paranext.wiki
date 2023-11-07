@@ -164,6 +164,14 @@ To perform a full restart, stop running the application and then run `npm stop`.
 2. At the end of any line, add a space then delete the space (or do any other meaningless "change")
 3. Save the file to trigger a restart
 
+### Debug a release/packaged build
+(taken from [here](https://stackoverflow.com/a/65870502/4953232))
+1. Run the application from the command-line and add ``--remote-debugging-port=8315`` as a parameter when launching.
+2. Open Chrome and go to ``chrome://inspect/#devices``.
+3. Click Configure and add ``localhost:8315`` as a target.
+4. Wait for Platform.Bible to appear in the **Remote Target** section (might take 30-ish seconds).
+5. Click **inspect** and that will open a new Chrome window showing Platform.Bible in inspect mode.
+
 ### Debug Mode
 
 Debug mode allows you to use Chrome DevTools to inspect the DOM and code as well as to reload the renderer.
@@ -190,14 +198,6 @@ To run the packaged production version in debug mode, you must perform the follo
 In Developer Tools, you can inspect the DOM, inspect the code, run various commands, look at local storage, and much more. In debug mode, to open the Developer Tools:
   * on Windows and Linux press _Ctrl+Shift+I_ or _F12_.
   * on macOS press _Cmd+Alt+I_ or _F12_.
-
-#### Debug a release/packaged build
-(taken from [here](https://stackoverflow.com/a/65870502/4953232))
-1. Run the application from the command-line and add ``--remote-debugging-port=8315`` as a parameter when launching.
-2. Open Chrome and go to ``chrome://inspect/#devices``.
-3. Click Configure and add ``localhost:8315`` as a target.
-4. Wait for Platform.Bible to appear in the **Remote Target** section (might take 30-ish seconds).
-5. Click **inspect** and that will open a new Chrome window showing Platform.Bible in inspect mode.
 
 #### Inspect the DOM
 
