@@ -191,6 +191,14 @@ In Developer Tools, you can inspect the DOM, inspect the code, run various comma
   * on Windows and Linux press _Ctrl+Shift+I_ or _F12_.
   * on macOS press _Cmd+Alt+I_ or _F12_.
 
+#### Debug a release/packaged build
+(taken from [here](https://stackoverflow.com/a/65870502/4953232))
+1. Run the application from the command-line and add ``--remote-debugging-port=8315`` as a parameter when launching.
+2. Open Chrome and go to ``chrome://inspect/#devices``.
+3. Click Configure and add ``localhost:8315`` as a target.
+4. Wait for Platform.Bible to appear in the **Remote Target** section (might take 30-ish seconds).
+5. Click **inspect** and that will open a new Chrome window showing Platform.Bible in inspect mode.
+
 #### Inspect the DOM
 
 In Developer Tools, click an element to inspect it. To focus the Element Inspector tool:
