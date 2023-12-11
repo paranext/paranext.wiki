@@ -78,7 +78,14 @@ You may be encountering an issue with certain `npm` versions. If you have `npm` 
 
 ### Error committing or running `npm run build:types`: `TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts" for /Users/<user>/dev/paranext-core/lib/papi-dts/edit-papi-d-ts.ts`
 
-You may be encountering an issue with certain `node` versions. This issue seems to be some incompatibility between `node` and `ts-node` at time of writing. If you have `node` version 20.3.0 or similar, you may want to try [downgrading your Node.js install to LTS](https://nodejs.org/) (as of writing, `18.17.0`).
+You may be encountering an issue with certain `node` versions. This issue seems to be some incompatibility between `node` and `ts-node` at time of writing. If you have one of the following versions or similar, you may want to try [downgrading your Node.js install to LTS](https://nodejs.org/) (as of writing, `18.17.0`):
+
+- Confirmed not working:
+  - node
+    - 20.3.0
+    - 18.19.0 (comes with npm 10.2.3)
+  - npm
+    - 10.2.3
 
 ### Error building extension: `Unable to resolve path to module '<some_module_in_core>'  import/no-unresolved`
 
