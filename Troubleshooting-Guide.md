@@ -87,6 +87,8 @@ You may be encountering an issue with certain `node` versions. This issue seems 
   - npm
     - 10.2.3
 
+[The `ts-node` issue for this problem](https://github.com/TypeStrong/ts-node/issues/1997) is still open as of current writing (12/11/23). If this is not fixed at some point in the relatively near future, we may consider using some of the workarounds mentioned or switching to another TypeScript execution library.
+
 ### Error building extension: `Unable to resolve path to module '<some_module_in_core>'  import/no-unresolved`
 
 You may be trying to import a module that you cannot import from `papi.d.ts`. `papi.d.ts` exposes a number of `paranext-core` modules that contain types for you to use in extensions, but these modules cannot actually be imported in extension files. If you are just getting types from one of these core modules (say `'extension-host/extension-types/extension-activation-context.model'` for example), you can add `type` to your import statement to indicate that your import is only for TypeScript to see type imports but should be removed for transpiling the code.
