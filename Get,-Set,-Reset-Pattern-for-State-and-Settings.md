@@ -1,0 +1,12 @@
+We want to design consistent interfaces in Platform.Bible. When implementing interfaces to value stores in Platform.Bible, following is a pattern to follow:
+
+ - For any individual state or setting, there are three operations that operate on one value: `get`, `set`, `reset`
+ - Data type - The extension developer should be able to decide the data type including whether or not the value can contain `undefined`
+   - Note: In TypeScript, `null` should be treated like it is in other parts of the code - it should never be used unless interacting with an external API that requires it or is needed for some kind of user data preservation.
+ - `get` - When getting the value, there should always be a default specified for if the value has not yet been set. If the default is needed but is not provided, throw
+ - `set` - When setting the value, `undefined` is allowed. It is different from the default. Setting to `undefined` does not revert back to default. The only way to revert to default (essentially the equivalent of not existing) is to reset the value
+ - `reset` - When resetting the value, the value is removed, and the default value is provided again in the future until the value is set again. Returns `true` if successfully reset the value, `false` otherwise.
+ - Note: setting to the same value as default is not equivalent to resetting. Setting to the same value as default sets the value to the same as default, but the value is baked in to be that default value and exists. Resetting removes the value, so the value is the same as default (and will update if default changes) and does not exist. This is comparable to C# dictionaries, for example. In C#, dictionary entries can either not exist or can exist with the default value for that data type, and those are two different states. Getting is somewhat similar to TryGetValue which returns the default value if the entry does not exist or returns the value if it does exist.
+ - Default value
+   - Some states and settings like user state and user settings have a default value provided in an extension's manifest.json. That default value should always be used. If a default value is not found, throw an exception; do not allow a default to be provided as a parameter to `get` in order to avoid confusion about where to specify default values and rules about which default value takes priority over another.
+   - Any state or setting that does not have a default value sourced from some other location (like local state - webview state and extension state) must have a default value passed into `get`.
