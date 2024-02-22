@@ -78,6 +78,11 @@ You may be encountering an issue with certain `npm` versions. If you have `npm` 
 
 ### Error committing or running `npm run build:types`: `TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts" for /Users/<user>/dev/paranext-core/lib/papi-dts/edit-papi-d-ts.ts`
 
+As of 2/22/24, we have [implemented a workaround](https://github.com/paranext/paranext-core/commit/7bb5219a0ffaf200abf9c82f1a95d02f90c74856) to what we know causes this issue ([an incompatibility](https://github.com/TypeStrong/ts-node/issues/1997) between `ts-node` and certain versions of `node`). Following is more detail on what seemed to be happening before our workaround. If you encounter this error for other reasons than due to this incompatibility, please let us know.
+
+<details><summary>Details about the incompatibility between certain versions of `node` and `ts-node`</summary>
+<p>
+
 You may be encountering an issue with certain `node` versions. This issue seems to be some incompatibility between `node` and `ts-node` at time of writing. If you have one of the following versions or similar, you may want to try [downgrading your Node.js install to LTS](https://nodejs.org/) (as of writing, `18.17.0`):
 
 - Confirmed not working:
@@ -88,6 +93,9 @@ You may be encountering an issue with certain `node` versions. This issue seems 
     - 10.2.3
 
 [The `ts-node` issue for this problem](https://github.com/TypeStrong/ts-node/issues/1997) is still open as of current writing (12/11/23). If this is not fixed at some point in the relatively near future, we may consider using some of the workarounds mentioned or switching to another TypeScript execution library.
+
+</p>
+</details> 
 
 ### Error building extension: `Unable to resolve path to module '<some_module_in_core>'  import/no-unresolved`
 
