@@ -24,6 +24,7 @@
 - **async/await**: Use async/await by default as it's far easier to read and less error prone. If you need to use **promise/then** add a comment to document your reasoning.
 - **Throwing Errors**: Although `throw Error();` works, it is not technically correct. Always use `throw new Error();`.
 - **Specify bundled dependencies in `devDependencies`**: Because webpack bundles non-[`external`](https://webpack.js.org/configuration/externals/) imported code from a package into the final bundle, that package is no longer needed alongside the final bundled code. As such, all webpack-bundled package dependencies should be installed in `npm` as `devDependencies` with `npm install -D <package_name>`. See [this discussion](https://reviewable.io/reviews/paranext/paranext-core/380#-NcPBady7ifJq0YLZtwN) for more information.
+- **Prefer TSDoc Syntax**: in TypeScript files, when creating comment documentation (above functions, for example), prefer using [TSDoc syntax](https://tsdoc.org/) (don't include types in the comment - these are what VSCode generates when you type `/**` and click enter) over [JSDoc syntax](https://jsdoc.app/about-getting-started) (include types in the comment) because those types are already included in the code in TypeScript.
 
 ## TypeScript Module Declaration Order
 
