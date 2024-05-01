@@ -55,6 +55,12 @@ Unless otherwise mentioned, please follow the Official Microsoft [C# Coding Conv
 
 Follow the [Unit testing best practices with .NET Core and .NET Standard](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices).
 
+## Code Patterns We Use
+
+- Early Return Pattern
+  - [example in JavaScript](https://gomakethings.com/the-early-return-pattern-in-javascript/)
+  - [Understanding and benefits](https://www.linkedin.com/pulse/return-early-pattern-marny-lopez-eq6je)
+
 ## Editor Guidelines
 
 - The text editor we primarily use for developing Paranext is [Visual Studio Code](https://code.visualstudio.com/). Though you do not have to use this editor, it may be the easiest and best-supported editor to use when developing Paranext.
