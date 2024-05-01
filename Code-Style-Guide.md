@@ -58,7 +58,7 @@ Follow the [Unit testing best practices with .NET Core and .NET Standard](https:
 ## Code Patterns We Use
 
 - Early Return Pattern
-  - [example in JavaScript](https://gomakethings.com/the-early-return-pattern-in-javascript/)
+  - [example in JavaScript](https://gomakethings.com/the-early-return-pattern-in-javascript/#what-is-the-early-return-pattern)
   - [Understanding and benefits](https://www.linkedin.com/pulse/return-early-pattern-marny-lopez-eq6je)
 
 ## Editor Guidelines
