@@ -60,7 +60,7 @@ Follow the [Unit testing best practices with .NET Core and .NET Standard](https:
 - Early Return Pattern
   - [example in JavaScript](https://gomakethings.com/the-early-return-pattern-in-javascript/#what-is-the-early-return-pattern)
   - [Understanding and benefits](https://www.linkedin.com/pulse/return-early-pattern-marny-lopez-eq6je)
-  - Code style: always add a blank line after early returns to indicate the code discontinuity.
+  - Code style: always add a blank line after early returns to indicate the break in the code.
 
 ## Editor Guidelines
 
