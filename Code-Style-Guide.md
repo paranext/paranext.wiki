@@ -61,6 +61,7 @@ Follow the [Unit testing best practices with .NET Core and .NET Standard](https:
   - [example in JavaScript](https://gomakethings.com/the-early-return-pattern-in-javascript/#what-is-the-early-return-pattern)
   - [Understanding and benefits](https://www.linkedin.com/pulse/return-early-pattern-marny-lopez-eq6je)
   - Code style: always add a blank line after early returns to indicate the break in the code.
+- [Get/Set/Reset for Value Stores](https://github.com/paranext/paranext/wiki/Get,-Set,-Reset-Pattern-for-Value-Stores)
 
 ## Editor Guidelines
 
