@@ -57,7 +57,7 @@ Follow the [Unit testing best practices with .NET Core and .NET Standard](https:
 
 ## Code Patterns We Use
 
-- Early Return Pattern
+- Early Return Pattern (aka [Guard Clauses](https://refactoring.guru/replace-nested-conditional-with-guard-clauses))
   - [example in JavaScript](https://gomakethings.com/the-early-return-pattern-in-javascript/#what-is-the-early-return-pattern)
   - [Understanding and benefits](https://www.linkedin.com/pulse/return-early-pattern-marny-lopez-eq6je)
   - Code style: always add a blank line after early returns to indicate the break in the code.
