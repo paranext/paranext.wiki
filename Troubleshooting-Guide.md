@@ -1,6 +1,20 @@
 # Troubleshooting Guide
 If you're having problems, this is a good first place to look! If this guide doesn't help with solving your problems or you don't see your issue here, please reach out in Platform.Bible's Discord Server (maybe in the [dev-standalone-ext](https://discord.com/channels/1064938364597436416/1108113398291497031) channel?). Feel free to suggest additions or edits to this guide when you find new troubleshooting info!
 
+## Application Issues
+
+### Mac ARM (Apple Silicon) application not running - "Platform.Bible is damaged and can't be opened"
+
+If you download and run the ARM release of Platform.Bible from [a computer running Apple Silicon](https://support.apple.com/en-us/116943), you will likely encounter a warning from Apple's Gatekeeper stating that "Platform.Bible is damaged and can't be opened. You should move it to the Trash." or something very similar (pictured below). Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including Platform.Bible since we have not yet set up application code signing on Mac).
+
+If you trust Platform.Bible and would like to run it even though it is not code signed, you will need to run the following terminal command every time you install a new version of Platform.Bible:
+
+`xattr -c /Applications/Platform.Bible.app`
+
+[`xattr -c` clears all attributes on the provided file](https://ss64.com/mac/xattr.html). Running this command removes all attributes on the currently-installed Platform.Bible application file including the quarantine flag Gatekeeper puts on unsigned ARM applications downloaded from the internet.
+
+![image](https://github.com/paranext/paranext/assets/104016682/eb87d2aa-bf45-4790-910d-59302ae871d2)
+
 ## Renderer/DevTools
 Issues found in the renderer or in DevTools
 
