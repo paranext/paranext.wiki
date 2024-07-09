@@ -5,15 +5,17 @@ If you're having problems, this is a good first place to look! If this guide doe
 
 ### Mac ARM (Apple Silicon) application not running - "Platform.Bible is damaged and can't be opened"
 
-If you download and run the ARM release of Platform.Bible from [a computer running Apple Silicon](https://support.apple.com/en-us/116943), you will likely encounter a warning from Apple's Gatekeeper stating that "Platform.Bible is damaged and can't be opened. You should move it to the Trash." or something very similar (pictured below). Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including Platform.Bible since we have not yet set up application code signing on Mac).
+If you download and run the ARM release of Platform.Bible from [a computer running Apple Silicon](https://support.apple.com/en-us/116943), you will likely encounter a warning from Apple's Gatekeeper stating that "Platform.Bible is damaged and can't be opened. You should move it to the Trash." or something very similar:
+
+![mac-arm-damaged-warning](https://github.com/paranext/paranext/assets/104016682/fea992c3-4ce7-42b5-b83a-69793c02f82c)
+
+Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including Platform.Bible since we have not yet set up application code signing on Mac).
 
 If you trust Platform.Bible and would like to run it even though it is not code signed, you will need to run the following terminal command every time you install a new version of Platform.Bible:
 
 `xattr -c /Applications/Platform.Bible.app`
 
 [`xattr -c` clears all attributes on the provided file](https://ss64.com/mac/xattr.html). Running this command removes all attributes on the currently-installed Platform.Bible application file including the quarantine flag Gatekeeper puts on unsigned ARM applications downloaded from the internet.
-
-![mac-arm-damaged-warning](https://github.com/paranext/paranext/assets/104016682/c60bd005-9a9b-4f4d-8edf-9de7f92666b3)
 
 ## Renderer/DevTools
 Issues found in the renderer or in DevTools
