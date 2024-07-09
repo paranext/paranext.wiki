@@ -13,7 +13,7 @@ If you trust Platform.Bible and would like to run it even though it is not code 
 
 [`xattr -c` clears all attributes on the provided file](https://ss64.com/mac/xattr.html). Running this command removes all attributes on the currently-installed Platform.Bible application file including the quarantine flag Gatekeeper puts on unsigned ARM applications downloaded from the internet.
 
-![image](https://github.com/paranext/paranext/assets/104016682/eb87d2aa-bf45-4790-910d-59302ae871d2)
+![mac-arm-damaged-warning](https://github.com/paranext/paranext/assets/104016682/c60bd005-9a9b-4f4d-8edf-9de7f92666b3)
 
 ## Renderer/DevTools
 Issues found in the renderer or in DevTools
