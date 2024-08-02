@@ -37,7 +37,7 @@ TODO (unfinished wiki section)
 - we use [Tailwind](https://tailwindcss.com/) classes for styling (like Shadcn does)
   - theming ready (do not overwrite colors)
   - rtl/ltr ready (do not use "left" and "right", properties, instead use "start" and "end")
-- expose and id and the props of the component you are extending
+- expose an id property and the props of the component you are extending
 - adhere to the https://github.com/paranext/paranext/wiki/Code-Style-Guide
 - file PRs, keep PRs small, check the https://github.com/paranext/paranext/wiki/Code-Review-Guide
 - to add new shadcn components: cd into `platform-bible-react` and run `npx shadcn-ui@latest add ...`
