@@ -3,6 +3,7 @@
 - The code reviewer should resolve their own comments in all cases. If the PR author makes a change, they can respond "Done" or add an explanation of their changes to signal that they have made the change.
 - For discussions that don't need to hold up a pull request, the reviewer can communicate through Discord.
 - Some review comments may be tangentially related to your code. In cases where changes seem helpful but are not relevant to your pull request, you can make a new issue and respond to the comment explaining that you have created a new issue for future work.
+- You may ask for a code review in the respective `-review` channel of the [Platform.Bible Discord server](https://discord.gg/zQ5Kh7u3)
 
 Discuss:
 - Are code reviews skippable if pair programming?
