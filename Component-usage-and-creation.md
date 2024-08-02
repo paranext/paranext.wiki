@@ -1,21 +1,21 @@
 For an easily understandable UI, we are trying to use few components, use them intentionally per purpose and consistently across the whole application.
 We are striving to create only such components that would actually be used, according to the [YAGNI principle](https://en.wikipedia.org/wiki/You_aren't_gonna_need_it).
 
-Understanding and applying the following concepts, will enable your extension to integrate seamlessley into the Platform.Bible user experience.
+Understanding and applying the following concepts will enable your extension to integrate seamlessly into the Platform.Bible user experience.
 
 ## Recommended components
-We offer a precurated list of components in [platform-bible-react](https://github.com/paranext/paranext-core/tree/main/lib/platform-bible-react), that are tested and used across Platform.Bible
+We offer a precurated list of components in [platform-bible-react](https://github.com/paranext/paranext-core/tree/main/lib/platform-bible-react) that are tested and used across Platform.Bible
 - **Basic components**: A selection of the most simple components, mainly directly taken from [Shadcn/ui](https://ui.shadcn.com/)
-- **Advanced components**: More complex components, that are built based on basic components.
+- **Advanced components**: More complex components that are built based on basic components.
 
 In case you encounter issues, please [report a bug](https://github.com/paranext/paranext-core/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) or [fork paranext-core and create a PR](https://github.com/paranext/paranext-core/fork) to fix them.
 
-You may as well use [#platform-help](https://discord.com/channels/1064938364597436416/1145777688875892906) to ask questions and watch [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849) for news and breaking changes.
+You may also use [#platform-help](https://discord.com/channels/1064938364597436416/1145777688875892906) to ask questions and watch [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849) for news and breaking changes.
 
 ### Preview app for showcase and development
-There is an unstyled component preview app to experiment with those components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as guides colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
+There is an unstyled component preview app to experiment with these components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as guides colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
 
-In future we are planning to build a well formatted component documentation out of it, that would still allow you to try out and develop components in there.
+In the future, we are planning to build a well formatted component documentation out of it that would still allow you to try out and develop components in there.
 
 To launch the preview app locally, [clone paranext-core](https://github.com/paranext/paranext-core), run `npm ci` in the root folder, cd into `lib/platform-bible-react` and run `npm run start`
 
