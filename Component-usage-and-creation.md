@@ -43,8 +43,8 @@ Components are ready to handle languages where text flows from _right to left_ o
 To accomplish this, do not use "left" and "right", properties, instead use [&rarr; logical properties](https://tailwindcss.com/docs/padding#using-logical-properties) like "start" and "end", e.g. `pr-ps-4` for a padding at the start (which is left for left-to-right layout / language).
 ### What a component needs
 - expose properties
-  - if you are extending a single component, add its props as parameters to your component, spread them onto the original component with `{...props}`, add className as a parameter and apply it to the base component (either directly or as second argument to the `cv`-function when you are adding classes to it)
-  - if you are combining different components, at least expose an id property. You may want to think about which properties of the original components you may want to expose
+  - if you are extending a single component, add its props as parameters to your component, spread them onto the original component with `{...props}`, add `className` as a parameter and apply it to the base component (either directly or as second argument to the `cv`-function when you are adding classes to it)
+  - if you are combining different components, at least expose an `id` property. You may want to think about which properties of the original components you may want to expose
 - to add new shadcn components: cd into `platform-bible-react` and run `npx shadcn-ui@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](https://github.com/paranext/paranext/wiki/Component-usage-and-creation/_edit#intentional-component-choices)
 - adhere to the https://github.com/paranext/paranext/wiki/Code-Style-Guide
 ### Process & PRs
