@@ -46,7 +46,7 @@ To accomplish this, do not use "left" and "right", properties, instead use [&rar
 - expose properties
   - if you are extending a single component, add its props as parameters to your component, spread them onto the original component with `{...props}`, add `className` as a parameter and apply it to the base component (either directly or as second argument to the `cv`-function when you are adding classes to it)
   - if you are combining different components, at least expose an `id` property. You may want to think about which properties of the original components you may want to expose
-- build your changes: cd into `platform-bible-react` and run `npm run build` + check them in
+- build your changes: cd into `platform-bible-react` and run `npm run build` + check in the output files
 
 ### Process & PRs
 - add new components to the respective page of the preview app
