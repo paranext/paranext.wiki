@@ -36,6 +36,9 @@ Where our `platform-bible-react` components do not satisfy your requirements:
 ## Principles for component development
 ### Theming and Styles
 We use [Tailwind](https://tailwindcss.com/) classes for styling (like Shadcn does) with a custom prefix `pr-`. A generic class that will reset all styles and therefore should be added to the root of all components is `pr-twp`.
+
+⚠️Currently our tailwind config and setup is only available in `platform-bible-react`. Only those tailwind classes are exported, that are used in there (tree shaking). We therefore recommend to develop ui components in there for now. You can then export and use them everywhere. To help to solve this issue, follow up on https://github.com/paranext/paranext-core/issues/978.
+
 #### Theming
 Components are **themeable**, so do not overwrite colors. When creating own components, adhear to the use of color variables per use case, e.g. use `pr-bg-card` for a card-like component to keep your components themeable ase well. You will be able to test this in the preview app.
 #### Text direction (rtl / ltr)
