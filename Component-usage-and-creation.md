@@ -48,7 +48,7 @@ To accomplish this, do not use "left" and "right", properties, instead use [&rar
   - if you are combining different components, at least expose an `id` property. You may want to think about which properties of the original components you may want to expose
 - build your changes: cd into `platform-bible-react` and run `npm run build` + check in the output files
 
-### Process & PRs
+### Process
 - add new components to the respective page of the preview app
 - adhere to the https://github.com/paranext/paranext/wiki/Code-Style-Guide
 - file PRs, keep PRs small, check the https://github.com/paranext/paranext/wiki/Code-Review-Guide
