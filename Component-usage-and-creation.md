@@ -11,8 +11,10 @@ We offer a precurated list of components in [platform-bible-react](https://githu
 - **Shared editor**: The [shared scripture editor](https://github.com/BiblioNexus-Foundation/scripture-editors/) that Platform uses is developed as a spearate project by multiple organisations
 
 In case you encounter issues, please [report a bug](https://github.com/paranext/paranext-core/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) or [fork paranext-core](https://github.com/paranext/paranext-core/fork) and [create a PR](#process) to fix them.
+See [Principles for component development](#principles-for-component-development)
 
 You may also use [#platform-help](https://discord.com/channels/1064938364597436416/1145777688875892906) to ask questions and watch [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849) for news and breaking changes.
+We would like to stay in touch with you ❤️
 
 ### Preview app for showcase and development
 There is an unstyled component preview app to experiment with these components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as guides colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
