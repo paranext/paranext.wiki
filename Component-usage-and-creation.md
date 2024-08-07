@@ -10,7 +10,7 @@ We offer a precurated list of components in [platform-bible-react](https://githu
 - **Advanced components**: More complex components that are built based on basic components.
 - **Shared editor**: The [shared scripture editor](https://github.com/BiblioNexus-Foundation/scripture-editors/) that Platform uses is developed as a spearate project by multiple organisations
 
-In case you encounter issues, please [report a bug](https://github.com/paranext/paranext-core/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) or [fork paranext-core and create a PR](https://github.com/paranext/paranext-core/fork) to fix them.
+In case you encounter issues, please [report a bug](https://github.com/paranext/paranext-core/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) or [fork paranext-core](https://github.com/paranext/paranext-core/fork) and [create a PR](#process) to fix them.
 
 You may also use [#platform-help](https://discord.com/channels/1064938364597436416/1145777688875892906) to ask questions and watch [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849) for news and breaking changes.
 
