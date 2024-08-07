@@ -14,7 +14,7 @@ In case you encounter issues, please [report a bug](https://github.com/paranext/
 See [Principles for component development](#principles-for-component-development)
 
 You may also use [#platform-help](https://discord.com/channels/1064938364597436416/1145777688875892906) to ask questions and watch [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849) for news and breaking changes.
-We would like to stay in touch with you ❤️
+We would love to stay in touch with you ❤️
 
 ### Preview app for showcase and development
 There is an unstyled component preview app to experiment with these components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as guides colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
