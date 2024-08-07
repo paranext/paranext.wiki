@@ -17,7 +17,7 @@ You may also use [#platform-help](https://discord.com/channels/10649383645974364
 We would love to stay in touch with you ❤️
 
 ### Preview app for showcase and development
-There is an unstyled component preview app to experiment with these components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as guides colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
+There is an unstyled component preview app to experiment with these components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as quick guides around colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
 
 In the future, we are planning to build a well formatted component documentation out of it that would still allow you to try out and develop components in there.
 
