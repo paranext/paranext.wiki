@@ -23,7 +23,7 @@ In the future, we are planning to build a well formatted component documentation
 
 To launch the preview app locally, [clone paranext-core](https://github.com/paranext/paranext-core), run `npm ci` in the root folder, cd into `lib/platform-bible-react` and run `npm run start`
 
-## Theming
+### Theming
 `platform-bible-react` components come with 2 themes: a default theme inherited from Shadcn and a Paratext Studio Style. Both offer a dark and light theme. You would only need to change the theme in case you are building a new app based on Platform. See [Principles for component development](#principles-for-component-development) for more information.
 
 ## Your requirements
@@ -47,16 +47,20 @@ Components are **themeable**, so do not overwrite colors. When creating own comp
 #### Text direction (rtl / ltr)
 Components are ready to handle languages where text flows from _right to left_ or _left to right_. They do not only support the flow of the text, but would also change the layout of the component. You can try this in the preview app.
 To accomplish this, do not use "left" and "right", properties, instead use [&rarr; logical properties](https://tailwindcss.com/docs/padding#using-logical-properties) like "start" and "end", e.g. `pr-ps-4` for a padding at the start (which is left for left-to-right layout / language).
-### What a component needs
-- to add new shadcn components: cd into `platform-bible-react` and run `npx shadcn-ui@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices)
+
+### Process for modifying or creating components
+- adhere to the https://github.com/paranext/paranext/wiki/Code-Style-Guide
+- after creating or modifying components, add them to the respective page of the preview app
+- build your changes: cd into `platform-bible-react` and run `npm run build` + check in the output files
+- file PRs, keep PRs small, check the https://github.com/paranext/paranext/wiki/Code-Review-Guide
+
+### New component requirements
+For a decision tree which components to use, modify or create, look [above](#your-requirements)
+#### new shadcn components
+- to add new shadcn components: cd into `platform-bible-react` and run `npx shadcn-ui@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices). For those do not modify them (besides what prettier will do and if linting complains check with the team).
+#### your new components
 - expose properties
   - if you are extending a single component, add its props as parameters to your component, spread them onto the original component with `{...props}`, add `className` as a parameter and apply it to the base component (either directly or as second argument to the `cv`-function when you are adding classes to it)
   - if you are combining different components, at least expose an `id` property. You may want to think about which properties of the original components you may want to expose
-- build your changes: cd into `platform-bible-react` and run `npm run build` + check in the output files
-
-### Process
-- add new components to the respective page of the preview app
-- adhere to the https://github.com/paranext/paranext/wiki/Code-Style-Guide
-- file PRs, keep PRs small, check the https://github.com/paranext/paranext/wiki/Code-Review-Guide
 
 ![grafik](https://github.com/user-attachments/assets/a69b2380-2ff6-4b75-8ce0-09d8355dc74b)
