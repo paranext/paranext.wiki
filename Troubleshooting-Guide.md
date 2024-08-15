@@ -17,6 +17,10 @@ If you trust Platform.Bible and would like to run it even though it is not code 
 
 [`xattr -c` clears all attributes on the provided file](https://ss64.com/mac/xattr.html). Running this command removes all attributes on the currently-installed Platform.Bible application file including the quarantine flag Gatekeeper puts on unsigned ARM applications downloaded from the internet.
 
+### Send/Receive is not working - registration is not set up
+
+If you are using Paratext 10 Studio and see an error in the Send/Receive dialog suggesting you make sure your registration is set up properly, you may need to [set up your Paratext Registry registration info](https://github.com/paranext/paranext/wiki/Set-up-Send-Receive-Functionality).
+
 ## Renderer/DevTools
 Issues found in the renderer or in DevTools
 
