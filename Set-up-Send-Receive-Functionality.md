@@ -25,12 +25,18 @@ Please choose one of the following options to set up your computer to use Send/R
         - Default installation path (for all Linux): `/usr/bin/hg` (or `/usr/local/bin/hg` or `/opt/local/bin/hg`)
       - Mac: https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg
         - Default installation path: `/Applications/TortoiseHg.app/Contents/MacOS/hg` (or `/usr/bin/hg` or `/opt/local/bin/hg`)
+        - Note: on an ARM (Apple Silicon) Mac, you may need to run `xattr -c /Applications/TortoiseHg.app` to disable Gatekeeper's quarantine if you trust TortoiseHg. [More info](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)
     - Note: if you install Mercurial in a different location than these paths, you may have to specify the path using the setting "Mercurial (hg) Executable Path" (`platform.hgExecutablePath`)
-2. Choose one of the following:
-    - Copy `InternetSettings.xml` and `RegistrationInfo.xml` from a Windows machine that has already set up registration information in Paratext 9 from the Windows directory `%localappdata%/Paratext95` to the Mac or Linux directory `~/.local/share/Paratext95` (or if `Paratext95` does not exist, use `Paratext94` or whichever Paratext directory you can find in `~/.local/share` that is the latest version)
-    - Create your own `~/.local/share/Paratext95/InternetSettings.xml` and `~/.local/share/Paratext95/RegistrationInfo.xml` based on the templates below.
-      - Change `SelectedServer` to `Production` if you want to use the production server.
-      - Choose between `Enabled`, `VpnRequired`, `Disabled`, and `ProxyOnly` for `PermittedInternetUse`
+2. Set up `InternetSettings.xml` and `RegistrationInfo.xml`:
+    - These files are in the following directories:
+      - Windows: `%localappdata%/Paratext95`
+      - Linux: `~/.local/share/Paratext95`
+      - Mac: `~/Library/Application Support/Paratext95`
+    - Choose one method to set up these files:
+      - Copy `InternetSettings.xml` and `RegistrationInfo.xml` from a Windows machine that has already set up registration information in Paratext 9 from the Windows directory `%localappdata%/Paratext95` to the appropriate directory on your computer.
+      - Create your own `InternetSettings.xml` and `RegistrationInfo.xml` in the appropriate directory on your computer based on the templates below.
+        - Change `SelectedServer` to `Production` if you want to use the production server.
+        - Choose between `Enabled`, `VpnRequired`, `Disabled`, and `ProxyOnly` for `PermittedInternetUse`
 
 Sample `InternetSettings.xml`:
 
