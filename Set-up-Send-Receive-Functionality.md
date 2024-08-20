@@ -22,7 +22,7 @@ Please choose one of the following options to set up your computer to use Send/R
       - Windows: https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe
         - Default installation path: `C:/Program Files/Mercurial/hg.exe` (or `C:/Program Files/Paratext 9/Repository/HgResources/Mercurial/hg.exe` or `C:/Program Files/TortoiseHg/hg.exe`)
       - Ubuntu: run `sudo apt-get install mercurial`
-        - Default installation path: `/usr/bin/hg` (or `/usr/local/bin/hg` or `/opt/local/bin/hg`)
+        - Default installation path (for all Linux): `/usr/bin/hg` (or `/usr/local/bin/hg` or `/opt/local/bin/hg`)
       - Mac: https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg
         - Default installation path: `/Applications/TortoiseHg/Contents/.../hg` (or `/usr/bin/hg` or `/opt/local/bin/hg`)
     - Note: if you install Mercurial in a different location than these paths, you may have to specify the path using the setting "Mercurial (hg) Executable Path" (`platform.hgExecutablePath`)
