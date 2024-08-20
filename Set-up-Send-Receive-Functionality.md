@@ -24,10 +24,10 @@ Please choose one of the following options to set up your computer to use Send/R
       - Ubuntu: run `sudo apt-get install mercurial`
         - Default installation path (for all Linux): `/usr/bin/hg` (or `/usr/local/bin/hg` or `/opt/local/bin/hg`)
       - Mac: https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg
-        - Default installation path: `/Applications/TortoiseHg/Contents/.../hg` (or `/usr/bin/hg` or `/opt/local/bin/hg`)
+        - Default installation path: `/Applications/TortoiseHg.app/Contents/MacOS/hg` (or `/usr/bin/hg` or `/opt/local/bin/hg`)
     - Note: if you install Mercurial in a different location than these paths, you may have to specify the path using the setting "Mercurial (hg) Executable Path" (`platform.hgExecutablePath`)
 2. Choose one of the following:
-    - Copy `InternetSettings.xml` and `RegistrationInfo.xml` from a Windows machine that has already set up registration information in Paratext 9 from the Windows directory `%localappdata%/Paratext95` to the Mac or Linux directory `~/.local/share/Paratext95`
+    - Copy `InternetSettings.xml` and `RegistrationInfo.xml` from a Windows machine that has already set up registration information in Paratext 9 from the Windows directory `%localappdata%/Paratext95` to the Mac or Linux directory `~/.local/share/Paratext95` (or if `Paratext95` does not exist, use `Paratext94` or whichever Paratext directory you can find in `~/.local/share` that is the latest version)
     - Create your own `~/.local/share/Paratext95/InternetSettings.xml` and `~/.local/share/Paratext95/RegistrationInfo.xml` based on the templates below.
       - Change `SelectedServer` to `Production` if you want to use the production server.
       - Choose between `Enabled`, `VpnRequired`, `Disabled`, and `ProxyOnly` for `PermittedInternetUse`
