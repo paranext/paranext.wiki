@@ -4,4 +4,4 @@ This table contains important version information about Platform.Bible. You may 
 |------------------|----------------------------|------------------|
 | 0.3.0*           | 0.0.1                      | 27.3.3           |
 
-* Indicates this version has not been released or finalized. Information in this row may change prior to this version's release.
+\* Indicates this version has not been released or finalized. Information in this row may change prior to this version's release.
