@@ -26,7 +26,7 @@ Please choose one of the following options to set up your computer to use Send/R
       - Mac: https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg
         - Default installation path: `/Applications/TortoiseHg.app/Contents/MacOS/hg` (or `/usr/bin/hg` or `/opt/local/bin/hg`)
         - Note: on an ARM (Apple Silicon) Mac, you may need to run `xattr -c /Applications/TortoiseHg.app` to disable Gatekeeper's quarantine if you trust TortoiseHg. [More info](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)
-    - Note: if you install Mercurial in a different location than these paths, you may have to specify the path using the setting "Mercurial (hg) Executable Path" (`platform.hgExecutablePath`)
+    - Note: if you install Mercurial in a different location than these paths, you may have to specify the path using the setting "Mercurial Config -> Mercurial (hg) Executable Path" (`platform.hgExecutablePath`)
 2. Set up `InternetSettings.xml` and `RegistrationInfo.xml`:
     - These files are in the following directories:
       - Windows: `%localappdata%/Paratext95`
