@@ -1,0 +1,24 @@
+## Platform.Bible Wiki
+
+[Wiki - Home](Home)
+
+### User Pages
+- https://platform.bible
+- https://paratextstudio.org
+- https://paratextecosystem.org
+- Getting Started with Platform.Bible and Paratext 10 Studio
+- [Set up Send/Receive Functionality](Set-up-Send-Receive-Functionality)
+- [Troubleshooting Guide](Troubleshooting-Guide)
+
+### Developer Pages
+- [Info Links Page](https://github.com/paranext/paranext-core/wiki/Platform.Bible-and-Paratext-10-Studio)
+- [Software Version Info](Software-Version-Info)
+- [Code Review Guide](Code-Review-Guide)
+- [Code Style Guide](Code-Style-Guide)
+- [Component usage and creation](Component-usage-and-creation)
+- [Content Security Policy Design](Content-Security-Policy-Design)
+- [Design System](Design-System)
+- [Extension Guide](Extension-Guide)
+- [Get, Set, Reset Pattern for Value Stores](Get,-Set,-Reset-Pattern-for-Value-Stores)
+- [Product Discussion Topics](Product-Discussion-Topics)
+- [Troubleshooting Guide](Troubleshooting-Guide)
