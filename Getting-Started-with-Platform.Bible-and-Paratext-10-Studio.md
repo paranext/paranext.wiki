@@ -1,0 +1,25 @@
+## Installing Platform.Bible or Paratext 10 Studio
+
+Platform.Bible and Paratext 10 Studio are not yet ready for users. Currently, viewing or editing projects in this software may result in data loss. If you would still like to try them, follow these instructions:
+
+- You can [download early releases of Platform.Bible here on GitHub](https://github.com/paranext/paranext-core/releases).
+- Please [reach out on Discord](https://discord.gg/jKPr4Trn73) for an early release of Paratext 10 Studio. We will update here soon when we have public links that are ready to distribute.
+
+There are a few additional steps you may need to take to run this software. Please see the [Users](https://github.com/paranext/paranext-core/tree/main?tab=readme-ov-file#users) section of the `paranext-core` readme for more information.
+
+## Loading Scripture projects
+
+To load Scripture projects, perform the following steps:
+
+1. To avoid data loss, make a backup of your project that you do not open with Platform.Bible or Paratext 10 Studio.
+2. Make sure the projects are in unzipped Paratext 9-compatible format. If the projects work in Paratext 9 (e.g. you are copying your projects from `C:/My Paratext 9 Projects`), no action is necessary.
+3. Place the projects in the appropriate projects folder based on your Operating System:
+  - Windows: `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`
+  - Mac and Linux: `~/.platform.bible/projects/Paratext 9 Projects`
+
+Now, you can open Platform.Bible or Paratext 10 Studio, click the menu button in the top left corner, click "Open Scripture Editor", choose your project, and open it!
+
+![image](https://github.com/user-attachments/assets/69794f83-cd7c-4338-a3d4-dfc59a097c4e)
+
+Note: If you do not see your project in the dialog that appears when you click "Open Scripture Editor", try clicking "Open Resource Viewer" instead and see if it appears there. If so, and you want to edit this project, you need to edit the project's `Settings.xml` file and change the `Editable` element from `F` to `T`. Please only do this if you are an admin on the project and understand the implications.
+Note: Zipped resources are not supported at this time.
