@@ -6,7 +6,7 @@
 - https://platform.bible
 - https://paratextstudio.org
 - https://paratextecosystem.org
-- Getting Started with Platform.Bible and Paratext 10 Studio
+- [Getting Started with Platform.Bible and Paratext 10 Studio](Getting-Started-with-Platform.Bible-and-Paratext-10-Studio)
 - [Set up Send/Receive Functionality](Set-up-Send-Receive-Functionality)
 - [Troubleshooting Guide](Troubleshooting-Guide)
 
