@@ -1,3 +1,5 @@
 Welcome to the Platform.Bible wiki!
-![pt-react-1024](https://user-images.githubusercontent.com/104016682/214695324-73562226-9777-4fe5-b922-95177ab47fed.png)
-[Test File.zip](https://github.com/paranext/paranext/files/10503876/Test.File.zip)
+
+Here, you will find information regarding how to develop Platform.Bible. Additionally, there are some user guides for Platform.Bible and Paratext 10 Studio.
+
+Please navigate to relevant pages using the sidebar.
