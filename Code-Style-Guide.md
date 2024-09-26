@@ -88,5 +88,10 @@ Follow these rules when considering using existing or creating new localized str
 - **Be careful with counts and ordinals**: Counting word forms like "1 puppy" vs "100 puppies" and ordinals like "1st" vs "2nd" are localized with vastly different rules in different languages. Please be cautious when creating strings including these kinds of words. Consider rewording to avoid using them. Example: Instead of "1 puppy", use "Puppies: 1"
 - **Use an ellipsis for a menu item opening a dialog**: If a menu item's primary purpose is to open a dialog, add an ellipsis "..." at the end of the string. Example: "Send/Receive projects..." has an ellipsis because it does nothing more than opening a dialog. "Send/Receive this project", on the other hand, primarily executes a Send/Receive on the project to which the menu belongs; it also opens a screen reporting the changes made, but that is not its primary purpose.
 
+## shadcn/ui Guidelines
 
+When editing styles in a shadcn/ui file, please follow these guidelines:
 
+- **Add pr-twp**: At the front of the class list at the top level of every exported component, add `pr-twp` to make sure the [scoped](https://www.npmjs.com/package/tailwindcss-scoped-preflight?activeTab=readme) [Tailwind Preflight](https://tailwindcss.com/docs/preflight) is applied properly to the components wherever they are used. (No need to consult UX or leave a comment about this)
+- **Consult UX**: UX has a certain understanding of what the shadcn/ui components look like and how to use them to build UIs. When changing how the components look, please discuss with UX to make sure they agree with changes you are making.
+- **Leave a specific comment about the change**: When changing styles or other parts of shadcn/ui components, be sure to leave a comment explaining exactly what you did and why. For example, if you changed a checkbox's padding because UX said they wanted it, add a comment like "Changed pr-p-1 to pr-p-2 according to UX specifications".
