@@ -12,7 +12,7 @@ There are a few additional steps you may need to take to run this software. Plea
 
 To load Scripture projects from Paratext 9, perform the following steps:
 
-1. Ideally, use a test or training project. If you choose to accept the risk of data loss by using an active Paratext 9 project, first make a backup of your project in Paratext 9.
+1. Ideally, use a test or training project. If you choose to accept the risk of data loss by using an active Paratext 9 project, first make a backup of your project in Paratext 9. Do not open the backup from Paratext 9 in Platform.Bible or Paratext 10 Studio.
 2. Make sure the projects are in unzipped Paratext 9-compatible format. If the projects work in Paratext 9 (e.g. you are copying your projects from `C:/My Paratext 9 Projects`), no action is necessary.
 3. Place the projects in the appropriate projects folder based on your application and Operating System:
   - Platform.Bible
