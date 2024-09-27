@@ -27,4 +27,5 @@ Now, you can open Platform.Bible or Paratext 10 Studio, click the menu button in
 ![image](https://github.com/user-attachments/assets/69794f83-cd7c-4338-a3d4-dfc59a097c4e)
 
 Note: If you do not see your project in the dialog that appears when you click "Open Scripture Editor", try clicking "Open Resource Viewer" instead and see if it appears there. If so, and you want to edit this project, you need to edit the project's `Settings.xml` file and change the `Editable` element from `F` to `T`. Please only do this if you are an admin on the project and understand the implications.
+Note: You will only be able to edit Scripture that you have permissions to edit in Paratext 9.
 Note: Zipped resources are not supported at this time.
