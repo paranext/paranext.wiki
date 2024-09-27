@@ -1,6 +1,7 @@
 ## Installing Platform.Bible or Paratext 10 Studio
 
-Platform.Bible and Paratext 10 Studio are not yet ready for users. Currently, viewing or editing projects in this software may result in data loss. If you would still like to try them, follow these instructions:
+> [!WARNING]  
+> Platform.Bible and Paratext 10 Studio are not yet ready for users. Currently, viewing or editing projects in this software may result in data loss. If you would still like to try them, follow these instructions:
 
 - You can [download early releases of Platform.Bible here on GitHub](https://github.com/paranext/paranext-core/releases).
 - Please [reach out on Discord](https://discord.gg/jKPr4Trn73) for an early release of Paratext 10 Studio. We will update here soon when we have public links that are ready to distribute.
@@ -9,9 +10,9 @@ There are a few additional steps you may need to take to run this software. Plea
 
 ## Loading Scripture projects
 
-To load Scripture projects, perform the following steps:
+To load Scripture projects from Paratext 9, perform the following steps:
 
-1. To avoid data loss, make a backup of your project that you do not open with Platform.Bible or Paratext 10 Studio.
+1. Ideally, use a test or training project. If you choose to accept the risk of data loss by using an active Paratext 9 project, first make a backup of your project in Paratext 9.
 2. Make sure the projects are in unzipped Paratext 9-compatible format. If the projects work in Paratext 9 (e.g. you are copying your projects from `C:/My Paratext 9 Projects`), no action is necessary.
 3. Place the projects in the appropriate projects folder based on your application and Operating System:
   - Platform.Bible
