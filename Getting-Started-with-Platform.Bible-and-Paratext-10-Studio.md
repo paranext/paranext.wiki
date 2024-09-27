@@ -13,9 +13,13 @@ To load Scripture projects, perform the following steps:
 
 1. To avoid data loss, make a backup of your project that you do not open with Platform.Bible or Paratext 10 Studio.
 2. Make sure the projects are in unzipped Paratext 9-compatible format. If the projects work in Paratext 9 (e.g. you are copying your projects from `C:/My Paratext 9 Projects`), no action is necessary.
-3. Place the projects in the appropriate projects folder based on your Operating System:
-  - Windows: `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`
-  - Mac and Linux: `~/.platform.bible/projects/Paratext 9 Projects`
+3. Place the projects in the appropriate projects folder based on your application and Operating System:
+  - Platform.Bible
+    - Windows: `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`
+    - Mac and Linux: `~/.platform.bible/projects/Paratext 9 Projects`
+  - Paratext 10 Studio
+    - Windows: `%USERPROFILE%/.paratext-10-studio/projects/Paratext 9 Projects`
+    - Mac and Linux: `~/.paratext-10-studio/projects/Paratext 9 Projects`
 
 Now, you can open Platform.Bible or Paratext 10 Studio, click the menu button in the top left corner, click "Open Scripture Editor", choose your project, and open it!
 
