@@ -228,7 +228,7 @@ To run the packaged production version in debug mode, you must perform the follo
 4. Run **Platform.Bible** with whatever command-line arguments you want:
    * on Windows `.\Platform.Bible.exe`.
    * on Linux and macOS `./paranext`.
-   * Note: you can provide `--logLevel info` to match the log level in development or `--logLevel verbose` to receive even more logs.
+   * Note: you can provide `--logLevel info` to match the log level in development or `--logLevel verbose` to receive even more logs. Also see the [Log file location](#log-file-location).
 
 #### Open Chrome Developer Tools
 
@@ -247,3 +247,21 @@ In Developer Tools, click an element to inspect it. To focus the Element Inspect
 To force reload the window:
   * on Windows and Linux press _Ctrl+R_ or _F5_.
   * on macOS press _Cmd+R_ or _F5_.
+
+### Log file location
+
+You may need to read the logs or send them to a developer. Logs are in different locations depending on if you are running in development, your Operating System, and which application you are running. The path is based on [Electron's `userData` path](https://www.electronjs.org/docs/latest/api/app#appgetpathname) with `/logs/main.log` appended. You will find the log file in the following location:
+
+- Running in production (this is common for regular users; either you downloaded the application or you packaged it from source code):
+  - Platform.Bible
+    - Windows: `%APPDATA%/platform.bible/logs/main.log`
+    - Mac: `~/Library/Application Support/platform.bible/logs/main.log`
+    - Linux: `~/.config/platform.bible/logs/main.log`
+  - Paratext 10 Studio
+    - Windows: `%APPDATA%/paratext-10-studio/logs/main.log`
+    - Mac: `~/Library/Application Support/paratext-10-studio/logs/main.log`
+    - Linux: `~/.config/paratext-10-studio/logs/main.log`
+- Running in development from the source code (all applications):
+  - Windows: `%APPDATA%/Electron/logs/main.log`
+  - Mac: `~/Library/Application Support/Electron/logs/main.log`
+  - Linux: `~/.config/Electron/logs/main.log`
