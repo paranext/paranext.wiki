@@ -1,7 +1,7 @@
 ## Installing Platform.Bible or Paratext 10 Studio
 
 > [!WARNING]  
-> Platform.Bible and Paratext 10 Studio are not yet ready for users. Currently, viewing or editing projects in this software may result in data loss. If you would still like to try them, follow these instructions:
+> Platform.Bible and Paratext 10 Studio are not yet recommended for use with active translation projects (except by invitation from the development team). Currently, viewing or editing projects in this software may result in data loss. If you would still like to try them, follow these instructions:
 
 - You can [download early releases of Platform.Bible here on GitHub](https://github.com/paranext/paranext-core/releases).
 - Please [reach out on Discord](https://discord.gg/jKPr4Trn73) for an early release of Paratext 10 Studio. We will update here soon when we have public links that are ready to distribute.
