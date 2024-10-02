@@ -1,4 +1,4 @@
-To set up Paratext 10 Studio for using Send/Receive, you'll need
+Send/Receive may not work in Paratext Studio without some setup. 
 1. An account on the Paratext Registry,
 2. Create registration files
 	- with Paratext 9 or
