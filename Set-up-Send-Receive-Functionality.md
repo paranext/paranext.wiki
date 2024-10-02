@@ -1,0 +1,1 @@
+Moved to [How to make Send Receive work in Paratext 10 Studio](How-to-make-Send-Receive-work-in-Paratext-10-Studio)
