@@ -1,34 +1,45 @@
-Send/Receive may not work in Paratext Studio without some setup. 
-1. An account on the Paratext Registry,
+Send/Receive may not work in Paratext 10 Studio without some setup:
+1. Have or create an account on the Paratext Registry,
 2. Create registration files
 	- with Paratext 9 or
 	- with a template file,
 3. Place registration files where Paratext 10 Studio expects them, and
 4. Install Mercurial
 
-This process will likely improve after [#971](https://github.com/paranext/paranext-core/issues/971). Users who already have Send/Receive working in Paratext 9 can skip to [Step 3](#3-place-registration-files-on-your–computer). 
+Users who already have Send/Receive working in Paratext 9 on the same computer on which they want to use Send/Receive in Paratext 10 Studio should not have to do anything additional; it should work properly.
+
+Users who already have Send/Receive working in Paratext 9 on a different computer than the one on which they want to use Send/Receive in Paratext 10 Studio can skip to [Step 2](#2-Create-Registration-Files). 
+
+This process will likely improve after [#971](https://github.com/paranext/paranext-core/issues/971).
 
 ## 1. Get a Paratext Registry account
+
+*Skip this step if you already have Paratext 9 Send/Receive working on any computer.*
 
 Follow Paratext 9's [registration instructions](https://paratext.org/registration/), either on the
 - [Paratext Registry](https://registry.paratext.org/) or the
 - [Paratext Registry (development)](https://registry-dev.paratext.org/)
 
-## 2a. Create registration files with Paratext 9 
+## 2. Create registration files
 
-Step 1–2 are already done for people who already have Paratext 9 Send/Receive working on a Microsoft Windows computer.
+*Skip this step if you already have Paratext 9 Send/Receive working on the computer on which you want to use Send/Receive in Paratext 10 Studio.*
+
+Users must create registration files on the computer on which they want to use Send/Receive in Paratext 10 Studio using one of the following methods:
+
+### 2a. Create registration files with Paratext 9 
 
 1. Install Paratext 9
 2. Enter registration info in Paratext 9
 3. If you're running Paratext 10 Studio on the same computer, you're done. 
-4. Otherwise, copy these registration files for use on your Paratext 10 Studio computer in Step 3:
+4. Otherwise, copy these registration files to your Paratext 10 Studio computer for use in Step 3:
     * `%localappdata%/Paratext95/InternetSettings.xml` and 
     * `%localappdata%/Paratext95/RegistrationInfo.xml`
 
-## 2b. Create registration files with a template
+### 2b. Create registration files with a template
+
 Create your own registration files based on these templates.
 
-`RegistrationInfo.xml` template:
+#### `RegistrationInfo.xml` template:
 
 ```xml filename="RegistrationInfo.xml"
 <?xml version="1.0" encoding="utf-8"?>
@@ -39,8 +50,10 @@ Create your own registration files based on these templates.
   <SupporterName />
 </RegistrationData>
 ```
+
+Replace `YOUR-NAME`, `YOUR-PARATEXT-REGISTRATION-CODE`, and `YOUR-EMAIL@EXAMPLE.COM` with your information from the Paratext Registry.
  
-`InternetSettings.xml` template:
+#### `InternetSettings.xml` template:
 
 ```xml filename="InternetSettings.xml"
 <?xml version="1.0" encoding="utf-8"?>
@@ -51,17 +64,15 @@ Create your own registration files based on these templates.
 </InternetSettingsMemento>
 ```
 
-Replace,  `YOUR-NAME`, `YOUR-PARATEXT-REGISTRATION-CODE` , and `YOUR-EMAIL@EXAMPLE.COM` with your information from the Paratext Registry.
-
-#### Configuration Options
+Configuration Options:
  - Change the value of `<SelectedServer>` to `Production` if you want to use the production server.
-  - Choose a value from `Enabled`, `VpnRequired`, `Disabled`, and `ProxyOnly` for `<PermittedInternetUse>`.
+ - For `<PermittedInternetUse>`, choose a value from `Enabled`, `VpnRequired`, `Disabled`, and `ProxyOnly`.
 
 ## 3. Place registration files on your computer
 
-If you’re running Paratext 9 with on the same computer as Paratext Studio, you’re done. Paratext Studio knows where to find Paratext 9's registration files.
+If you’re running Paratext 9 with on the same computer as Paratext 10 Studio, you’re done. Paratext 10 Studio knows where to find Paratext 9's registration files.
 
-Otherwise, place the registration files from Step 2 in locations where Paratext Studio expects them.
+Otherwise, place the registration files from Step 2 in locations where Paratext 10 Studio expects them.
 
 On Windows
 *  `%localappdata%/Paratext95/InternetSettings.xml` and 
@@ -77,7 +88,7 @@ On Linux
 
 
 ## 4. Install Mercurial 
-Mercurial is the revision control tool used by Send/Receive.  We recommend version [4.8.2](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe), but versions 4.3–6.1.4 should all work.
+Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–6.1.4 should all work.
 
 [Download Mercurial](https://wiki.mercurial-scm.org/Download) and install it.  
 Then make sure Paratext 10 Studio can find it.
@@ -85,6 +96,8 @@ Then make sure Paratext 10 Studio can find it.
 #### Windows
 Mercurial is installed at an expected location by Paratext 9.  
 If you choose not to install Paratext 9, install Mercurial or TortoiseHG directly.
+
+[Recommended Mercurial 4.8.2 for Windows direct download link](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe)
 
 #### Linux
 Install Mercurial or TortoiseHG with the above guide or a package installer
@@ -101,21 +114,27 @@ brew install mercurial                    # Get Mercurial with Homebrew, or
 brew install tortoisehg                   # Get TortoiseHG with Homebrew
 xattr -c /Applications/TortoiseHg.app     # Disable quarantine
 ```
-On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg. 
+On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg.
+
+[Recommended TortoiseHg 5.3.2 for macOS direct download link](https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg)
 
 #### Expected installation paths
-Paratext Studio will look for Mercurial at selected paths.
+Paratext 10 Studio will look for Mercurial at specific paths.
 
 Windows
   * `C:/Program Files/Mercurial/hg.exe` or
   * `C:/Program Files/Paratext 9/Repository/HgResources/Mercurial/hg.exe` or 
   * `C:/Program Files/TortoiseHg/hg.exe`
 
-Linux and macOS
+Linux
 * `/usr/bin/hg` or
 * `/usr/local/bin/hg` or 
 * `/opt/local/bin/hg` or
-* `/Applications/TortoiseHg.app/Contents/MacOS/hg`
+
+macOS
+* `/Applications/TortoiseHg.app/Contents/MacOS/hg` or
+* `/usr/bin/hg` or
+* `/opt/local/bin/hg` or
 
 If you install Mercurial in a different location, you may need to 
 * create a softlink to an expected location, or
