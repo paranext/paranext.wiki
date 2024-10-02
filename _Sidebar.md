@@ -7,7 +7,7 @@
 - https://paratextstudio.org
 - https://paratextecosystem.org
 - [Getting Started with Platform.Bible and Paratext 10 Studio](Getting-Started-with-Platform.Bible-and-Paratext-10-Studio)
-- [Set up Send/Receive Functionality](Set-up-Send-Receive-Functionality)
+- [How to make Send Receive work in Paratext 10 Studio](How-to-make-Send-Receive-work-in-Paratext-10-Studio)
 - [Troubleshooting Guide](Troubleshooting-Guide)
 
 ### Developer Pages
