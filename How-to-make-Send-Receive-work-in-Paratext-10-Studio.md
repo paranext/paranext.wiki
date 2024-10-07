@@ -1,12 +1,12 @@
-Send/Receive may not work in Paratext 10 Studio without some setup:
+Send/Receive should work find out-of-the-box if you already have Paratext 9 installed and registered on the same machine as Paratext 10 Studio.
+
+Everyone else will need to do some setup:
 1. Have or create an account on the Paratext Registry,
 2. Create registration files
 	- with Paratext 9 or
 	- with a template file,
 3. Place registration files where Paratext 10 Studio expects them, and
 4. Install Mercurial
-
-Users who already have Send/Receive working in Paratext 9 on the same computer on which they want to use Send/Receive in Paratext 10 Studio should not have to do anything additional; it should work properly.
 
 Users who already have Send/Receive working in Paratext 9 on a different computer than the one on which they want to use Send/Receive in Paratext 10 Studio can skip to [Step 2](#2-Create-Registration-Files). 
 
