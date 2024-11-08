@@ -57,11 +57,11 @@ To accomplish this, do not use "left" and "right", properties, instead use [&rar
 For a decision tree to see which components to use, modify or create, look [above](#your-requirements)
 
 #### New shadcn components
-- To add new shadcn components: cd into `platform-bible-react` and run `npx shadcn-ui@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices). For shadcn components, do not modify the code (besides what prettier will do); if linting complains, please check with the team.
+- To add new shadcn components: cd into `platform-bible-react` and run `npx shadcn@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices). For shadcn components, do not modify the code (besides what prettier will do); if linting complains, please check with the team (e.g. as part of the PR review, we might want to change the code or disable the rule).
 
 #### Your new components
 - expose properties
   - If you are extending a single component, add its props as parameters to your component, spread them onto the original component with `{...props}`, add `className` as a parameter, and apply it to the base component (either directly or as second argument to the `cv`-function when you are adding classes to it).
-  - If you are combining different components, at least expose an `id` property. You may want to think about which other properties of the original components you to expose.
+  - If you are combining different components, at least expose an `id` property. You may want to think about which other properties of the original components you could expose to be useful.
 
 ![grafik](https://github.com/user-attachments/assets/a69b2380-2ff6-4b75-8ce0-09d8355dc74b)
