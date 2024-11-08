@@ -26,7 +26,7 @@ To launch the preview app locally, [clone paranext-core](https://github.com/para
 ### Theming
 `platform-bible-react` components come with 2 themes: a default theme inherited from Shadcn and a Paratext Studio Style. Both offer a dark and light theme. You would only need to change the theme in case you are building a new app based on Platform. See [Principles for component development](#principles-for-component-development) for more information.
 
-## Your requirements
+## Your requirements - decision tree
 
 Where our `platform-bible-react` components do not satisfy your requirements:
 1. Check if you can simplify or change the user interaction flow by using an existing component.
