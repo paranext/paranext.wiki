@@ -1,4 +1,4 @@
-Send/Receive should work find out-of-the-box if you already have Paratext 9 installed and registered on the same machine as Paratext 10 Studio.
+Send/Receive should work fine out-of-the-box if you already have Paratext 9 installed and registered on the same machine as Paratext 10 Studio.
 
 Everyone else will need to do some setup:
 1. Have or create an account on the Paratext Registry,
