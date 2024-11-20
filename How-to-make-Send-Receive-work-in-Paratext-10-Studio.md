@@ -2,15 +2,10 @@ Send/Receive should work fine out-of-the-box if you already have Paratext 9 inst
 
 Everyone else will need to do some setup:
 1. Have or create an account on the Paratext Registry,
-2. Create registration files
-	- with Paratext 9 or
-	- with a template file,
-3. Place registration files where Paratext 10 Studio expects them, and
-4. Install Mercurial
+2. Set up Paratext Registration Info in Paratext 10 Studio
+3. Install Mercurial
 
-Users who already have Send/Receive working in Paratext 9 on a different computer than the one on which they want to use Send/Receive in Paratext 10 Studio can skip to [Step 2](#2-Create-Registration-Files). 
-
-This process will likely improve after [#971](https://github.com/paranext/paranext-core/issues/971).
+Users who already have Send/Receive working in Paratext 9 on a different computer than the one on which they want to use Send/Receive in Paratext 10 Studio can skip to [Step 2](#2-Create-Registration-Files).
 
 ## 1. Get a Paratext Registry account
 
@@ -20,11 +15,24 @@ Follow Paratext 9's [registration instructions](https://paratext.org/registratio
 - [Paratext Registry](https://registry.paratext.org/) or the
 - [Paratext Registry (development)](https://registry-dev.paratext.org/)
 
-## 2. Create registration files
+## 2. Set up Paratext Registration Info in Paratext 10 Studio
 
 *Skip this step if you already have Paratext 9 Send/Receive working on the computer on which you want to use Send/Receive in Paratext 10 Studio.*
 
-Users must create registration files on the computer on which they want to use Send/Receive in Paratext 10 Studio using one of the following methods:
+Users must connect their Paratext registration on the computer on which they want to use Send/Receive in Paratext 10 Studio (or in Paratext 9).
+
+The simplest way to set up Paratext Registration information is to use the Paratext Registration Information dialog in Paratext 10 Studio:
+
+1. Open Paratext 10 Studio
+2. Click Menu -> Help -> Paratext Registration Information...
+3. Enter your name, registration code, and email address exactly as they appear in the Paratext Registry
+4. Optionally, expand the Internet Settings dropdown and adjust the settings as desired.
+5. Click Save and Restart
+
+<details><summary>Optional: Set up Paratext Registration Info manually</summary>
+<p>
+
+Users can alternatively create registration files on the computer on which they want to use Send/Receive in Paratext 10 Studio using one of the following methods:
 
 ### 2a. Create registration files with Paratext 9 
 
@@ -86,8 +94,11 @@ On Linux
 * `~/.local/share/Paratext95/InternetSettings.xml` and 
 * `~/.local/share/Paratext95/RegistrationInfo.xml` 
 
+</p>
+</details> 
 
-## 4. Install Mercurial 
+
+## 3. Install Mercurial 
 Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–6.1.4 should all work.
 
 [Download Mercurial](https://wiki.mercurial-scm.org/Download) and install it.  
