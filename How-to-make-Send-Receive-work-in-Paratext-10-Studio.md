@@ -99,7 +99,9 @@ On Linux
 
 
 ## 3. Install Mercurial 
-Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–6.1.4 should all work.
+Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–5.1 should all work. Versions 5.2 and above will Send/Receive projects with the server but will not be able to show all differences between project updates properly.
+
+Paratext's Mercurial scripts are written in python 2 and are not fully compatible with python 3. Mercurial version 5.2 and above defaults to python 3. Once Paratext's Mercurial scripts are updated to support python 3, then newer Mercurial versions should work fully.
 
 [Download Mercurial](https://wiki.mercurial-scm.org/Download) and install it.  
 Then make sure Paratext 10 Studio can find it.
@@ -111,10 +113,21 @@ If you choose not to install Paratext 9, install Mercurial or TortoiseHG directl
 [Recommended Mercurial 4.8.2 for Windows direct download link](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe)
 
 #### Linux
-Install Mercurial or TortoiseHG with the above guide or a package installer
+Install Mercurial with the above guide or a package installer
+
+On Ubuntu 22, you can install Mercurial 4.8.2 this way:
 ```
-sudo apt-get install mercurial            # Ubuntu
+sudo apt install python2-dev python-pip python2
+sudo pip2 install mercurial==4.8.2
+sudo apt remove python2-dev python-pip
 ```
+
+On Ubuntu 24, python2 is no longer supported by the default package management servers. You can install the latest version of Mercurial this way:
+```
+sudo apt-get install mercurial
+```
+
+Raw package files and information on how to build Mercurial package files yourself [can be found here](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29).
 
 #### macOS
 Install Mercurial or TortoiseHG with the above guide or with Homebrew
