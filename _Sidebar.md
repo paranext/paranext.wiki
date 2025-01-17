@@ -8,6 +8,7 @@
 - https://paratextecosystem.org
 - [Getting Started with Platform.Bible and Paratext 10 Studio](Getting-Started-with-Platform.Bible-and-Paratext-10-Studio)
 - [How to make Send Receive work in Paratext 10 Studio](How-to-make-Send-Receive-work-in-Paratext-10-Studio)
+- [How to set up desktop integration in Linux](https://github.com/paranext/paranext/wiki/How-to-set-up-desktop-integration-in-Linux)
 - [Troubleshooting Guide](Troubleshooting-Guide)
 
 ### Developer Pages
