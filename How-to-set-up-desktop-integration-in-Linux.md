@@ -1,1 +1,1 @@
-Moved to [How to set up Platform.Bible in Linux](https://github.com/paranext/paranext/wiki/How-to-set-up-Platform.Bible-in-Linux)
+Moved to [How to set up Platform.Bible on Linux](https://github.com/paranext/paranext/wiki/How-to-set-up-Platform.Bible-on-Linux)
