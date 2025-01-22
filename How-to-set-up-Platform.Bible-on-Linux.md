@@ -14,7 +14,8 @@ Follow these instructions to install a keyring service `kwalletmanager`:
 
 Note that you will need to follow steps 2 and 3 every time you want Platform.Bible to have access to the keyring service.
 
-Please see [Electron's `safeStorage` documentation](https://www.electronjs.org/docs/latest/api/safe-storage) for more information. Please inform us if you have additional information to make this process easier.
+Please see [Electron's `safeStorage` documentation](https://www.electronjs.org/docs/latest/api/safe-storage) for more information. Please inform us if you have additional information to make this process easier. Additional links related to the topic for those who want to investigate:
+- [\[Bug\]: Safestorage detection fails on linux outside of predefined desktop environments · Issue #39789 · electron/electron](https://github.com/electron/electron/issues/39789)
 
 # Desktop Integration
 
