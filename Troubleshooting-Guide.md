@@ -172,7 +172,7 @@ If you can access your renderer, perform the following steps:
 If you cannot access the renderer, perform the following steps:
 
 1. Go to Electron's user storage folder (On Windows, `%appdata%/Electron`. On Linux, `~/.config/platform-bible`)
-  - Note: to clear `localstorage` in the packaged application, navigate to the `Paranext` folder instead of the `Electron` folder (On Windows, `%appdata%/platform.bible`
+  - Note: to clear `localstorage` in the packaged application, navigate to the `platform-bible` folder instead of the `Electron` folder (On Windows, `%appdata%/platform-bible`)
 2. Delete the `Local Storage` folder
 
 ### Restart the Application (Quick)
@@ -254,9 +254,9 @@ You may need to read the logs or send them to a developer. Logs are in different
 
 - Running in production (this is common for regular users; either you downloaded the application or you packaged it from source code):
   - Platform.Bible
-    - Windows: `%APPDATA%/platform.bible/logs/main.log`
-    - Mac: `~/Library/Application Support/platform.bible/logs/main.log`
-    - Linux: `~/.config/platform.bible/logs/main.log`
+    - Windows: `%APPDATA%/platform-bible/logs/main.log`
+    - Mac: `~/Library/Application Support/platform-bible/logs/main.log`
+    - Linux: `~/.config/platform-bible/logs/main.log`
   - Paratext 10 Studio
     - Windows: `%APPDATA%/paratext-10-studio/logs/main.log`
     - Mac: `~/Library/Application Support/paratext-10-studio/logs/main.log`
