@@ -16,14 +16,16 @@ See [Principles for component development](#principles-for-component-development
 You may also use [#platform-help](https://discord.com/channels/1064938364597436416/1145777688875892906) to ask questions and watch [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849) for news and breaking changes.
 We would love to stay in touch with you. ❤️
 
-### Preview app for showcase and development
+## Preview app for showcase and development
 There is an unstyled component preview app to experiment with these components. This is a place to easily develop and test new components. We also put some example usages and layouts there, as well as quick guides around colors, styles and text direction. These may help to develop components that will behave well in many situations. Find a screenshot below.
 
 In the future, we are planning to build a well formatted component documentation out of it that would still allow you to try out and develop components in there.
 
-To launch the preview app locally, [clone paranext-core](https://github.com/paranext/paranext-core), run `npm ci` in the root folder, cd into `lib/platform-bible-react` and run `npm run start`
+To launch the preview app locally, [clone paranext-core](https://github.com/paranext/paranext-core), run `npm ci` in the root folder, cd into `lib/platform-bible-react` and run `npm run start`.
 
-### Theming
+<img src="https://github.com/user-attachments/assets/a69b2380-2ff6-4b75-8ce0-09d8355dc74b" alt="Screenshot of the preview app" width="400">
+
+## Theming
 `platform-bible-react` components come with 2 themes: a default theme inherited from Shadcn and a Paratext Studio Style. Both offer a dark and light theme. You would only need to change the theme in case you are building a new app based on Platform. See [Principles for component development](#principles-for-component-development) for more information.
 
 ## Your requirements - decision tree
@@ -57,11 +59,21 @@ To accomplish this, do not use "left" and "right", properties, instead use [&rar
 For a decision tree to see which components to use, modify or create, look [above](#your-requirements)
 
 #### New shadcn components
-- To add new shadcn components: cd into `platform-bible-react` and run `npx shadcn@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices). For shadcn components, do not modify the code (besides what prettier will do); if linting complains, please check with the team (e.g. as part of the PR review, we might want to change the code or disable the rule).
+ - To add new shadcn components: cd into `platform-bible-react` and run `npx shadcn@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices). For shadcn components, do not modify the code (besides what prettier will do); if linting complains, please check with the team (e.g. as part of the PR review, we might want to change the code or disable the rule).
+ - If you export a shadcn component directly from `platform-bible-react`: You need to add components to each item that is exported that links to the relevant shadcn ui and radix ui pages, see [DropdownMenu](https://github.com/paranext/paranext-core/blob/main/lib/platform-bible-react/src/components/shadcn-ui/dropdown-menu.tsx) for an example of how to write your comments, and our [generated documentation](https://paranext.github.io/paranext-core/platform-bible-react/functions/DropdownMenu.html) to see how they render.
+ - If you add a new shadcn component that contains a keyboard shortcut: Comment out the shortcut. Our UX team is not currently defining keyboard shortcuts, so by commenting it out we leave the shadcn defaults present for when they are ready to consider them. You can see the [Shadcn Sidebar](https://github.com/paranext/paranext-core/blob/065092dd6a85aeeb99f0cb8c53ebdddeb019b1c5/lib/platform-bible-react/src/components/shadcn-ui/sidebar.tsx#L27) for an example of commenting out the shortcut.
+
+#### Updating shadcn components
+The shadcn library does not perform frequent updates to the components. So we shouldn't have to pull updates from their library often.
+
+ - When you have to update a component: Walk through the diff carefully. Shadcn does not merge, it just overwrites, so our changes (including linting) will show up as removed. 
+ - To update a component: Use the command `npx shadcn@latest add component-name`. It will likely overwrite our changes to `tailwind.config.ts` as well as `index.css`. You will also get the option to overwrite or skip any components that rely or have any relation to the component you updated.
+ - When you make changes in an existing shadcn component: Add a comment above the change with a brief description and prefix it with "CUSTOM:" so that we can tell this was a comment/change from us that we want to persist.
 
 #### Your new components
-- expose properties
+- Expose properties
   - If you are extending a single component, add its props as parameters to your component, spread them onto the original component with `{...props}`, add `className` as a parameter, and apply it to the base component (either directly or as second argument to the `cv`-function when you are adding classes to it).
   - If you are combining different components, at least expose an `id` property. You may want to think about which other properties of the original components you could expose to be useful.
 
-![grafik](https://github.com/user-attachments/assets/a69b2380-2ff6-4b75-8ce0-09d8355dc74b)
+#### Generated documentation
+We re-build Typedoc documentation when changes are made to the main branch. You can build the documentation yourself by running `npm run build:docs` inside of `platform-bible-react`. When you run this command, it will print any warnings or errors that Typedoc finds. After you add or update a component, check these warnings to make sure none came from what you have added.
