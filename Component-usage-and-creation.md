@@ -68,7 +68,7 @@ The shadcn library does not perform frequent updates to the components. So we sh
 
  - When you have to update a component: Walk through the diff carefully. Shadcn does not merge, it just overwrites, so our changes (including linting) will show up as removed. 
  - To update a component: Use the command `npx shadcn@latest add component-name`. It will likely overwrite our changes to `tailwind.config.ts` as well as `index.css`. You will also get the option to overwrite or skip any components that rely or have any relation to the component you updated.
- - When you make changes in an existing shadcn component: Add a comment above the change with a brief description and prefix it with "CUSTOM:" so that we can tell this was a comment/change from us that we want to persist.
+ - When you make changes in an existing shadcn component: Add a comment above the change with a thorough description that contains what you change and why you change it. Prefix this comment with "CUSTOM:" so that we can tell this was a comment/change from us that we want to persist.
 
 #### Your new components
 - Expose properties
