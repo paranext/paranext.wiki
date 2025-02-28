@@ -18,6 +18,7 @@
 - [Code Style Guide](Code-Style-Guide)
 - [Component usage and creation](Component-usage-and-creation)
 - [Content Security Policy Design](Content-Security-Policy-Design)
+- [Module import restrictions](Module-import-restrictions)
 - [Design System](Design-System)
 - [Extension Guide](Extension-Guide)
 - [Get, Set, Reset Pattern for Value Stores](Get,-Set,-Reset-Pattern-for-Value-Stores)
