@@ -73,4 +73,4 @@ The following modules have been determined to be safe and provide useful functio
 - [`react-dom/client`](https://www.npmjs.com/package/react-dom)
 - [`@papi/frontend`](https://paranext.github.io/paranext-core/papi-dts/modules/_papi_frontend.html)
 - [`@papi/frontend/react`](https://paranext.github.io/paranext-core/papi-dts/modules/_papi_frontend_react.html)
-- [`platform-bible-react`](https://paranext.github.io/paranext-core/platform-bible-react/index.html) - Note that this is not 
+- [`platform-bible-react`](https://paranext.github.io/paranext-core/platform-bible-react/index.html) - Note that this is not currently being used in extensions based on the template. Rather, the extensions bundle the module into their code in order for the CSS to apply to their WebView's `iframe` when they import the module.
