@@ -256,7 +256,7 @@ You may need to read the logs or send them to a developer. Logs are in different
   - Platform.Bible
     - Windows: `%APPDATA%/platform-bible/logs/main.log`
     - Mac: `~/Library/Application Support/platform-bible/logs/main.log`
-    - Linux: `~/.config/platform-bible/logs/main.log`
+    - Linux: `~/snap/platform-bible/current/.config/platform-bible/logs/main.log`
   - Paratext 10 Studio
     - Windows: `%APPDATA%/paratext-10-studio/logs/main.log`
     - Mac: `~/Library/Application Support/paratext-10-studio/logs/main.log`
