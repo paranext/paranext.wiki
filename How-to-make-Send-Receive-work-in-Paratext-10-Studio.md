@@ -15,7 +15,7 @@ Follow Paratext 9's [registration instructions](https://paratext.org/registratio
 - [Paratext Registry](https://registry.paratext.org/) or the
 - [Paratext Registry (development)](https://registry-dev.paratext.org/)
 
-## 2. Set up Paratext Registration Info in Paratext 10 Studio
+## 2. Set up Registration in Paratext 10 Studio
 
 *Skip this step if you already have Paratext 9 Send/Receive working on the computer on which you want to use Send/Receive in Paratext 10 Studio.*
 
