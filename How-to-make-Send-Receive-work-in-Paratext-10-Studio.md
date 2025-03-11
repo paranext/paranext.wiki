@@ -127,7 +127,7 @@ On Ubuntu 24, python2 is no longer supported by the default package management s
 sudo apt-get install mercurial
 ```
 
-Raw package files and information on how to build Mercurial package files yourself [can be found here](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29).
+Or read [how to build Mercurial package files](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29) yourself.
 
 #### macOS
 Install Mercurial or TortoiseHG with the above guide or with Homebrew
