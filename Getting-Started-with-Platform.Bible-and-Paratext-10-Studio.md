@@ -8,7 +8,7 @@ If you would still like to try them, you can get early release installers:
 - [Download **Platform**](https://github.com/paranext/paranext-core/releases) on GitHub, or
 - [Ask for **Paratext 10 Studio**](https://discord.gg/jKPr4Trn73) on Discord. We will update here soon when we have public links that are ready to distribute.
 
-There are a few [additional steps](https://github.com/paranext/paranext-core/tree/main?tab=readme-ov-file#users) you may need to take to run this software, described in [paranext-core/README.md](https://github.com/paranext/paranext-core/blob/main/README.md#users) under *Users*.
+There are a few [additional steps](https://github.com/paranext/paranext-core/tree/main?tab=readme-ov-file#users) you may need to take to run this software.
 
 ## Loading Scripture projects
 
