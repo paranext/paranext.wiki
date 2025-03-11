@@ -9,7 +9,8 @@ Users who already have Send/Receive working in Paratext 9 on a different compute
 
 ## 1. Get a Paratext Registry account
 
-*Skip this step if you already have Paratext 9 Send/Receive working on any computer.*
+> [!TIP]
+> Skip this step if you already have Paratext 9 Send/Receive working on any computer.
 
 Follow Paratext 9's [registration instructions](https://paratext.org/registration/), either on the
 - [Paratext Registry](https://registry.paratext.org/) or the
@@ -17,7 +18,8 @@ Follow Paratext 9's [registration instructions](https://paratext.org/registratio
 
 ## 2. Set up Registration in Paratext 10 Studio
 
-*Skip this step if you already have Paratext 9 Send/Receive working on the computer on which you want to use Send/Receive in Paratext 10 Studio.*
+> [!TIP]
+> Skip this step if you already have Paratext 9 Send/Receive working on the computer on which you want to use Send/Receive in Paratext 10 Studio.
 
 Users must connect their Paratext registration on the computer on which they want to use Send/Receive in Paratext 10 Studio (or in Paratext 9).
 
@@ -99,20 +101,22 @@ On Linux
 
 
 ## 3. Install Mercurial 
-Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–5.1 should all work. Versions 5.2 and above will Send/Receive projects with the server but will not be able to show all differences between project updates properly.
-
-Paratext's Mercurial scripts are written in python 2 and are not fully compatible with python 3. Mercurial version 5.2 and above defaults to python 3. Once Paratext's Mercurial scripts are updated to support python 3, then newer Mercurial versions should work fully.
 
 [Download Mercurial](https://wiki.mercurial-scm.org/Download) and install it.  
 Then make sure Paratext 10 Studio can find it.
 
-#### Windows
+> [!NOTE]
+> Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–5.1 should all work. Versions 5.2 and above will Send/Receive projects with the server but will not be able to show all differences between project updates properly.
+> 
+> Paratext's Mercurial scripts are written in python 2 and are not fully compatible with python 3. Mercurial version 5.2 and above defaults to python 3. Once Paratext's Mercurial scripts are updated to support python 3, then newer Mercurial versions should work fully.
+
+### Install Mercurial on Windows
 Mercurial is installed at an expected location by Paratext 9.  
 If you choose not to install Paratext 9, install Mercurial or TortoiseHG directly.
 
-[Recommended Mercurial 4.8.2 for Windows direct download link](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe)
+[Download Mercurial 4.8.2 for Windows](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe) (direct)
 
-#### Linux
+### Install Mercurial on Linux
 Install Mercurial with the above guide or a package installer
 
 On Ubuntu 22, you can install Mercurial 4.8.2 this way:
@@ -129,20 +133,22 @@ sudo apt-get install mercurial
 
 Or read [how to build Mercurial package files](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29) yourself.
 
-#### macOS
+### Install Mercurial on macOS
 Install Mercurial or TortoiseHG with the above guide or with Homebrew
-```
-brew install mercurial                    # Get Mercurial with Homebrew, or
-```
-```
-brew install tortoisehg                   # Get TortoiseHG with Homebrew
-xattr -c /Applications/TortoiseHg.app     # Disable quarantine
-```
+* ```
+  brew install mercurial                    # Get Mercurial with Homebrew, or
+  ```
+
+* ```
+  brew install tortoisehg                   # Get TortoiseHG with Homebrew
+  xattr -c /Applications/TortoiseHg.app     # Disable quarantine, or
+  ```
+
+* [Download TortoiseHg 5.3.2 for macOS](https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg) (direct).
+
 On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg.
 
-[Recommended TortoiseHg 5.3.2 for macOS direct download link](https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg)
-
-#### Expected installation paths
+### Help Paratext Studio find Mercurial
 Paratext 10 Studio will look for Mercurial at specific paths.
 
 Windows
