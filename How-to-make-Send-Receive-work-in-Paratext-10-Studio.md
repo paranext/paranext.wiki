@@ -5,7 +5,7 @@ Everyone else will need to do some setup:
 2. Set up Paratext Registration Info in Paratext 10 Studio
 3. Install Mercurial
 
-Users who already have Send/Receive working in Paratext 9 on a different computer than the one on which they want to use Send/Receive in Paratext 10 Studio can skip to [Step 2](#2-Create-Registration-Files).
+Users who already have Send/Receive working in Paratext 9 on a different computer than the one on which they want to use Send/Receive in Paratext 10 Studio can skip to [Step 2](#2-set-up-registration-in-paratext-10-studio).
 
 ## 1. Get a Paratext Registry account
 
