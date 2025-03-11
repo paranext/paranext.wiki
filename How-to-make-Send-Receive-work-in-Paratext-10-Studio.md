@@ -24,7 +24,7 @@ Users must connect their Paratext registration on the computer on which they wan
 The simplest way to set up Paratext Registration information is to use the Paratext Registration Information dialog in Paratext 10 Studio:
 
 1. Open Paratext 10 Studio
-2. Click Menu -> Help -> Paratext Registration Information...
+2. Click Menu → Help → Paratext Registration Information...
 3. Enter your name, registration code, and email address exactly as they appear in the Paratext Registry
 4. Optionally, expand the Internet Settings dropdown and adjust the settings as desired.
 5. Click Save and Restart
