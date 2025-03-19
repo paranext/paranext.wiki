@@ -260,7 +260,7 @@ You may need to read the logs or send them to a developer. Logs are in different
   - Paratext 10 Studio
     - Windows: `%APPDATA%/paratext-10-studio/logs/main.log`
     - Mac: `~/Library/Application Support/paratext-10-studio/logs/main.log`
-    - Linux: `~/.config/paratext-10-studio/logs/main.log`
+    - Linux: `~/snap/paratext-10-studio/current/.config/paratext-10-studio/logs/main.log`
 - Running in development from the source code (all applications):
   - Windows: `%APPDATA%/Electron/logs/main.log`
   - Mac: `~/Library/Application Support/Electron/logs/main.log`
