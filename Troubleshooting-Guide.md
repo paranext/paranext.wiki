@@ -255,13 +255,13 @@ You may need to read the logs or send them to a developer. Logs are in different
 - Running in production (this is common for regular users; either you downloaded the application or you packaged it from source code):
   - Platform.Bible
     - Windows: `%APPDATA%/platform-bible/logs/main.log`
-    - Mac: `~/Library/Application Support/platform-bible/logs/main.log`
+    - Mac: `~/Library/Logs/platform-bible/main.log`
     - Linux: `~/snap/platform-bible/current/.config/platform-bible/logs/main.log`
   - Paratext 10 Studio
     - Windows: `%APPDATA%/paratext-10-studio/logs/main.log`
-    - Mac: `~/Library/Application Support/paratext-10-studio/logs/main.log`
+    - Mac: `~/Library/Logs/paratext-10-studio/main.log`
     - Linux: `~/snap/paratext-10-studio/current/.config/paratext-10-studio/logs/main.log`
 - Running in development from the source code (all applications):
   - Windows: `%APPDATA%/Electron/logs/main.log`
-  - Mac: `~/Library/Application Support/Electron/logs/main.log`
+  - Mac: `~/Library/Logs/Electron/main.log`
   - Linux: `~/.config/Electron/logs/main.log`
