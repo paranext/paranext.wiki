@@ -171,8 +171,8 @@ If you can access your renderer, perform the following steps:
 
 If you cannot access the renderer, perform the following steps:
 
-1. Go to Electron's user storage folder (On Windows, `%appdata%/Electron`. On Linux, `~/.config/platform-bible`)
-  - Note: to clear `localstorage` in the packaged application, navigate to the `platform-bible` folder instead of the `Electron` folder (On Windows, `%appdata%/platform-bible`)
+1. Go to Electron's user storage folder (On Windows, `%appdata%/Electron`. On Linux, `~/.config/Electron`)
+  - Note: to clear `localstorage` in the packaged application, navigate to the `platform-bible` folder instead of the `Electron` folder (On Windows, `%appdata%/platform-bible`. On Linux, `~/snap/platform-bible/current/.config/platform-bible`.)
 2. Delete the `Local Storage` folder
 
 ### Restart the Application (Quick)
