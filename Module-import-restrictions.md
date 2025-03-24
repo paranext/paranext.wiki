@@ -74,3 +74,5 @@ The following modules have been determined to be safe and provide useful functio
 - [`@papi/frontend`](https://paranext.github.io/paranext-core/papi-dts/modules/_papi_frontend.html)
 - [`@papi/frontend/react`](https://paranext.github.io/paranext-core/papi-dts/modules/_papi_frontend_react.html)
 - [`platform-bible-react`](https://paranext.github.io/paranext-core/platform-bible-react/index.html) - Note that this is not currently being used in extensions based on the template. Rather, the extensions bundle the module into their code in order for the CSS to apply to their WebView's `iframe` when they import the module.
+
+See [this thread in the Platform.Bible Discord](https://discord.com/channels/1064938364597436416/1353538042836811866/1353745513136263208) for more considerations regarding whether to provide certain packages for extensions to import.
