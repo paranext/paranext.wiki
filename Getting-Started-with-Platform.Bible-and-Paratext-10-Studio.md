@@ -1,7 +1,6 @@
 ## Installing Platform.Bible or Paratext 10 Studio
 
-> [!WARNING]  
-> Platform.Bible and Paratext 10 Studio are not yet recommended for use with active translation projects (except by invitation from the development team). For now, viewing or editing projects in this software may result in **data loss**. 
+
 
 If you would still like to try them, you can get early release installers:
 
@@ -10,24 +9,45 @@ If you would still like to try them, you can get early release installers:
 
 You may need to take a few additional steps [to run this software](https://github.com/paranext/paranext-core/tree/main?tab=readme-ov-file#users) and (for Paratext Studio) [to Send/Receive](https://github.com/paranext/paranext/wiki/How-to-make-Send-Receive-work-in-Paratext-10-Studio).
 
+## Preparing Scripture projects
+
+> [!WARNING]  
+> Platform.Bible and Paratext 10 Studio are not yet recommended for use with active translation projects (except by invitation from the development team). For now, viewing or editing projects in this software may result in **data loss**. 
+
+Pick and prepare
+* a test or training project (not an active translation)
+* unzipped
+* in a format compatible with Paratext 9
+* Name of the folder is the [Short Name](https://paratext.org/ufaqs/how-do-i-change-the-name-of-my-project/) of the project
+
+If the project works as-is in Paratext 9, no changes are needed necessary. You can copy a project folder directly from `C:/My Paratext 9 Projects` (Windows only).
+
+If you choose an active Paratext 9 project, you accept a risk of data loss. To reduce your risk, make a backup of your project in Paratext 9, and do not open the backup in Platform.Bible or Paratext 10 Studio.)
+
 ## Loading Scripture projects
 
-To load Scripture projects from Paratext 9, perform the following steps:
+To load Scripture projects,
 
-1. Ideally, use a test or training project. If you choose to accept the risk of data loss by using an active Paratext 9 project, first make a backup of your project in Paratext 9. Do not open the backup from Paratext 9 in Platform.Bible or Paratext 10 Studio.
-2. Make sure the projects are in unzipped Paratext 9-compatible format. If the projects work in Paratext 9 (e.g. you are copying your projects from `C:/My Paratext 9 Projects`), no action is necessary.
-3. Place the projects in the appropriate projects folder based on your application and Operating System:
+1. Place the projects in the **Paratext 9 Projects** folder based on your application and operating system:
   - Platform.Bible
     - Windows: `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`
     - Mac and Linux: `~/.platform.bible/projects/Paratext 9 Projects`
   - Paratext 10 Studio
     - Windows: `%USERPROFILE%/.paratext-10-studio/projects/Paratext 9 Projects`
     - Mac and Linux: `~/.paratext-10-studio/projects/Paratext 9 Projects`
+2. Open Platform.Bible or Paratext 10 Studio
+3. To show **Home**,
+  * In Platform, click **Platform** on the menubar, then click **Home…**, or
+  * In Paratext, click **Paratext** on the menubar, then click **Home…**, or
+  * To make a new tab, click **+** in next to a list of tabs.
+4. Find your project, and click **Open** next to it.
 
-Now, you can open Platform.Bible or Paratext 10 Studio, click the menu button in the top left corner, click "Open Scripture Editor", choose your project, and open it!
+![Screenshot 2025-03-27 at 09 22 51](https://github.com/user-attachments/assets/3475dd83-0a8f-41f7-8290-1ed0f16e165a)
+![Screenshot 2025-03-27 at 09 22 59](https://github.com/user-attachments/assets/59d5e9fc-d8ac-4123-ba25-fae0d01e6975)
 
-![image](https://github.com/user-attachments/assets/69794f83-cd7c-4338-a3d4-dfc59a097c4e)
 
-- Note: If you do not see your project in the dialog that appears when you click "Open Scripture Editor", try clicking "Open Resource Viewer" instead and see if it appears there. If so, and you want to edit this project, you need to edit the project's `Settings.xml` file and change the `Editable` element from `F` to `T`. Please only do this if you are an admin on the project and understand the implications.
-- Note: You will only be able to edit Scripture that you have permissions to edit in Paratext 9.
-- Note: Zipped resources are not supported at this time.
+## Troubleshooting Projects and Resources
+
+You will only be able to edit Scripture that you have permissions to edit in Paratext 9.
+
+If you are able to view a project but not edit it, edit the project's `Settings.xml` file and change the `Editable` element from `F` to `T`. Please only do this if you are an admin on the project and understand the implications.
