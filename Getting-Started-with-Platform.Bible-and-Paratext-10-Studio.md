@@ -1,18 +1,16 @@
 ## Installing Platform.Bible or Paratext 10 Studio
 
-
+> [!WARNING]  
+> Platform.Bible and Paratext 10 Studio are not yet recommended for use with active translation projects (except by invitation from the development team). For now, viewing or editing projects in this software may result in **data loss**. 
 
 If you would still like to try them, you can get early release installers:
 
-- [Download **Platform**](https://github.com/paranext/paranext-core/releases) on GitHub, or
+- [Download **Platform.Bible**](https://github.com/paranext/paranext-core/releases) on GitHub, or
 - [Ask for **Paratext 10 Studio**](https://discord.gg/jKPr4Trn73) on Discord. We will update here soon when we have public links that are ready to distribute.
 
 You may need to take a few additional steps [to run this software](https://github.com/paranext/paranext-core/tree/main?tab=readme-ov-file#users) and (for Paratext Studio) [to Send/Receive](https://github.com/paranext/paranext/wiki/How-to-make-Send-Receive-work-in-Paratext-10-Studio).
 
 ## Preparing Scripture projects
-
-> [!WARNING]  
-> Platform.Bible and Paratext 10 Studio are not yet recommended for use with active translation projects (except by invitation from the development team). For now, viewing or editing projects in this software may result in **data loss**. 
 
 Pick and prepare
 * a test or training project (not an active translation)
@@ -20,7 +18,7 @@ Pick and prepare
 * in a format compatible with Paratext 9
 * Name of the folder is the [Short Name](https://paratext.org/ufaqs/how-do-i-change-the-name-of-my-project/) of the project
 
-If the project works as-is in Paratext 9, no changes are needed necessary. You can copy a project folder directly from `C:/My Paratext 9 Projects` (Windows only).
+If the project works as-is in Paratext 9, no changes are needed. You can copy a project folder directly from `C:/My Paratext 9 Projects` (Windows only).
 
 If you choose an active Paratext 9 project, you accept a risk of data loss. To reduce your risk, make a backup of your project in Paratext 9, and do not open the backup in Platform.Bible or Paratext 10 Studio.)
 
