@@ -119,7 +119,7 @@ If you choose not to install Paratext 9, install Mercurial or TortoiseHG directl
 [Download Mercurial 4.8.2 for Windows](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe) (direct)
 
 ### Install Mercurial on Linux
-Install Mercurial with the above guide or a package installer
+If you are running [Paratext 10 Studio from the snap store](https://snapcraft.io/paratext-10-studio), you do not need to install Mercurial separately. It comes bundled with Paratext. If you are working on Paratext 10 Studio as a software developer, you will need to install Mercurial separately.
 
 On Ubuntu 22, you can install Mercurial 4.8.2 this way:
 ```
