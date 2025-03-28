@@ -27,17 +27,19 @@ If you choose an active Paratext 9 project, you accept a risk of data loss. To r
 To load Scripture projects,
 
 1. Place the projects in the **Paratext 9 Projects** folder based on your application and operating system:
-  - Platform.Bible
-    - Windows: `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`
-    - Mac and Linux: `~/.platform.bible/projects/Paratext 9 Projects`
-  - Paratext 10 Studio
-    - Windows: `%USERPROFILE%/.paratext-10-studio/projects/Paratext 9 Projects`
-    - Mac and Linux: `~/.paratext-10-studio/projects/Paratext 9 Projects`
+
+  | App                               | File Folder Location                                             |
+  |-----------------------------------|------------------------------------------------------------------|
+  | Platform.Bible for Windows        | `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`     |
+  | Platform.Bible for Mac and Linux  | `~/.platform.bible/projects/Paratext 9 Projects`                 |
+  | Paratext Studio for Windows       | `%USERPROFILE%/.paratext-10-studio/projects/Paratext 9 Projects` |
+  | Paratext Studio for Mac and Linux | `~/.paratext-10-studio/projects/Paratext 9 Projects`             |
+
 2. Open Platform.Bible or Paratext 10 Studio
 3. To show **Home**,
   * In Platform, click **Platform** on the menubar, then click **Home…**, or
-  * In Paratext, click **Paratext** on the menubar, then click **Home…**, or
-  * To make a new tab, click **+** in next to a list of tabs.
+  * In Paratext, click **Paratext** on the menubar, then click **Home…**  <!--, or-->
+  <!--* To make a new tab, click **+** in next to a list of tabs.-->
 4. Find your project, and click **Open** next to it.
 
 ![Screenshot 2025-03-27 at 09 22 51](https://github.com/user-attachments/assets/3475dd83-0a8f-41f7-8290-1ed0f16e165a)
