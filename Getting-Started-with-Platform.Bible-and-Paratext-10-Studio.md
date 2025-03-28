@@ -28,7 +28,7 @@ To load Scripture projects,
 
 1. Place the projects in the **Paratext 9 Projects** folder based on your application and operating system:
 
-  | App                               | File Folder Location                                             |
+  | Product and Operating System      | File Folder Location                                             |
   |-----------------------------------|------------------------------------------------------------------|
   | Platform.Bible for Windows        | `%USERPROFILE%/.platform.bible/projects/Paratext 9 Projects`     |
   | Platform.Bible for Mac and Linux  | `~/.platform.bible/projects/Paratext 9 Projects`                 |
