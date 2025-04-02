@@ -4,9 +4,9 @@ This table contains important version information about Platform.Bible. You may 
 
 Also see the [Electron version information table](https://www.electronjs.org/docs/latest/tutorial/electron-timelines#timeline) for additional versions like Chrome and Node.
 
-| Git reference | Platform.Bible Version | Paratext 10 Studio Version | Electron Version |
-|---------------|------------------------|----------------------------|------------------|
-|`main`         | Next*                  | Next*                      | ![Dependency Version](https://img.shields.io/github/package-json/dependency-version/paranext/paranext-core/dev/electron) |
-|`v0.3.0`       | 0.3.0                  | 0.1.0                      | 27.3.3 |
+| Platform.Bible Version | Git reference | Paratext 10 Studio Version | Electron Version |
+|------------------------|---------------|----------------------------|------------------|
+| Next*                  |`main`         | Next*                      | ![Dependency Version](https://img.shields.io/github/package-json/dependency-version/paranext/paranext-core/dev/electron) |
+| 0.3.0                  |`v0.3.0`       | 0.1.0                      | 27.3.3 |
 
 \* Indicates this version has not been released or finalized. Information in this row may change prior to this version's release.
