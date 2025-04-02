@@ -1,3 +1,23 @@
+## Git and GitHub Guidelines
+
+Our [release proposal](https://docs.google.com/document/d/1YDNTLUweF3USLUtxaoozMNMFBgzEzha91otWp4VlUuw/edit?tab=t.0#heading=h.udy5i8roaoxw) describes our branches and various practices for interacting with our code base. Following are a condensed summary of our branches and guidelines for working with Git and GitHub:
+
+- **`main` branch**: contains latest code. All regular work that should go in the product should be put in PRs that target this branch. You will most likely generally be working on branches from this branch.
+- **New `release-prep` branch**: contains code for the next release. The only PRs targeting this branch should be rebases/cherry-picks from `main` as appropriate; normal development should not target this branch. Branch admins must approve PRs.
+  - There will be some point soon when `main` is rebased into `release-prep`, then we will only cherry-pick changes from `main` as appropriate until we hit the beta release.
+- **New hotfix branches e.g. `hotfix-1.23.3`**: periodically, we may need to make specific changes to releases. Branch admins will create a branch from a release tag or from `main`. PRs should be made targeting these hotfix branches for the specific fixes we want in the hotfix. You can make the change off of the hotfix branch first and cherry-pick to `main` or vice versa.
+
+Branch Admins: Matt Lyons, TJ Couch
+
+Practices:
+
+- **Name your branch starting with the JIRA task id**: Call your branch `pt-1234-my-feature`
+- **Use all lower-case in branch names**: Do not use upper-case characters in branch names
+- **Squash and merge**: When merging a PR in GitHub or setting a PR to auto-merge, always use "Squash and merge"
+  - *ONE Exception*: Merging updates from templates creates important git history that must be preserved. Generally, it is best to merge updates from templates in separate PRs.
+
+Also see [Code Review Style Guide](Code-Review-Guide) for more information about our guidelines regarding reviewing pull requests.
+
 ## TypeScript-specific Guidelines
 
 - **Filenames and paths**: Filenames and paths are _kebab-case_ to avoid git issues with case-insensitive file systems as per the last heading in this [article](https://profy.dev/article/react-folder-structure). Use the `<feature>.<type>.{ts,tsx,html,scss}` filename pattern that describes the symbol's _feature_ then its _type_, e.g. `network-object.service.ts`. Examples of _types_ are `.component.tsx`, `.hook.ts`, `.context.tsx`, `.service.ts`, `.model.ts`, `.interface.ts`, `.test.tsx`, `.e2e-test.ts`. Use `.interface.ts` to distinguish interfaces of classes from an interface that just describes a data model, in which case use `.model.ts` (type declarations also use this). Note: interface names of classes within the file should be prefixed with capital `I`, e.g. `INetworkConnector`.
