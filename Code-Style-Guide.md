@@ -7,7 +7,8 @@ Our [release proposal](https://docs.google.com/document/d/1YDNTLUweF3USLUtxaoozM
   - There will be some point soon when `main` is rebased into `release-prep`, then we will only cherry-pick changes from `main` as appropriate until we hit the beta release.
 - **New hotfix branches e.g. `hotfix-1.23.3`**: periodically, we may need to make specific changes to releases. Branch admins will create a branch from a release tag or from `main`. PRs should be made targeting these hotfix branches for the specific fixes we want in the hotfix. You can make the change off of the hotfix branch first and cherry-pick to `main` or vice versa.
 
-Branch Admins: Matt Lyons, TJ Couch
+**Branch Admins**: Matt Lyons, TJ Couch
+- If you would like to be a branch admin, ask the current branch admins.
 
 Practices:
 
