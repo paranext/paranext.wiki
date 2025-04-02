@@ -44,8 +44,8 @@ Users can alternatively create registration files on the computer on which they 
 2. Enter registration info in Paratext 9
 3. If you're running Paratext 10 Studio on the same computer, you're done. 
 4. Otherwise, copy these registration files to your Paratext 10 Studio computer for use in Step 3:
-    * `%localappdata%/Paratext95/InternetSettings.xml` and 
-    * `%localappdata%/Paratext95/RegistrationInfo.xml`
+    * `%localappdata%/Paratext100/InternetSettings.xml` and 
+    * `%localappdata%/Paratext100/RegistrationInfo.xml`
 
 ### 2b. Create registration files with a template
 
@@ -87,16 +87,16 @@ If you’re running Paratext 9 with on the same computer as Paratext 10 Studio, 
 Otherwise, place the registration files from Step 2 in locations where Paratext 10 Studio expects them.
 
 On Windows
-*  `%localappdata%/Paratext95/InternetSettings.xml` and 
-* `%localappdata%/Paratext95/RegistrationInfo.xml`
+*  `%localappdata%/Paratext100/InternetSettings.xml` and 
+* `%localappdata%/Paratext100/RegistrationInfo.xml`
 
 On macOS
-* `~/Library/Application Support/Paratext95/InternetSettings.xml` and 
-* `~/Library/Application Support/Paratext95/RegistrationInfo.xml`
+* `~/Library/Application Support/Paratext100/InternetSettings.xml` and 
+* `~/Library/Application Support/Paratext100/RegistrationInfo.xml`
 
 On Linux
-* `~/.local/share/Paratext95/InternetSettings.xml` and 
-* `~/.local/share/Paratext95/RegistrationInfo.xml` 
+* `~/.local/share/Paratext100/InternetSettings.xml` and 
+* `~/.local/share/Paratext100/RegistrationInfo.xml` 
 
 </p>
 </details> 
