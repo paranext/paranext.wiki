@@ -43,8 +43,8 @@ To load Scripture projects,
 4. Find your project, and click **Open** next to it.
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-        <img src="https://github.com/user-attachments/assets/3475dd83-0a8f-41f7-8290-1ed0f16e165a" alt="Screenshot of Platform with `Platform > Home` menu highlighted" width="600">
-        <img src="https://github.com/user-attachments/assets/59d5e9fc-d8ac-4123-ba25-fae0d01e6975" alt="Screenshot of Home" width="600">
+        <img src="https://github.com/user-attachments/assets/3475dd83-0a8f-41f7-8290-1ed0f16e165a" alt="Screenshot of Platform with `Platform > Home` menu highlighted" width="500">
+        <img src="https://github.com/user-attachments/assets/59d5e9fc-d8ac-4123-ba25-fae0d01e6975" alt="Screenshot of Home" width="500">
 </div>
 
 ## Troubleshooting Projects and Resources
