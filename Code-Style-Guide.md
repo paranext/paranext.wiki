@@ -15,7 +15,7 @@ Practices:
 - **Name your branch starting with the JIRA task ID**: If you are making changes associated with a specific JIRA task, start your branch name with the JIRA task ID e.g. `pt-1234-my-feature`
 - **Use all lower-case in branch names**: Do not use upper-case characters in branch names
 - **Squash and merge**: When merging a PR in GitHub or setting a PR to auto-merge, always use "Squash and merge" (pictured below)
-  - *ONE Exception*: Merging updates from templates creates important git history that must be preserved. Generally, it is best to merge updates from templates in separate PRs.
+  - *ONE Exception*: Merging updates from templates (including creating new extensions in the [multi-extension template](https://github.com/paranext/paranext-multi-extension-template)) creates important git history that must be preserved. Generally, it is best to merge updates from templates in separate PRs.
 
 ![Screenshot of a GitHub PR showing how to set to Squash and merge](https://github.com/user-attachments/assets/70f2ca49-4062-4468-8958-0939c67be9ba)
 
