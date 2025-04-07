@@ -57,7 +57,8 @@ If you have having problems getting dev tools to work in the renderer:
 ```
 4. Start the application. It should automatically connect to the tools started in step 2.  You should see the tree of React components in the `Components` tab.
 
-![ReactDevTools](https://github.com/paranext/paranext/assets/128563279/bc29efbe-e5d3-4fd4-be36-9da029a766e3)
+![ReactDevTools](https://github.com/user-attachments/assets/9f750741-43ff-4393-80a2-c106719f9fa5)
+
 
 ## Console Output while running the application
 Issues found in the console output from `npm start` or running in VSCode
