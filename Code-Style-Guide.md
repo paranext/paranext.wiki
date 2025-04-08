@@ -16,6 +16,7 @@ Practices:
 - **Use all lower-case in branch names**: Do not use upper-case characters in branch names
 - **Squash and merge**: When merging a PR in GitHub or setting a PR to auto-merge, always use "Squash and merge" (pictured below)
   - *ONE Exception*: Merging updates from templates (including creating new extensions in the [multi-extension template](https://github.com/paranext/paranext-multi-extension-template)) creates important git history that must be preserved. Generally, it is best to merge updates from templates in separate PRs.
+  - Note: Merging from Reviewable's UI does a normal merge in at least some cases, so please use the GitHub UI to perform merges. Auto-merge can be set to perform a squash and merge.
 
 ![Screenshot of a GitHub PR showing how to set to Squash and merge](https://github.com/user-attachments/assets/70f2ca49-4062-4468-8958-0939c67be9ba)
 
