@@ -10,3 +10,5 @@ Also see the [Electron version information table](https://www.electronjs.org/doc
 | 0.3.0                  |`v0.3.0`       | 0.1.0                      | 27.3.3 |
 
 \* Indicates this version has not been released or finalized. Information in this row may change prior to this version's release.
+
+If you need to see the version/state of all inputs into a particular build of Paratext 10 Studio, see [the Paratext 10 Studio README](https://github.com/paranext/paratext-10-studio?tab=readme-ov-file#rebuilding-a-specific-version-of-paratext-10-studio) for details. Since Paratext 10 Studio includes extensions from multiple repositories in addition to the Platform.Bible core repository, it can be hard to track down all the inputs without following the README.
