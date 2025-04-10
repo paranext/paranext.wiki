@@ -12,11 +12,22 @@ You may need to take a few additional steps [to run this software](https://githu
 
 ## Preparing Scripture projects
 
-Pick and prepare
-* a test or training project (not an active translation)
+Choose and prepare a test or training project
+* not an active translation
 * unzipped
 * in a format compatible with Paratext 9
-* Name of the folder is the [Short Name](https://paratext.org/ufaqs/how-do-i-change-the-name-of-my-project/) of the project
+* where the name of its folder is the project's [Short Name](https://paratext.org/ufaqs/how-do-i-change-the-name-of-my-project/)
+
+| Example | Folder and file names               | Short Name | Note                                   |
+|---------|-------------------------------------|------------|----------------------------------------|
+| Good    | `ICAP-P7T/*.PT7`                    | ICAP-P7T   | Training project with Paratext 7 files |
+| Bad     | `ICAP-P7T.zip`                      | ICAP-P7T   | Zipped                                 |
+| Good    | `zzIban/*.sfm`                      | zzIban     | Test copy of Iban with SFM files       |
+| Bad     | `Iban Test Bible Jan 16 2024/*.sfm` | zzIban     | Name mismatch                          |
+| Bad     | `Iban/*.sfm`                        | Iban       | Original project                       |
+| Bad     | `bible_nlp/eng/Genesis_1-50.txt`    |            | Can't use `.txt` files                 |
+
+
 
 If the project works as-is in Paratext 9, no changes are needed. You can copy a project folder directly from `C:/My Paratext 9 Projects` (Windows only).
 
