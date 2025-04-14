@@ -107,24 +107,21 @@ On Linux
 [Download Mercurial](https://wiki.mercurial-scm.org/Download) and install it.  
 Then make sure Paratext 10 Studio can find it.
 
-> [!NOTE]
-> Mercurial is the revision control tool used by Send/Receive.  We recommend version 4.8.2, but versions 4.3–5.1 should all work. Versions 5.2 and above will Send/Receive projects with the server but will not be able to show all differences between project updates properly.
-> 
-> Paratext's Mercurial scripts are written in python 2 and are not fully compatible with python 3. Mercurial version 5.2 and above defaults to python 3. Once Paratext's Mercurial scripts are updated to support python 3, then newer Mercurial versions should work fully.
+We've provided platform-specific installation instructions for Windows, macOS, and Linux below to help you get set up quickly and correctly.
 
 ### Install Mercurial on Windows
 Mercurial is installed at an expected location by Paratext 9.  
 If you choose not to install Paratext 9, install Mercurial or TortoiseHG directly.
 
-[Download Mercurial 4.8.2 for Windows](https://www.mercurial-scm.org/release/windows/Mercurial-4.8.2-x64.exe) (direct)
+[Download Mercurial for Windows](https://www.mercurial-scm.org/release/windows/)
 
 ### Install Mercurial on Linux
 If you are running [Paratext 10 Studio from the snap store](https://snapcraft.io/paratext-10-studio), you do not need to install Mercurial separately. It comes bundled with Paratext. If you are working on Paratext 10 Studio as a software developer, you will need to install Mercurial separately.
 
-On Ubuntu 22, you can install Mercurial 4.8.2 this way:
+On Ubuntu 22, you can install Mercurial this way:
 ```
 sudo apt install python2-dev python-pip python2
-sudo pip2 install mercurial==4.8.2
+sudo pip2 install mercurial
 sudo apt remove python2-dev python-pip
 ```
 
@@ -146,7 +143,7 @@ Install Mercurial or TortoiseHG with the above guide or with Homebrew
   xattr -c /Applications/TortoiseHg.app     # Disable quarantine, or
   ```
 
-* [Download TortoiseHg 5.3.2 for macOS](https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-5.3.2-mac-x64-qt5.dmg) (direct).
+* [Download TortoiseHg for macOS](https://www.mercurial-scm.org/release/tortoisehg/macos).
 
 On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg.
 
@@ -161,12 +158,14 @@ Windows
 Linux
 * `/usr/bin/hg` or
 * `/usr/local/bin/hg` or 
-* `/opt/local/bin/hg` or
+* `/opt/local/bin/hg`
 
 macOS
 * `/Applications/TortoiseHg.app/Contents/MacOS/hg` or
 * `/usr/bin/hg` or
 * `/opt/local/bin/hg` or
+* `/usr/local/bin/hg` or
+* `/opt/homebrew/bin/hg`
 
 If you install Mercurial in a different location, you may need to 
 * create a softlink to an expected location, or
