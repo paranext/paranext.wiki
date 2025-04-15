@@ -6,7 +6,8 @@ Also see the [Electron version information table](https://www.electronjs.org/doc
 
 | Platform.Bible Version | Git reference | Paratext 10 Studio Version | Electron Version |
 |------------------------|---------------|----------------------------|------------------|
-| 0.4.0-alpha.0*         |`main`         | 0.2.0-alpha.1*             | ![Dependency Version](https://img.shields.io/github/package-json/dependency-version/paranext/paranext-core/dev/electron) |
+| 0.5.0-alpha.0*         |`main`         | 0.3.0-alpha.0*             | ![Dependency Version](https://img.shields.io/github/package-json/dependency-version/paranext/paranext-core/dev/electron) |
+| 0.4.0                  |`v0.4.0`       | 0.2.0                      | 33.4.1 |
 | 0.3.0                  |`v0.3.0`       | 0.1.0                      | 27.3.3 |
 
 \* Indicates this version is latest code and has not been released or finalized. It is unstable. APIs that are added on this version are not guaranteed to exist in any stable release. Information in this row may change prior to this version's release.
