@@ -12,6 +12,7 @@ Follow these instructions to install a keyring service `kwalletmanager`:
 > In [Wasta Linux](https://wastalinux.org/), it appears that [the `kwalletmanager` package](https://apps.kde.org/kwalletmanager5/) assumes some `gtk`-related packages have already been installed without explicitly calling them out as dependent packages. If you see errors like `Failed to load module "canberra-gtk-module"`, you will need to install more `gtk` support packages for `kwalletmanager` to run properly.
 
 Run command below to install missing packages for WASTA
+
 `sudo apt-get install appmenu-gtk2-module appmenu-gtk3-module`
 `sudo apt-get install --reinstall libcanberra-gtk-module`
 
