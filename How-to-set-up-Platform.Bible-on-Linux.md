@@ -14,6 +14,7 @@ Follow these instructions to install a keyring service `kwalletmanager`:
 Run command below to install missing packages for WASTA
 
 `sudo apt-get install appmenu-gtk2-module appmenu-gtk3-module`
+
 `sudo apt-get install --reinstall libcanberra-gtk-module`
 
 2. Run `kwalletd5 &` (ongoing; must open a new terminal to continue)
