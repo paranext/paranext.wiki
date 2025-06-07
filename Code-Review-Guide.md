@@ -1,6 +1,7 @@
 ## All participants
 - Where available, use [Reviewable](https://reviewable.io/), not GitHub, to perform code reviews. There is a badge in the pull request's description when Reviewable is available. Reviewable is unavailable in private repositories at this time.
 - Reviewable only allows merging when all conversations are resolved and every changed file has been reviewed by someone on the latest revision.
+- Read the [Introduction of Reviewable](https://docs.reviewable.io/)
 
 ## Reviewers
 
