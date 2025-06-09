@@ -11,11 +11,13 @@ If you download and run the ARM release of Platform.Bible from [a computer runni
 
 Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including Platform.Bible since we have not yet set up application code signing on Mac).
 
-If you trust Platform.Bible and would like to run it even though it is not code signed, you will need to run the following terminal command every time you install a new version of Platform.Bible:
+If you trust Platform.Bible or Paratext 10 Studio, you will need to run the following terminal command every time you install a new unsigned build:
 
-`xattr -c /Applications/Platform.Bible.app`
+```
+codesign --deep --force --sign - "/Applications/Paratext 10 Studio.app
+```
 
-[`xattr -c` clears all attributes on the provided file](https://ss64.com/mac/xattr.html). Running this command removes all attributes on the currently-installed Platform.Bible application file including the quarantine flag Gatekeeper puts on unsigned ARM applications downloaded from the internet.
+By running this command you are vouching for the trustworthiness of the app by signing it yourself.
 
 ### Send/Receive is not working - registration is not set up
 
