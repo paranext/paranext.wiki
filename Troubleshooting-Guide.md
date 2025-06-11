@@ -205,12 +205,10 @@ To perform a full restart, stop running the application and then run `npm stop`.
 3. Save the file to trigger a restart
 
 ### Debug a release/packaged build
-(taken from [here](https://stackoverflow.com/a/65870502/4953232))
-1. Run the application from the command-line and add ``--remote-debugging-port=8315`` as a parameter when launching.
-2. Open Chrome and go to ``chrome://inspect/#devices``.
-3. Click Configure and add ``localhost:8315`` as a target.
-4. Wait for Platform.Bible to appear in the **Remote Target** section (might take 30-ish seconds).
-5. Click **inspect** and that will open a new Chrome window showing Platform.Bible in inspect mode.
+
+1. Run the application from the command line, including ``--remote-debugging-port=8315 --remote-allow-origins=http://localhost:8315`` as parameters.
+2. Open Chrome and go to ``http://localhost:8315/json/list``. Copy the `id` value from the JSON blob.
+3. Open a new tab and go to ``http://localhost:8315/devtools/inspector.html?ws=localhost:8315/devtools/page/<id>``, replacing ``<id>`` with the value copied from the previous step.
 
 ### Debug Mode
 
