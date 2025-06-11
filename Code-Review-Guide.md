@@ -12,7 +12,7 @@
 ## Authors
 
 The author's responsibilities, including merges, are described in the [[Code Style Guide]].
-- The pull request's author should merge the pull request once approved or enable auto-merge.
+- The pull request's author should merge the pull request once approved or enable auto-merge using GitHub (not Reviewable).
 - If the pull request is very large, or you believe there will be multiple reviewers, do not enable auto-merge. Otherwise, auto-merge is fine.
 - If the pull request's author makes a change in response to a comment, they can respond "Done" or add an explanation of their changes to signal that they have made the change.
 - Some review comments may be tangentially related to your code. In cases where changes seem helpful but are not relevant to your pull request, you can make a new issue and respond to the comment explaining that you have created a new issue for future work.
