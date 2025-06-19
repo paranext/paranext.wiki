@@ -39,7 +39,7 @@ Also see [Code Review Style Guide](Code-Review-Guide) for more information about
   - Functions/Methods: use verbs at the start like `getClientId` or `checkStatus`
   - Booleans: use status words like `didFinish`, `isInitialized`, or `hasPolicy`
     - `success` is commonly understood as a boolean and is acceptable
-    - Booleans inside of an `options` parameter for a function do not have to conform strictly to status wording. Make them as descriptive as possible to support api users well.
+    - Booleans inside of an `options` parameter for a function do not have to conform strictly to status wording. Make them as descriptive as possible to support API users well.
   - Avoid abbreviations or contractions as part of identifier names. Don't use any acronyms or initialisms that are not widely accepted, and even if they are, only when necessary.
   - Capitalize acronyms and initialisms according to [the .NET capitalization conventions](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions): capitalize two-letter acronyms and initialisms together (`ioStream` or `IOStream`) and capitalize longer acronyms and initialisms as if they were words (`httpRequest` or `HttpRequest`).
 - **Use comments to help others to read the code**: Do not state exactly what every line does with comments where it is obvious, but include the overall purpose and meaning of code with comments, especially where it does not seem to be readily apparent. We want people to be able to read our code later without too much trouble.
