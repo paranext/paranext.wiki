@@ -21,7 +21,7 @@ There is an unstyled component preview app to experiment with these components. 
 
 In the future, we are planning to build a well formatted component documentation out of it that would still allow you to try out and develop components in there.
 
-To launch the preview app locally, [clone paranext-core](https://github.com/paranext/paranext-core), run `npm ci` in the root folder, cd into `lib/platform-bible-react` and run `npm run start`.
+To launch the preview app locally, [clone paranext-core](https://github.com/paranext/paranext-core), run `npm ci` in the root folder, cd into `lib/platform-bible-react` and run `npm start`.
 
 <img src="https://github.com/user-attachments/assets/a69b2380-2ff6-4b75-8ce0-09d8355dc74b" alt="Screenshot of the preview app" width="400">
 
