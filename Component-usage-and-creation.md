@@ -56,7 +56,7 @@ To accomplish this, do not use "left" and "right", properties, instead use [&rar
 - Keep pull requests small; see https://github.com/paranext/paranext/wiki/Code-Review-Guide
 
 ### New component requirements
-For a decision tree to see which components to use, modify or create, look [above](#your-requirements)
+For a decision tree to see which components to use, modify or create, look [above](#your-requirements---decision-tree).
 
 #### New shadcn components
  - To add new shadcn components: cd into `platform-bible-react` and run `npx shadcn@latest add ...`. Be cautious to only add what we really need. See [Intentional component choices](#intentional-component-choices). For shadcn components, do not modify the code (besides what prettier will do); if linting complains, please check with the team (e.g. as part of the PR review, we might want to change the code or disable the rule).
