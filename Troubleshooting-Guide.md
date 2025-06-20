@@ -141,15 +141,15 @@ However, importing a function, class, const, or other similar actual JavaScript 
 For example, an import statement attempting to import functionality from a core module could look like the following:
 
 ```typescript
-import { getWebView } from 'shared/services/web-view.service';
+import { openWebView} from 'shared/services/web-view.service';
 ```
 
-`getWebView` is not available to extensions from this module. You can access this function on the `papi`:
+`openWebView` is not available to extensions from this module. You can access this function on the `papi`:
 
 ```typescript
 import papi from 'papi-backend';
 
-papi.webViews.getWebView(...);
+papi.webViews.openWebView(...);
 ```
 
 ## Common Procedures
