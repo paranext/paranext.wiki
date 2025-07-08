@@ -90,7 +90,7 @@ Follow the [Unit testing best practices with .NET Core and .NET Standard](https:
 
 ## Editor Guidelines
 
-- The text editor we primarily use for developing Paranext is [Visual Studio Code](https://code.visualstudio.com/). Though you do not have to use this editor, it may be the easiest and best-supported editor to use when developing Paranext.
+- The text editor we primarily use for development is [Visual Studio Code](https://code.visualstudio.com/). Though you do not have to use this editor, it may be the easiest and best-supported.
 - As a general rule, we try to make configuration available for use in or out of VSCode as much as possible. For example, we add `npm` scripts to build parts of the project and add configuration to VSCode to call those `npm` scripts instead of adding particular build configuration in VSCode where possible.
 - If you want to add a word to the [`CSpell`](https://cspell.org/) dictionary, please add it to the `cspell.json` file in the root of the project. In VSCode, you can do that in the Quick Fix menu by choosing `Add: "<your_word>" to config: paranext-core/cspell.json` or in the context menu by choosing `Spelling > Add Words to CSpell Configuration`. Using the Quick Fix menu will keep the items in alphabetical order.
 
