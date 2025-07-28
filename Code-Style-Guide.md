@@ -22,6 +22,37 @@ Practices:
 
 Also see [Code Review Style Guide](Code-Review-Guide) for more information about our guidelines regarding reviewing pull requests.
 
+## Software Design and Review Principles
+
+Best-practice high-level development guidelines that should guide developers and reviewers in their work on our code. The base bullets in the list are essential guiding principles to keep in front of mind while working. The sub-bullets are important clarifications, descriptions, examples, and common pitfalls that would be best to digest thoroughly for understanding and growth but are not necessary to have memorized literally.
+
+- **Minimize breaking changes**
+  - Avoid changes in things we provide for other developers to use that would cause our things to stop working as expected given the way other developers may be using them
+    - Package APIs (e.g. [props on a component in `platform-bible-react`](https://github.com/paranext/paranext-core/blob/main/lib/platform-bible-react/src/components/advanced/book-chapter-control/book-chapter-control.component.tsx#L32))
+	- Extension APIs (e.g. [contributions](https://github.com/paranext/paranext-core/blob/main/extensions/src/platform-scripture-editor/contributions/menus.json) or [functions on the PAPI](https://github.com/paranext/paranext-core/blob/main/extensions/src/platform-scripture-editor/src/main.ts#L85))
+	- Localized strings
+	- Template features (e.g. [importing WebView code with `?inline`](https://github.com/paranext/paranext-extension-template/blob/main/webpack/webpack.config.base.ts#L62))
+  - Non-breaking additions are usually acceptable, but it is always good to consider if a change is really necessary
+  - Deprecate but continue to support what was there before when possible
+  - Sometimes, a change is important enough or just necessary enough to make a break
+  - Always announce breaking changes in [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849)
+- **Consider high-level organization**
+  - When reasonably possible, colocate code/files. There are situations in which it is not appropriate to do so (e.g. different code running in different processes)
+  - Try to keep files relatively smaller and self-contained
+  - Make [regions](https://github.com/paranext/paranext-core/blob/dbc2b7686aa83c1e6528f7bb0258f2bcbdd88130/src/renderer/services/web-view.service-host.ts#L126) to divide up [larger files](https://github.com/paranext/paranext-core/blob/dbc2b7686aa83c1e6528f7bb0258f2bcbdd88130/src/extension-host/services/extension.service.ts#L806) into more digestable sections
+  - Generally best to change only what you need to change; unrelated tidying or refactors are often not worth the burden on testing and review. If you need to tidy something, it is best to do it in a separate PR.
+  - Don't duplicate code when reasonably straight-forward
+- **Follow existing/established patterns and code**
+  - Follow the [Code Style Guide](https://github.com/paranext/paranext/wiki/Code-Style-Guide)
+  - Respect separation of execution environments like across processes, extensions, renderer, etc. For example, there are service hosts that run on one process and services which represent the service host on other processes. Avoid doing extension-related work in core code and vice-versa. Avoid passing functions or class instances over the PAPI. [Do not use `instanceof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof#instanceof_and_multiple_realms) when values may be crossing execution environments.
+  - Instead of using multiple booleans for related characteristics, consider using a string union if you can represent the multiple booleans as finite states. Defining finite states rather than multiple interdependent booleans reduces the chance of getting into an indetermine or contradictory state and increases future flexibility. For example, instead of using `didError`, `isRunning`, `didComplete`, etc. and having to deal with senseless combinations like `isRunning: true` and `didComplete: true`, you could [make a string union](https://github.com/paranext/paranext-core/blob/main/extensions/src/platform-scripture/src/types/platform-scripture.d.ts#L730) that defines the exact states you want to handle.
+- **Prioritize sustainability**
+  - You (the code owner) will be responsible for fixing/updating later whatever you approve in your owned code areas
+  - If you aren't comfortable with how it will end up, don't approve it
+  - If the impact of the changes isn't obvious from just looking at the code changes, check out the branch locally so you can look at the changes in context and even run the code yourself.
+- **Ask for help when unsure**
+  - If you are unsure about something or don't think you understand the potential consequences of a change, reach out to someone for help with the review. E.g. necessary divergence from existing patterns, big breaking changes, foundational code changes that could have wide-spread impact
+
 ## TypeScript-specific Guidelines
 
 - **Filenames and paths**: Filenames and paths are _kebab-case_ to avoid git issues with case-insensitive file systems as per the last heading in this [article](https://profy.dev/article/react-folder-structure). Use the `<feature>.<type>.{ts,tsx,html,scss}` filename pattern that describes the symbol's _feature_ then its _type_, e.g. `network-object.service.ts`. Examples of _types_ are `.component.tsx`, `.hook.ts`, `.context.tsx`, `.service.ts`, `.model.ts`, `.interface.ts`, `.test.tsx`, `.e2e-test.ts`. Use `.interface.ts` to distinguish interfaces of classes from an interface that just describes a data model, in which case use `.model.ts` (type declarations also use this). Note: interface names of classes within the file should be prefixed with capital `I`, e.g. `INetworkConnector`.
