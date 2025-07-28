@@ -15,6 +15,7 @@
 - [Info Links Page](https://github.com/paranext/paranext-core/wiki/Platform.Bible-and-Paratext-10-Studio)
 - [Software Version Info](Software-Version-Info)
 - [Code Review Guide](Code-Review-Guide)
+- [Code Stewards](Code-Stewards)
 - [Code Style Guide](Code-Style-Guide)
 - [Component usage and creation](Component-usage-and-creation)
 - [Content Security Policy Design](Content-Security-Policy-Design)
