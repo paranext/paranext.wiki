@@ -31,7 +31,9 @@ Lastly, Kara reacts with `:code_review:` because she doesn't intend to review th
 
 ### Code Stewards List
 
-This list loosely follows [.gitignore](https://git-scm.com/docs/gitignore#_pattern_format) syntax to specify code stewardship paths. Note that this is not exactly the same as [the GitHub CODEOWNERS file syntax](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-syntax); primarily, negating [works differently](https://stackoverflow.com/a/74964396) and is less readable.
+The following list loosely follows [.gitignore](https://git-scm.com/docs/gitignore#_pattern_format) syntax to specify code stewardship paths. Note that this is not exactly the same as [the GitHub CODEOWNERS file syntax](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-syntax); primarily, negating [works differently](https://stackoverflow.com/a/74964396) and is less readable.
+
+The most up-to-date list of Code Stewards is contained in the [`.github/CODEOWNERS`](https://github.com/paranext/paranext-core/blob/main/.github/CODEOWNERS) file in each repo. Following is a list that is intended to be up-to-date as of 28 July, 2025 but may not perfectly reflect the current implementation of code stewardship.
 
 - paranext-core
   - .erb - TJ, Matt L, Ira
