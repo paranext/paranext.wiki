@@ -68,17 +68,17 @@ The most up-to-date list of Code Stewards is contained in the [`.github/CODEOWNE
   - theme-selector - TJ (looking for volunteers)
   - verse-ref-view - none
   - website-viewer - Sebastian
-- extension-marketplace-services - Matt G, Tom
+- extension-marketplace-services (!package-lock.json) - Matt G, Tom
   - react-marketplace-publishing-tool - Jolie, Matt G, Tom
 - paratext-10-studio
   - !repo-patches - TJ, Matt L
 - paranext-extension-template - TJ, Matt L
 - paranext-multi-extension-template - TJ, Matt L
-- paratext-bible-extensions - Rolf, Jolie
+- paratext-bible-extensions (!package-lock.json) - Rolf, Jolie
 - paranext - TJ, Matt L
 - dependencies - Matt L, TJ
-- marble-tools - Matt L
-- dbl-resource-compatibility - Matt L, Rolf
+- marble-tools (!package-lock.json) - Matt L
+- dbl-resource-compatibility (!package-lock.json) - Matt L, Rolf
 - platform-bible-extensions - none
 - aqua-extension - none
 - platform-bible-python-lib - none
