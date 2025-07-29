@@ -75,7 +75,7 @@ The most up-to-date list of Code Stewards is contained in the [`.github/CODEOWNE
 - paranext-extension-template - TJ, Matt L
 - paranext-multi-extension-template - TJ, Matt L
 - paratext-bible-extensions (!package-lock.json) - Rolf, Jolie
-- paranext - TJ, Matt L
+- paranext - TJ, Matt L, Jolie
 - dependencies - Matt L, TJ
 - marble-tools (!package-lock.json) - Matt L
 - dbl-resource-compatibility (!package-lock.json) - Matt L, Rolf
