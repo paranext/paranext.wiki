@@ -62,7 +62,7 @@ The most up-to-date list of Code Stewards is contained in the [`.github/CODEOWNE
   - vitest.config.js - Ira, TJ, Matt L
 - paratext-bible-internal-extensions
   - paratext-bible-marketplace - Tom, Jolie, Rolf
-  - paratext-bible-send-receive - TJ (looking for volunteers)
+  - paratext-bible-send-receive - TJ, Jolie
 - platform-bible-sample-extensions
   - create-process-test - TJ
   - theme-selector - TJ (looking for volunteers)
