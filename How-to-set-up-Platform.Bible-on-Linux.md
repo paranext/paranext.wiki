@@ -1,5 +1,19 @@
 Some users may find that not everything works properly in Linux without some additional setup. In order to enable all the features of Platform.Bible on Linux, follow these instructions.
 
+# Snap-based installations
+
+Currently for Linux,
+[Paratext 10 Studio](https://studio.paratext.org/)
+and [Platform.Bible](https://platform.paratext.org/)
+are installed via `snap`.
+The snaps, called [`paratext-10-studio`](https://snapcraft.io/paratext-10-studio)
+and [`platform-bible`](https://snapcraft.io/platform-bible),
+are published from the Snap Store by the [Paratext Team](https://snapcraft.io/publisher/paratext-team).
+
+This document assumes you are installing `platform-bible`, but very similar instructions work for `paratext-10-studio`.
+
+Page https://snapcraft.io/platform-bible gives distribution-specific instructions.
+
 # Install a Keyring service
 
 Some Linux installations may not come with a keyring service. Installing a keyring service provides the following features:
