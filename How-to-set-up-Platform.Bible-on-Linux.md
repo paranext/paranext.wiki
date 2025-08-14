@@ -20,6 +20,7 @@ _(Not yet supported in snaps platform-bible 0.4.0 and before, nor in paratext-10
 
 After initial installation, you must give Platform.Bible permission to encrypt data,
 by allowing it access to your operating system's password storage facilities.
+(See section 'How secrets are stored' for details.)
 
 (If this is not done, you will run into errors about encryption not being available.)
 
@@ -28,11 +29,32 @@ Do this by running
 sudo snap connect platform-bible:password-manager-service
 ```
 
-# Install a Keyring service
+# How secrets are stored
 
-Some Linux installations may not come with a keyring service. Installing a keyring service provides the following features:
+Platform.Bible can encrypt user data,
+and allows extensions to encrypt user data using the `papi.dataProtection` service.
 
-- Encryption services with `papi.dataProtection` so extensions can store user data securely
+The encryption is done using a new secret key that Platform.Bible automatically creates,
+which it stores in a _keyring_ or _wallet_ (as it is often called).
+
+This is done using a feature of Platform.Bible's platform (Electron) called
+[safeStorage](https://www.electronjs.org/docs/latest/api/safe-storage).
+
+In many cases, Electron automatically uses
+the keyring/wallet/encryption service of your operating system and desktop environment.
+
+Therefore you should not need to do anything special
+"\[w\]hen the desktop environment is `X-Cinnamon`," like on Wasta Linux,
+"`Deepin`, `GNOME`," like on Ubuntu, "`Pantheon`, `XFCE`, `UKUI`, `unity`",
+or "`kde4`" or "`kde5`" or "`kde6`".
+(Source: Electron documentation for
+[safeStorage.getSelectedStorageBackend()](https://www.electronjs.org/docs/latest/api/safe-storage#safestoragegetselectedstoragebackend-linux).)
+
+## How to use KWallet on a non-KDE system
+
+Some Linux installations may not come with a keyring service.
+Or you may want to use KWallet on a Cinnamon-based Linux distribution like Wasta,
+or on a GNOME-based system like Ubuntu.
 
 Follow these instructions to install a keyring service `kwalletmanager`:
 
@@ -50,5 +72,13 @@ Run command below to install missing packages for WASTA
 
 Note that you will need to follow steps 2 and 3 every time you want Platform.Bible to have access to the keyring service.
 
-Please see [Electron's `safeStorage` documentation](https://www.electronjs.org/docs/latest/api/safe-storage) for more information. Please inform us if you have additional information to make this process easier. Additional links related to the topic for those who want to investigate:
+## Feedback welcome
+
+Finally, note that the information in this section is based on
+[Electron's `safeStorage` documentation](https://www.electronjs.org/docs/latest/api/safe-storage), 
+and the documentation for the encryption services it supports, together with our own tests and experiments.
+
+Please inform us if you have additional information to make this process easier.
+
+Additional links related to the topic for those who want to investigate:
 - [\[Bug\]: Safestorage detection fails on linux outside of predefined desktop environments · Issue #39789 · electron/electron](https://github.com/electron/electron/issues/39789)
