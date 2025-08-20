@@ -29,13 +29,18 @@ Do this by running
 sudo snap connect platform-bible:password-manager-service
 ```
 
+The encryption is done using a new secret key that Platform.Bible automatically creates,
+which it stores in a _keyring_ or _wallet_ (as it is often called).
+Therefore, while running the application,
+you can be asked to 'unlock' or 'open' that keyring or wallet.
+
+For this you either use your Linux user password (for GNOME-like systems)
+or a wallet-specific password (for KDE-like systems).
+
 # How secrets are stored
 
 Platform.Bible can encrypt user data,
 and allows extensions to encrypt user data using the `papi.dataProtection` service.
-
-The encryption is done using a new secret key that Platform.Bible automatically creates,
-which it stores in a _keyring_ or _wallet_ (as it is often called).
 
 This is done using a feature of Platform.Bible's platform (Electron) called
 [safeStorage](https://www.electronjs.org/docs/latest/api/safe-storage).
