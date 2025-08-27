@@ -15,8 +15,8 @@ Practices:
 - **Name your branch starting with the JIRA task ID**: If you are making changes associated with a specific JIRA task, start your branch name with the JIRA task ID e.g. `pt-1234-my-feature`
 - **Use all lower-case in branch names**: Do not use upper-case characters in branch names
 - **Squash and merge**: When merging a PR in GitHub or setting a PR to auto-merge, always use "Squash and merge" (pictured below)
-  - *ONE Exception*: Merging updates from templates (including creating new extensions in the [multi-extension template](https://github.com/paranext/paranext-multi-extension-template)) creates important git history that must be preserved. Generally, it is best to merge updates from templates in separate PRs.
-  - Note: Merging from Reviewable's UI does a normal merge in at least some cases, so please use the GitHub UI to perform merges. Auto-merge can be set to perform a squash and merge.
+  - *ONE Exception*: Merging updates from templates (including creating new extensions in the [multi-extension template](https://github.com/paranext/paranext-multi-extension-template)) creates important git history that must be preserved. Generally, it is best to merge updates from templates in separate PRs. **NEVER squash and merge changes that include creating new extensions or updating from templates! ALWAYS normal merge these changes! If you accidentally squash and merge new extensions or updates from templates, let an administrator know.** The administrator will need to reset `main` to before your merge commit and restart the PR. If you don't get the squash and merge fixed, it causes larger problems later because  updating from templates will then reset the extension to the template.
+  - Note: Merging from Reviewable's UI does different kinds of merges in different situations, so please use the GitHub UI to perform merges. Auto-merge can be set to perform a normal merge or a squash and merge depending on the situation.
 
 ![Screenshot of a GitHub PR showing how to set to Squash and merge](https://github.com/user-attachments/assets/70f2ca49-4062-4468-8958-0939c67be9ba)
 
