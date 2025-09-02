@@ -152,6 +152,43 @@ import papi from 'papi-backend';
 papi.webViews.openWebView(...);
 ```
 
+## Build Errors
+
+#### Failed to load native binding
+
+If you see the following error while packaging:
+
+```
+Module build failed (from ./node_modules/swc-loader/src/index.js):
+Error: Failed to load native binding
+```
+
+Your `package-lock.json` is probably somewhat malformed. If you have run `npm i` at some point (`node_modules` is populated) then you delete `package-lock.json` and run `npm i` again, it will rebuild the `package-lock.json` with only the packages for your platform and architecture instead of with all the optional dependencies listed for platform-dependent installs (like `@swc/core`, `esbuild`). This causes the notorious "Failed to load native binding" error. Though it is generally not recommended to delete `package-lock.json`, if you delete `package-lock.json` and regenerate it in a repo that includes `@swc/core` or other platform-dependent packages, you must then reinstall those platform-dependent packages after deleting `package-lock.json`.
+
+For packages that are direct dependencies (listed in `package.json`):
+
+```
+npm i <package-name>@<current-version>
+npm run format
+```
+
+For packages that are dependencies of dependencies (not listed in `package.json` - e.g. `esbuild` if you use `tsx`):
+
+```
+npm i -D <package-name>@<current-version>
+npm uninstall <package-name>
+npm run format
+```
+
+For packages that are pinned to specific versions like `@swc/core` in our repos, run the following:
+
+```
+npm i -D @swc/core@<current-version> --save-exact
+npm run format
+```
+
+This [problem](https://github.com/npm/cli/issues/4828) may be [fixed](https://github.com/npm/cli/pull/8184) in [npm 11.3.0](https://github.com/npm/cli/releases/tag/v11.3.0) (maybe not delivered until node v24), but note that some report it still doesn't work.
+
 ## Common Procedures
 Following are some common procedures to take when troubleshooting as referenced in problems listed above.
 
