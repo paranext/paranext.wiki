@@ -165,6 +165,8 @@ Error: Failed to load native binding
 
 Your `package-lock.json` is probably somewhat malformed. If you have run `npm i` at some point (`node_modules` is populated) then you delete `package-lock.json` and run `npm i` again, it will rebuild the `package-lock.json` with only the packages for your platform and architecture instead of with all the optional dependencies listed for platform-dependent installs (like `@swc/core`, `esbuild`). This causes the notorious "Failed to load native binding" error. Though it is generally not recommended to delete `package-lock.json`, if you delete `package-lock.json` and regenerate it in a repo that includes `@swc/core` or other platform-dependent packages, you must then reinstall those platform-dependent packages after deleting `package-lock.json`.
 
+If you encounter this problem with a package, you can run the following commands based on what kind of dependency the package is:
+
 For packages that are direct dependencies (listed in `package.json`):
 
 ```
@@ -175,15 +177,15 @@ npm run format
 For packages that are dependencies of dependencies (not listed in `package.json` - e.g. `esbuild` if you use `tsx`):
 
 ```
-npm i -D <package-name>@<current-version>
+npm i --save-dev <package-name>@<current-version>
 npm uninstall <package-name>
 npm run format
 ```
 
-For packages that are pinned to specific versions like `@swc/core` in our repos, run the following:
+Note: `@swc/core` is currently pinned to a specific version in our repos. If you have a problem with `@swc/core`, run the following instead:
 
 ```
-npm i -D @swc/core@<current-version> --save-exact
+npm i --save-dev @swc/core@<current-version> --save-exact
 npm run format
 ```
 
