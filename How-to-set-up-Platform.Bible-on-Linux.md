@@ -29,6 +29,11 @@ Do this by running
 sudo snap connect platform-bible:password-manager-service
 ```
 
+# How secrets are stored
+
+Platform.Bible can encrypt user data,
+and allows extensions to encrypt user data using the `papi.dataProtection` service.
+
 The encryption is done using a new secret key that Platform.Bible automatically creates,
 which it stores in a _keyring_ or _wallet_ (as it is often called).
 Therefore, while running the application,
@@ -41,12 +46,7 @@ or a wallet-specific password (for KDE-like systems).
 Therefore, the following section describes the various Linux keyring/wallet/encryption services,
 how and where they store the secret key, and how you can choose a different service.
 
-# How secrets are stored
-
-Platform.Bible can encrypt user data,
-and allows extensions to encrypt user data using the `papi.dataProtection` service.
-
-This is done using a feature of Platform.Bible's platform (Electron) called
+Under the hood, encryption is done using a feature of Platform.Bible's platform (Electron) called
 [safeStorage](https://www.electronjs.org/docs/latest/api/safe-storage).
 
 In many cases, Electron automatically uses
