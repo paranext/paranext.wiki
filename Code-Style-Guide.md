@@ -38,6 +38,10 @@ Best-practice high-level development guidelines that should guide developers and
   - Always announce breaking changes in [#platform-changes](https://discord.com/channels/1064938364597436416/1136038164818034849)
 - **Consider high-level organization**
   - When reasonably possible, colocate code/files. There are situations in which it is not appropriate to do so (e.g. different code running in different processes)
+  - For `platform-bible-react`, colocate all files for a component together:
+    - The component file (e.g. `Button.tsx`)
+    - The Storybook file (e.g. `Button.stories.tsx`)
+    - The test file (e.g. `Button.test.tsx`)
   - Try to keep files relatively smaller and self-contained
   - Make [regions](https://github.com/paranext/paranext-core/blob/dbc2b7686aa83c1e6528f7bb0258f2bcbdd88130/src/renderer/services/web-view.service-host.ts#L126) to divide up [larger files](https://github.com/paranext/paranext-core/blob/dbc2b7686aa83c1e6528f7bb0258f2bcbdd88130/src/extension-host/services/extension.service.ts#L806) into more digestable sections
   - Generally best to change only what you need to change; unrelated tidying or refactors are often not worth the burden on testing and review. If you need to tidy something, it is best to do it in a separate PR.
