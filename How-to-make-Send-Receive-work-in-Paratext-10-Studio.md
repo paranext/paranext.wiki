@@ -107,7 +107,7 @@ On Linux
 Download Mercurial and install it.  
 Then, make sure Paratext 10 Studio can find it.
 
-We've provided platform-specific installation instructions for Windows and Linux below to help you get set up quickly and correctly. On macOS, Mercurial is already bundled with Paratext 10 Studio.
+We've provided platform-specific installation instructions for Windows, Linux, and macOS below to help you get set up quickly and correctly. On macOS and Linux, Mercurial is already bundled with Paratext 10 Studio.
 
 ### Install Mercurial on Windows
 Mercurial is installed at an expected location by Paratext 9.  
@@ -133,24 +133,43 @@ sudo apt-get install mercurial
 Or read [how to build Mercurial package files](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29) yourself.
 
 ### Install Mercurial on macOS
-Mercurial is already bundled with Paratext 10 Studio on macOS.
-You do not need to install Mercurial separately.
+Mercurial is already bundled with Paratext 10 Studio on macOS, you do not need to install Mercurial separately. If you are working on Paratext 10 Studio as a software developer, you will need to install Mercurial separately.
+
+* Get Mercurial with Homebrew
+
+  ```brew install mercurial```
+
+* Get TortoiseHg with Homebrew and disable Apple Gatekeeper quarantine
+
+  ```
+  brew install tortoisehg
+  xattr -c /Applications/TortoiseHg.app
+  ```
+
+* [Download TortoiseHg for macOS](https://www.mercurial-scm.org/release/tortoisehg/macos).
+
+* Get Mercurial with MacPorts
+
+  ```sudo port install mercurial```
+
+On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg.
 
 ### Help Paratext Studio find Mercurial
-On macOS, Paratext 10 Studio automatically uses the bundled version of Mercurial. You should not need to configure anything.
-
-On Windows and Linux Paratext 10 Studio will look for Mercurial at specific paths.
+Paratext 10 Studio will look for Mercurial at specific paths. If you install Mercurial in a different location, you need to create a softlink to the expected location or specify the path in settings "Mercurial Config → Mercurial (hg) Executable Path" (`platform.hgExecutablePath`).
 
 Windows
+  * Mercurial (hg) Executable Path in Settings
   * `C:/Program Files/Mercurial/hg.exe` or
   * `C:/Program Files/Paratext 9/Repository/HgResources/Mercurial/hg.exe` or 
   * `C:/Program Files/TortoiseHg/hg.exe`
 
 Linux
-* `/usr/bin/hg` or
-* `/usr/local/bin/hg` or 
-* `/opt/local/bin/hg`
+  * Bundled Mercurial or
+  * Mercurial (hg) Executable Path in Settings
+  * `/usr/bin/hg` or
+  * `/usr/local/bin/hg` or 
+  * `/opt/local/bin/hg`
 
-If you install Mercurial in a different location, you may need to 
-* create a softlink to an expected location, or
-* specify the path in setting "Mercurial Config → Mercurial (hg) Executable Path" (`platform.hgExecutablePath`).
+macOS
+  * Bundled Mercurial or
+  * Mercurial (hg) Executable Path in Settings
