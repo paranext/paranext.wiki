@@ -104,10 +104,10 @@ On Linux
 
 ## 3. Install Mercurial 
 
-[Download Mercurial](https://wiki.mercurial-scm.org/Download) and install it.  
-Then make sure Paratext 10 Studio can find it.
+Download Mercurial and install it.  
+Then, make sure Paratext 10 Studio can find it.
 
-We've provided platform-specific installation instructions for Windows, macOS, and Linux below to help you get set up quickly and correctly.
+We've provided platform-specific installation instructions for Windows and Linux below to help you get set up quickly and correctly. On macOS, Mercurial is already bundled with Paratext 10 Studio.
 
 ### Install Mercurial on Windows
 Mercurial is installed at an expected location by Paratext 9.  
@@ -133,22 +133,13 @@ sudo apt-get install mercurial
 Or read [how to build Mercurial package files](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29) yourself.
 
 ### Install Mercurial on macOS
-Install Mercurial or TortoiseHG with the above guide or with Homebrew
-* ```
-  brew install mercurial                    # Get Mercurial with Homebrew, or
-  ```
-
-* ```
-  brew install tortoisehg                   # Get TortoiseHG with Homebrew
-  xattr -c /Applications/TortoiseHg.app     # Disable quarantine, or
-  ```
-
-* [Download TortoiseHg for macOS](https://www.mercurial-scm.org/release/tortoisehg/macos).
-
-On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg.
+Mercurial is already bundled with Paratext 10 Studio on macOS.
+You do not need to install Mercurial separately.
 
 ### Help Paratext Studio find Mercurial
-Paratext 10 Studio will look for Mercurial at specific paths.
+On macOS, Paratext 10 Studio automatically uses the bundled version of Mercurial. You should not need to configure anything.
+
+On Windows and Linux Paratext 10 Studio will look for Mercurial at specific paths.
 
 Windows
   * `C:/Program Files/Mercurial/hg.exe` or
@@ -159,13 +150,6 @@ Linux
 * `/usr/bin/hg` or
 * `/usr/local/bin/hg` or 
 * `/opt/local/bin/hg`
-
-macOS
-* `/Applications/TortoiseHg.app/Contents/MacOS/hg` or
-* `/usr/bin/hg` or
-* `/opt/local/bin/hg` or
-* `/usr/local/bin/hg` or
-* `/opt/homebrew/bin/hg`
 
 If you install Mercurial in a different location, you may need to 
 * create a softlink to an expected location, or
