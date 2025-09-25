@@ -3,21 +3,29 @@ If you're having problems, this is a good first place to look! If this guide doe
 
 ## Application Issues
 
-### Mac ARM (Apple Silicon) application not running - "Platform.Bible is damaged and can't be opened"
+### Mac ARM (Apple Silicon) application not running - "Platform.Bible Not Opened"
 
-If you download and run the ARM release of Platform.Bible from [a computer running Apple Silicon](https://support.apple.com/en-us/116943), you will likely encounter a warning from Apple's Gatekeeper stating that "Platform.Bible is damaged and can't be opened. You should move it to the Trash." or something very similar:
+If you download and run a packaged build of Platform.Bible from [a computer running Apple Silicon](https://support.apple.com/en-us/116943), you will likely encounter a warning from Apple's Gatekeeper stating that "Apple could not verify "Platform.Bible" is free of malware that may harm your Mac or compromise your privacy," or something very similar:
 
-![mac-arm-damaged-warning](https://github.com/paranext/paranext/assets/104016682/fea992c3-4ce7-42b5-b83a-69793c02f82c)
+<img width="264" height="255" alt="Screenshot 2025-09-25 at 12 48 31 PM" src="https://github.com/user-attachments/assets/969e10f5-a8f3-404a-82c5-3b68b056bc1f" />
 
-Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including Platform.Bible since we have not yet set up application code signing on Mac).
+Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including packaged Platform.Bible and Paratext 10 Studio builds which are not code signed). Our releases are signed and should not cause this problem.
 
 If you trust Platform.Bible or Paratext 10 Studio, you will need to run the following terminal command every time you install a new unsigned build:
 
 ```
-codesign --deep --force --sign - "/Applications/Paratext 10 Studio.app
+sudo codesign --deep --force --sign - "/Applications/Platform.Bible.app"
 ```
 
 By running this command you are vouching for the trustworthiness of the app by signing it yourself.
+
+We have also written a [`run-unsigned-build.macos.sh` shell script](https://github.com/paranext/paranext-core/blob/main/.erb/scripts/run-unsigned-build.macos.sh) that accepts a `.dmg` or compressed `.zip` file containing a `.dmg`. The script runs the codesign step, installs the app, and opens both the app and the log file for you.
+
+To use this script, you need to: 
+
+1. Download the raw file from Github
+2. Give the file executable permissions with `chmod +x run-unsigned-build.macos.sh`
+3. Run it on the downloaded packaged build with `sudo ./run-unsigned-build.macos.sh {FILE_NAME}` (Assuming both the script and file are in the downloads folder and you have done `cd ~/Downloads`)
 
 ### Send/Receive is not working - registration is not set up
 
