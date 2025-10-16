@@ -46,6 +46,7 @@ Users can alternatively create registration files on the computer on which they 
 4. Otherwise, copy these registration files to your Paratext 10 Studio computer for use in Step 3:
     * `%localappdata%/Paratext95/InternetSettings.xml` and 
     * `%localappdata%/Paratext95/RegistrationInfo.xml`
+
 (If you have Paratext 9.4, but not 9.5 the subfolder name is Paratext94. If you have Paratext 9.3 the subfolder is Paratext93.) 
 
 ### 2b. Create registration files with a template
