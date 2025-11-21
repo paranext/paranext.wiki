@@ -109,6 +109,13 @@ When creating or adding to a class, please conform to the following ordering:
 
 *Note: you can deviate from this order for very small accessors and other code that is very closely related to other code that is in a specific section.
 
+## `package.json` Dependency Guidelines
+
+In `package.json`, the `dependencies`, `devDependencies`, and `peerDependencies` fields are often confused and/or difficult to understand. As such, following are guidelines for listing packages in these dependency fields in order to use them the way `npm` handles them:
+- `dependencies`: packages that are directly imported and used in the executable code of this package (except `peerDependencies`) that you do not want to bundle them into your package's distributable files. These packages will be updatable to newer non-breaking versions when others use your package because you did not bundle them into your package's distributable files.
+- `devDependencies`: packages that are not directly imported (or they are directly imported but you want to bundle them into your package's distributable files) and used in the executable code of this package (except `peerDependencies`). These packages are either used in the dev process like when linting or bundling this package. Packages whose code you want to bundle into your package's distributable files instead of importing externally should be added here. This is almost never a good idea under normal circumstances, though. Most packages you import should be `dependencies`. Bundled-in `devDependencies` packages are not updatable to newer non-breaking versions when others use your package because you bundled them into your package's distributable files; they cannot be changed.
+- `peerDependencies`: packages that the *user* of this package *must* be using in order to use this package (for example, projects who use a React component library like [`platform-bible-react`](https://github.com/paranext/paranext-core/tree/main/lib/platform-bible-react) *must* use React to use the code. Otherwise these react components are meaningless). These packages may or may not be directly imported and used in the executable code of this package, but that's not really very important to the definition.
+
 ## C#-specific Guidelines
 
 Unless otherwise mentioned, please follow the Official Microsoft [C# Coding Conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) and the more comprehensive [Design Guidelines](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/).
