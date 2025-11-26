@@ -11,21 +11,93 @@ If you download and run a packaged build of Platform.Bible from [a computer runn
 
 Unfortunately, this is the message Apple chose to display for ARM applications that are not signed (including packaged Platform.Bible and Paratext 10 Studio builds which are not code signed). Our releases are signed and should not cause this problem.
 
-If you trust Platform.Bible or Paratext 10 Studio, you will need to run the following terminal command every time you install a new unsigned build:
+#### Manual Solution (Limited)
+⚠️ Note: The simple manual approach may not work reliably because it can miss internal components like .dylib files and Python frameworks that also need signing.
 
-```
+If you want to try the manual approach:
+
+```bash
 sudo codesign --deep --force --sign - "/Applications/Platform.Bible.app"
 ```
 
-By running this command you are vouching for the trustworthiness of the app by signing it yourself.
+By running this command you are vouching for the trustworthiness of the app by signing it yourself. However, this may still result in launch failures due to unsigned internal components.
 
-We have also written a [`run-unsigned-build.macos.sh` shell script](https://github.com/paranext/paranext-core/blob/main/.erb/scripts/run-unsigned-build.macos.sh) that accepts a `.dmg` or compressed `.zip` file containing a `.dmg`. The script runs the codesign step, installs the app, and opens both the app and the log file for you.
+#### Automated Solution (Recommended)
 
-To use this script, you need to: 
+We provide a comprehensive shell script [`run-unsigned-build.macos.sh`](https://github.com/paranext/paranext-core/blob/main/.erb/scripts/run-unsigned-build.macos.sh) that automates the entire installation and signing process. This script:
 
-1. Download the raw file from Github
-2. Give the file executable permissions with `chmod +x run-unsigned-build.macos.sh`
-3. Run it on the downloaded packaged build with `sudo ./run-unsigned-build.macos.sh {FILE_NAME}` (Assuming both the script and file are in the downloads folder and you have done `cd ~/Downloads`)
+#### What it does:
+
+- Automatically finds and extracts your downloaded build fiels (`.zip` or `.dmg`)
+- Installs the app to your Applications folder
+- Performs comprehensive code signing (including all internal components)
+- Removes macOS quarantine attributes
+- Launches the application
+- Opens the log directory for troubleshooting
+- Clears old logs (optional)
+
+#### What files it supports:
+
+- Direct `.dmg` files
+- `.zip` files containing `.dmg` files (like `app-macos*.zip`)
+- Automatically detects Platform.Bible and Paratext builds
+
+#### How to use it:
+
+1. Download the script:
+
+```bash
+curl -O https://raw.githubusercontent.com/paranext/paranext-core/main/.erb/scripts/run-unsigned-build.macos.sh
+```
+
+2. Make it executable:
+
+```bash
+chmod +x run-unsigned-build.macos.sh
+```
+
+3. Run it (choose one of these methods):
+
+**Simplest:** If your downloaded file is in `~/Downloads`, just run:
+
+```bash
+./run-unsigned-build.macos.sh
+```
+
+The script will automatically find the most recent Platform.Bible or Paratext build file.
+
+**Specify a file:** 
+
+```bash
+./run-unsigned-build.macos.sh ~/Downloads/platform-bible-v1.2.3.dmg
+```
+
+**Specify a directory:**
+
+```bash
+./run-unsigned-build.macos.sh ~/Downloads
+```
+
+**Advanced Options:**
+
+```bash
+# Don't launch the app after installation
+RUN_APP=0 ./run-unsigned-build.macos.sh
+
+# Don't open logs in Finder
+SHOW_LOGS_IN_FINDER=0 ./run-unsigned-build.macos.sh
+
+# Don't clear old logs
+CLEAR_LOGS=0 ./run-unsigned-build.macos.sh
+```
+
+Getting help:
+
+```bash
+./run-unsigned-build.macos.sh --help
+```
+
+The automated script is strongly recommended because Platform.Bible and Paratext include complex runtime environments (.NET, Python) with many internal components that all require proper signing to avoid launch failures.
 
 ### Send/Receive is not working - registration is not set up
 
