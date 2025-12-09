@@ -61,7 +61,7 @@ chmod +x run-unsigned-build.macos.sh
 **Simplest:** If your downloaded file is in `~/Downloads`, just run:
 
 ```bash
-./run-unsigned-build.macos.sh
+sudo ./run-unsigned-build.macos.sh
 ```
 
 The script will automatically find the most recent Platform.Bible or Paratext build file.
