@@ -1,7 +1,5 @@
 You should be registered and Send/Receive should work fine out-of-the-box if you already have Paratext 9 installed and registered on the same machine as Paratext 10 Studio.
 
-
-
 Everyone else will need to do some setup:
 1. Have or create an account on the Paratext Registry,
 2. Set up Paratext Registration in Paratext 10 Studio
@@ -109,7 +107,7 @@ On Linux
 Download Mercurial and install it.  
 Then, make sure Paratext 10 Studio can find it.
 
-We've provided platform-specific installation instructions for Windows, Linux, and macOS below to help you get set up quickly and correctly. On macOS and Linux, Mercurial is already bundled with Paratext 10 Studio.
+We've provided platform-specific installation instructions for Windows, Linux, and macOS below to help you get set up quickly and correctly. On Linux, Mercurial is already bundled with Paratext 10 Studio.
 
 ### Install Mercurial on Windows
 Mercurial is installed at an expected location by Paratext 9.  
@@ -135,13 +133,13 @@ sudo apt-get install mercurial
 Or read [how to build Mercurial package files](https://wiki.mercurial-scm.org/Download#Linux_.28.deb.29) yourself.
 
 ### Install Mercurial on macOS
-Mercurial is already bundled with Paratext 10 Studio on macOS, you do not need to install Mercurial separately. If you are working on Paratext 10 Studio as a software developer, you will need to install Mercurial separately.
+On macOS you need to install Mercurial separately via one of the options below. Once it is installed, you need to put the path to your installed Mercurial in Settings, see instructions below. 
 
 * Get Mercurial with Homebrew
 
   ```brew install mercurial```
 
-* Get TortoiseHg with Homebrew and disable Apple Gatekeeper quarantine
+* Get TortoiseHg with Homebrew and disable Apple Gatekeeper quarantine. 
 
   ```
   brew install tortoisehg
@@ -157,7 +155,7 @@ Mercurial is already bundled with Paratext 10 Studio on macOS, you do not need t
 On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](https://github.com/paranext/paranext/wiki/Troubleshooting-Guide#application-issues)—assuming you trust TortoiseHg.
 
 ### Help Paratext Studio find Mercurial
-Paratext 10 Studio will look for Mercurial at specific paths. If you install Mercurial in a different location, you need to create a softlink to the expected location or specify the path in settings "Mercurial Config → Mercurial (hg) Executable Path" (`platform.hgExecutablePath`).
+Paratext 10 Studio will look for Mercurial at the specific paths listed below. If you install Mercurial in a different location, you need to create a softlink to the expected location or specify the path in settings "Mercurial Config → Mercurial (hg) Executable Path" (`platform.hgExecutablePath`). 
 
 Windows
   * Mercurial (hg) Executable Path in Settings
