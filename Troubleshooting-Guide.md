@@ -243,7 +243,7 @@ Module build failed (from ./node_modules/swc-loader/src/index.js):
 Error: Failed to load native binding
 ```
 
-Your `package-lock.json` is probably somewhat malformed. If you have run `npm i` at some point (`node_modules` is populated) then you delete `package-lock.json` and run `npm i` again, it will rebuild the `package-lock.json` with only the packages for your platform and architecture instead of with all the optional dependencies listed for platform-dependent installs (like `@swc/core`, `esbuild`). This causes the notorious "Failed to load native binding" error. Though it is generally not recommended to delete `package-lock.json`, if you delete `package-lock.json` and regenerate it in a repo that includes `@swc/core` or other platform-dependent packages, you must then reinstall those platform-dependent packages after deleting `package-lock.json`.
+Your `package-lock.json` is probably somewhat malformed. If you have run `npm i` at some point (`node_modules` is populated) then you delete `package-lock.json` and run `npm i` again, it will rebuild the `package-lock.json` with only the packages for your platform and architecture instead of with all the optional dependencies listed for platform-dependent installs (like `@swc/core`, `esbuild`, `@parcel/watcher`). This causes the notorious "Failed to load native binding" error. Though it is generally not recommended to delete `package-lock.json`, if you delete `package-lock.json` and regenerate it in a repo that includes `@swc/core` or other platform-dependent packages, you must then reinstall those platform-dependent packages after deleting `package-lock.json`.
 
 If you encounter this problem with a package, you can run the following commands based on what kind of dependency the package is:
 
@@ -267,6 +267,14 @@ Note: `@swc/core` is currently pinned to a specific version in our repos. If you
 ```
 npm i --save-dev @swc/core@<current-version> --save-exact
 npm run format
+```
+
+To determine which packages need to be reinstalled in this way, you can search `package-lock.json` for `optionalDependencies`; all platform-dependent packages should have `optionalDependencies` with various packages listed with various platforms and/or architectures like `@esbuild/android-arm`.
+
+For example, at [one point in time](https://github.com/paranext/paratext-bible-extensions/blob/c3329270470235083641ec0958007e2b5f4511a4/package-lock.json) (the packages and versions may change in the future), `package-lock.json` in `paratext-bible-extensions` was regenerated, so it needed the following to be run to fix its platform-dependent packages:
+
+```
+npm i @swc/core@1.13.3 --save-exact;npm i --save-dev @parcel/watcher@2.4.1;npm uninstall @parcel/watcher;npm i --save-dev esbuild@0.25.0; npm uninstall esbuild;npm run format
 ```
 
 This [problem](https://github.com/npm/cli/issues/4828) may be [fixed](https://github.com/npm/cli/pull/8184) in [npm 11.3.0](https://github.com/npm/cli/releases/tag/v11.3.0) (maybe not delivered until node v24), but note that some report it still doesn't work.
