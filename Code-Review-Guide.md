@@ -3,6 +3,7 @@
 - Reviewable only allows merging when all conversations are resolved and every changed file has been reviewed by someone on the latest revision.
 - Read the [Introduction of Reviewable](https://docs.reviewable.io/)
 - Follow the [Code Style Guide](https://github.com/paranext/paranext/wiki/Code-Style-Guide), especially the [Software Design and Review Principles](https://github.com/paranext/paranext/wiki/Code-Style-Guide#software-design-and-review-principles)
+- [Devin AI](https://app.devin.ai/review) can give a good first pass code review
 
 ## Reviewers
 
