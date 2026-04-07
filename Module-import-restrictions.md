@@ -47,6 +47,7 @@ The following built-in modules have been determined to be safe and provide usefu
 The following built-in modules are known to have disallowed functionality and are intentionally blocked:
 
 - `fs` - provides arbitrary file system access. See `papi.storage` for alternative
+- `sqlite` - provides arbitrary file system access. See `papi.database` for alternative
 - `http` and `https` - provides access to the internet and have not yet been monkey-patched for internet access control. Use `fetch` as alternative
 - `child_process` - allows executing code outside the extension host sandbox. See `createProcess` on `elevatedPrivileges` for alternative
 - `util` - `getCallSites` and `inspect` could provide unintended access to other parties' data. May be safe otherwise
