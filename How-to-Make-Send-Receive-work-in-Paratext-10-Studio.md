@@ -104,14 +104,14 @@ On Linux
 
 ## 3. Install Mercurial 
 
-Download Mercurial and install it.  
-Then, make sure Paratext 10 Studio can find it.
+Paratext 10 Studio comes with Mercurial bundled on Windows, Linux, and macOS, so **most users do not need to install Mercurial separately** — Send/Receive works out of the box.
 
-We've provided platform-specific installation instructions for Windows, Linux, and macOS below to help you get set up quickly and correctly. On Linux, Mercurial is already bundled with Paratext 10 Studio.
+You only need the instructions below if you are running Paratext 10 Studio as a software developer, or if you want Paratext 10 Studio to use a Mercurial you installed yourself (for example, an existing Paratext 9 installation) instead of the bundled one. In that case, install Mercurial and then make sure Paratext 10 Studio can find it (see [Help Paratext Studio find Mercurial](#help-paratext-studio-find-mercurial) below).
 
 ### Install Mercurial on Windows
-Mercurial is installed at an expected location by Paratext 9.  
-If you choose not to install Paratext 9, install Mercurial or TortoiseHG directly.
+Mercurial comes bundled with Paratext 10 Studio on Windows, so you normally do not need to install it.
+
+If you would rather use a different Mercurial, Paratext 9 installs one at an expected location; alternatively you can install Mercurial or TortoiseHg directly and point Paratext 10 Studio at it.
 
 [Download Mercurial for Windows](https://www.mercurial-scm.org/release/windows/)
 
@@ -158,6 +158,7 @@ On Apple Silicon (M1–4), you may [need to disable Gatekeeper's quarantine](htt
 Paratext 10 Studio will look for Mercurial at the specific paths listed below. If you install Mercurial in a different location, you need to create a softlink to the expected location or specify the path in settings "Mercurial Config → Mercurial (hg) Executable Path" (`platform.hgExecutablePath`). 
 
 Windows
+  * Bundled Mercurial or
   * Mercurial (hg) Executable Path in Settings
   * `C:/Program Files/Mercurial/hg.exe` or
   * `C:/Program Files/Paratext 9/Repository/HgResources/Mercurial/hg.exe` or 
