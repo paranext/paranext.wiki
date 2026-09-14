@@ -127,7 +127,7 @@ Layout issues can look like a number of different problems:
 #### No tab loader for tabType 'error'
 ![image](https://github.com/paranext/paranext/assets/104016682/6f73fce9-fbe8-4e2f-96d7-953e0c03117e)
 
-If your dock layout doesn't seem to be working properly, it can be due to a number of different problems. One possible solution is to [clear localstorage](#clear-localstorage). Before clearing `localstorage`, though, you may want to save the value of the `dock-saved-layout` key before clearing for investigating the cause and reproducing the issue.
+If your dock layout doesn't seem to be working properly, it can be due to a number of different problems. Layout state is saved in two places, so a full fix usually needs both: [clear localstorage](#clear-localstorage) and [delete the saved window layout](#delete-the-saved-window-layout). Before clearing `localstorage`, though, you may want to save the value of the `dock-saved-layout` key for investigating the cause and reproducing the issue.
 
 ### React dev tools don't work in the renderer
 If you have having problems getting dev tools to work in the renderer:
@@ -304,6 +304,17 @@ If you cannot access the renderer, perform the following steps:
 1. Go to Electron's user storage folder (On Windows, `%appdata%/Electron`. On Linux, `~/.config/Electron`)
   - Note: to clear `localstorage` in the packaged application, navigate to the `platform-bible` folder instead of the `Electron` folder (On Windows, `%appdata%/platform-bible`. On Linux, `~/snap/platform-bible/current/.config/platform-bible`.)
 2. Delete the `Local Storage` folder
+
+### Delete the saved window layout
+
+The dock layout (which tabs are open, how they're docked/floated) and each window's position/size/monitor placement are saved to a file, `window-layouts.json`. If [clearing `localstorage`](#clear-localstorage) doesn't fix a layout problem, delete this file too:
+
+1. Go to Electron's user storage folder (the same folder used in [Clear `localstorage` outside the renderer](#clear-localstorage-outside-the-renderer) — `~/.config/Electron` or `%appdata%/Electron` in development, `platform-bible` instead of `Electron` in a packaged build)
+2. Delete `window-layouts.json`
+    - You may also see a `window-state.json` file. It only holds window position and size, and it isn't kept up to date, so it's safe to delete if you want a clean window position/size rather than whatever it last recorded.
+3. [Full restart the application](#restart-the-application-full)
+
+`localstorage` still holds some layout-related state — a fallback copy of the dock layout, and each tab's own UI state (scroll position, etc.) — so for a layout problem it's usually worth clearing both.
 
 ### Restart the Application (Quick)
 
