@@ -62,6 +62,26 @@ Platform.Bible provides some modules for importing in the backend that are not b
 
 - [`@papi/backend`](https://paranext.github.io/paranext-core/papi-dts/modules/_papi_backend.html)
 
+#### How the entry file is loaded
+
+The extension host reads the file named by your manifest's `main` and runs it with its own `module`, `exports` and `require`, rather than through Node's module loader. This means:
+
+- **`main` must name the built `.js` file exactly**, for example `"main": "src/main.js"`. Node's resolution is not applied: a path without the `.js` extension, a folder, `index.js`, and your `package.json` `main` are not used. If the file can't be read, the error says so.
+- **The entry file must be CommonJS** (`module.exports`, `exports`, or `exports.default`), which the extension template's webpack output already is. A file using ES module `import`/`export` syntax fails to load.
+- **`require` only returns the modules listed on this page.** `require.resolve`, `require.cache` and `require.main` don't exist, and `module` is a plain `{ exports }` object.
+- **Dynamic `import()` is rejected**, including `import()` of an allowed module. Use `require`.
+
+#### Code built from strings
+
+`eval`, `new Function(...)` and the constructors of async, generator and async generator functions throw in the extension host. A bundled library that compiles code from strings at runtime won't run there. Some template engines and schema validators do this. Look for an option that avoids it (often called a "CSP-safe" or "precompiled" mode).
+
+#### Other limits
+
+- Some `process` members that load modules or native code, or reach the host's files, throw or are removed: `process.getBuiltinModule`, `binding`, `dlopen`, `loadEnvFile` and `execve` throw, `process.mainModule` is `undefined`, and `process.stdin` is an empty stream.
+- `papi.logger` has only the logging methods (`error`, `warn`, `info`, `verbose`, `debug`, `silly`, `log`); electron-log's settings, such as `transports`, are not available.
+
+These limits are part of an in-process sandbox, not a hard boundary. See the [Security Guide](https://github.com/paranext/paranext-core/blob/main/.context/standards/Security-Guide.md) for how they are enforced and what is known to remain open.
+
 ### WebView file imports
 
 Platform.Bible provides some modules for importing in the frontend. Because browsers do not provide built-in modules in the same way Node.js does, there are no built-in modules to mention as being [restricted](https://github.com/paranext/paranext-extension-template/wiki/Extension-Anatomy#restrictions-1). As in normal browser development, WebViews can include polyfills of built-in modules as desired (in webpack, use [`resolve.fallback`](https://webpack.js.org/configuration/resolve/#resolvefallback)), and they will work as long as they do not depend on functionality that is blocked in the WebView sandbox environment.
