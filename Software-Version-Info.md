@@ -7,6 +7,7 @@ Also see the [Electron version information table](https://www.electronjs.org/doc
 | Platform.Bible Version | Git reference | Paratext 10 Studio Version | [Electron Version](https://www.electronjs.org/docs/latest/tutorial/electron-timelines#timeline) |
 |------------------------|---------------|----------------------------|------------------|
 | 0.7.0-alpha.0*         | [`main`](https://github.com/paranext/paranext-core)        | 0.5.0-alpha.0*             | ![Dependency Version](https://img.shields.io/github/package-json/dependency-version/paranext/paranext-core/dev/electron) |
+| 0.6.1                  | [`v0.6.1`](https://github.com/paranext/paranext-core/tree/v0.6.1)       | 0.4.1                      | 39.8.8 |
 | 0.6.0                  | [`v0.6.0`](https://github.com/paranext/paranext-core/tree/v0.6.0)       | 0.4.0                      | 39.8.8 |
 | 0.5.0                  | [`v0.5.0`](https://github.com/paranext/paranext-core/tree/v0.5.0)       | 0.3.0                      | 36.5.0 |
 | 0.4.0                  | [`v0.4.0`](https://github.com/paranext/paranext-core/tree/v0.4.0)       | 0.2.0                      | 33.4.1 |
